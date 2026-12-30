@@ -46,7 +46,7 @@ const REP_KEY='tolkprov:reports';
    (Xi sends back the base workers.dev URL; Muse appends /reports).
    POST {app:'tolkprov',website,note,reports:[...]} -> {id,withdrawToken};
    withdraw POST REPORT_ENDPOINT+'/'+id+'/withdraw' {withdrawToken}. */
-const REPORT_ENDPOINT='';
+const REPORT_ENDPOINT='https://nordverk-reports.nordverk-app.workers.dev/reports';
 function loadReports(){try{return JSON.parse(localStorage.getItem(REP_KEY))||{}}catch(e){return{}}}
 function saveReports(d){localStorage.setItem(REP_KEY,JSON.stringify(d))}
 function migrateReports(){let d=loadReports(),changed=false;
