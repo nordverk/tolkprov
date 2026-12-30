@@ -14,7 +14,6 @@
 <button class="tab" id="tab-term" role="tab" aria-selected="false" onclick="showTab('term')">术语词汇</button>
 <button class="tab" id="tab-swedish" role="tab" aria-selected="false" onclick="showTab('swedish')">瑞典语能力</button>
 <button class="tab" id="tab-dialog" role="tab" aria-selected="false" onclick="showTab('dialog')">口试对话</button></nav>
-<div id="reportbar" style="position:sticky;top:0;z-index:40;background:#fff8e1;border:1px solid #d9a400;border-radius:0 0 12px 12px;padding:8px;margin:0 0 10px;box-shadow:0 2px 8px rgba(0,0,0,.12)"></div>
 <section class="panel on" id="panel-realia">
 <div class="card"><h2 style="margin-top:0">Realia</h2><p id="intro">60 题 · 60 分钟 · 四选一。按 Kammarkollegiet 公布的 Realia 结构：社会 10、劳动与教育 10、医疗照护 15、法律与移民 20、口译伦理与技巧 5。模拟考试和练习模式都在这个标签里选，不用另开标签。</p>
 <button id="btnmock" onclick="start('mock')">模拟考试（60分钟）</button><button class="alt" id="btnpractice" onclick="start('practice')">练习模式（即时讲解）</button>
@@ -42,44 +41,85 @@ const EXP_AR=["يقرر الدعم الاقتصادي مجلسُ الشؤون ا
 function expl(j){return uiLang==='en'?EXP_EN[j]:uiLang==='ar'?EXP_AR[j]:Q[j].e}
 function T(zh,en,ar){return uiLang==='en'?en:uiLang==='ar'?ar:zh}
 const REP_KEY='tolkprov:reports';
+const REPORT_ENDPOINT='';
 function loadReports(){try{return JSON.parse(localStorage.getItem(REP_KEY))||{}}catch(e){return{}}}
-function reportBtn(key,label){let on=!!loadReports()[key];
- return '<button class="alt" onclick="toggleReport(\''+key+'\',\''+label.replace(/'/g,"\\'")+'\')">'+(on?T('⚠ 已报告（点此取消）','⚠ Reported (tap to cancel)','⚠ تم الإبلاغ (اضغط للإلغاء)'):T('⚠ 报告问题','⚠ Report issue','⚠ الإبلاغ عن مشكلة'))+'</button>'}
-let reportsOpen=false;const REPORT_ENDPOINT='';function refreshReportButtons(){
+function saveReports(d){localStorage.setItem(REP_KEY,JSON.stringify(d))}
+function migrateReports(){let d=loadReports(),changed=false;
+ for(let k in d){if(d[k]&&!d[k].status){d[k].status='pending';changed=true}}
+ if(changed)saveReports(d);return d}
+function reportState(key){return migrateReports()[key]||null}
+let reportSending={};
+function reportBtn(key,label){let st=reportState(key);
+ let txt=reportSending[key]?T('发送中…','Sending…','جارٍ الإرسال…')
+  :st&&st.status==='sent'?T('✓ 已发送报告，点击撤回','✓ Report sent — tap to withdraw','✓ تم إرسال البلاغ — اضغط للسحب')
+  :st?T('⚠ 待发送/发送失败，点击重试','⚠ Pending/failed — tap to retry','⚠ قيد الانتظار/فشل — اضغط لإعادة المحاولة')
+  :T('⚠ 报告问题','⚠ Report issue','⚠ الإبلاغ عن مشكلة');
+ return '<button class="alt" data-report-key="'+esc(key)+'" onclick="reportTap(decodeURIComponent(\''+encodeURIComponent(key).replace(/'/g,'%27')+'\'),decodeURIComponent(\''+encodeURIComponent(label).replace(/'/g,'%27')+'\'))">'+txt+'</button>'}
+function refreshReportButtons(){
  if(mode==='bank')showBank();else if(started&&!done&&document.getElementById('panel-realia').classList.contains('on'))render();
  if(termView==='flash'&&termQueue.length&&termIdx<termQueue.length)renderFlash(true);
  else if(termView==='quiz'&&quiz&&quiz.i<quiz.qs.length&&!quiz.answered)renderQuiz();
  let rb=document.getElementById('dlgreport');if(rb&&dlgEp)rb.outerHTML='<span id="dlgreport">'+reportBtn('dlg:'+dlgEp.id,'Dialog: '+epTitle(dlgEp))+'</span>'}
-function toggleReport(key,label){if(typeof cancelAutoNext==='function')cancelAutoNext();let d=loadReports();
- if(d[key])delete d[key];else d[key]={label:label,lang:uiLang,date:today()};
- localStorage.setItem(REP_KEY,JSON.stringify(d));syncReports();refreshReportButtons()}
 function reportType(key){let p=String(key).split(':')[0];
  return p==='term'?T('术语','Term','مصطلح'):p==='realia'?T('Realia 题','Realia question','سؤال Realia'):p==='dlg'?T('口试对话','Dialogue','حوار'):T('其他','Other','أخرى')}
-function reportEntries(){return Object.entries(loadReports()).sort((a,b)=>String((a[1]||{}).date||'').localeCompare(String((b[1]||{}).date||''))||String((a[1]||{}).label||a[0]).localeCompare(String((b[1]||{}).label||b[0])))}
-function toggleReportsPanel(){reportsOpen=!reportsOpen;syncReports();
- if(reportsOpen){let el=document.getElementById('reportbar');if(el&&el.scrollIntoView)el.scrollIntoView({behavior:'smooth',block:'start'})}}
-function removeReport(key){let d=loadReports();delete d[key];localStorage.setItem(REP_KEY,JSON.stringify(d));syncReports();refreshReportButtons()}
-function syncReports(){let entries=reportEntries(),n=entries.length,el=document.getElementById('reportbar');if(!el)return;
- el.style.display='block';
- let html='<button class="alt" style="display:block;width:100%;margin:0;text-align:start;font-weight:700" aria-expanded="'+reportsOpen+'" onclick="toggleReportsPanel()">⚠ '+T('已报告问题','Reported issues','المشكلات المُبلَّغ عنها')+' ('+n+') · '+(reportsOpen?T('收起','Hide','إخفاء'):T('查看全部','View all','عرض الكل'))+'</button>';
- if(reportsOpen){
-  let lastSub=localStorage.getItem('tolkprov:reportsSubmitted')||'';
-  html+='<div style="max-height:55vh;overflow:auto;padding:10px 2px 2px"><p class="meta" style="margin:4px 0 10px"><b>'+T('本地已保存，尚未发送：','Saved locally, not sent yet: ','محفوظة محليًا، لم تُرسل بعد: ')+'</b>'+T('下面的报告只在这台设备的浏览器里，管理员还看不到。发送成功前不会自动提交。','the reports below are only in this browser on this device; the admin cannot see them yet. Nothing is submitted until you send it.','البلاغات أدناه موجودة في متصفح هذا الجهاز فقط؛ لا يستطيع المسؤول رؤيتها بعد. لا يُرسل شيء حتى ترسله بنفسك.')+(lastSub?'<br>'+T('上次匿名提交成功：','Last anonymous submission succeeded: ','آخر إرسال مجهول ناجح: ')+esc(lastSub):'')+'</p>';
-  if(!n)html+='<p>'+T('暂无已报告问题。','No reported issues yet.','لا توجد مشكلات مُبلَّغ عنها بعد.')+'</p>';
-  else html+=entries.map(([k,v])=>'<div style="display:flex;gap:8px;align-items:flex-start;border-top:1px solid #e3d9b8;padding:9px 0"><div style="flex:1;min-width:0"><b>'+esc(reportType(k))+'</b> · '+esc((v&&v.label)||k)+'<br><span class="meta">'+esc((v&&v.lang)||'')+((v&&v.date)?' · '+esc(v.date):'')+' · '+esc(k)+'</span></div><button class="alt" style="flex:none;padding:8px 10px;margin:0" onclick="removeReport(decodeURIComponent(\''+encodeURIComponent(k).replace(/'/g,'%27')+'\'))">'+T('删除','Remove','حذف')+'</button></div>').join('');
-  if(n)html+='<label style="display:block;margin-top:10px">'+T('补充说明（可选）','Optional note','ملاحظة اختيارية')+'<textarea id="reportnote" maxlength="500" rows="2" style="display:block;width:100%;box-sizing:border-box;font:inherit;padding:10px;border:1px solid #14532d;border-radius:10px;margin-top:4px" oninput="localStorage.setItem(\'tolkprov:reportNote\',this.value)">'+esc(localStorage.getItem('tolkprov:reportNote')||'')+'</textarea></label><input id="reportwebsite" name="website" autocomplete="off" tabindex="-1" aria-hidden="true" style="display:none"><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button onclick="submitReportsAnonymous()">'+T('匿名发送报告','Send reports anonymously','إرسال البلاغات دون اسم')+'</button><button class="alt" onclick="clearReports()">'+T('清空全部','Clear all','مسح الكل')+'</button></div><p class="meta">'+(REPORT_ENDPOINT?T('匿名发送不要求姓名或邮箱。','Anonymous sending does not ask for a name or email.','الإرسال دون اسم لا يطلب اسمًا أو بريدًا.') : T('匿名发送尚未启用：管理员还未部署接收接口。报告会继续保存在本地，启用后再发送。','Anonymous sending is not enabled yet: the admin has not deployed the receiving endpoint. Reports stay saved locally until it is enabled.','الإرسال دون اسم غير مفعّل بعد: لم ينشر المسؤول واجهة الاستلام. ستبقى البلاغات محفوظة محليًا حتى يتم تفعيله.'))+'</p>';
-  html+='</div>'}
- el.innerHTML=html}
-async function submitReportsAnonymous(){
- if(!REPORT_ENDPOINT){alert(T('匿名发送尚未启用：管理员还未部署接收接口。报告仍保存在本地，启用后再发送。','Anonymous sending is not enabled yet: the admin has not deployed the receiving endpoint. Reports remain saved locally until it is enabled.','الإرسال دون اسم غير مفعّل بعد: لم ينشر المسؤول واجهة الاستلام. ستبقى البلاغات محفوظة محليًا حتى يتم تفعيله.'));return}
- let entries=reportEntries();if(!entries.length)return;
- let payload={app:'tolkprov',reports:entries.map(([k,v])=>({key:k,type:({term:'terminology',realia:'realia',dlg:'dialogue'})[String(k).split(':')[0]]||String(k).split(':')[0],itemId:String(k).split(':').slice(1).join(':'),title:(v&&v.label)||k,label:(v&&v.label)||k,language:(v&&v.lang)||uiLang,lang:(v&&v.lang)||uiLang,date:(v&&v.date)||'',timestamp:(v&&v.date)||''})),note:(localStorage.getItem('tolkprov:reportNote')||'').slice(0,500),website:(document.getElementById('reportwebsite')||{}).value||''};
+function reportTap(key,label){if(typeof cancelAutoNext==='function')cancelAutoNext();
+ let st=reportState(key);
+ if(reportSending[key])return;
+ if(st&&st.status==='sent'){withdrawReport(key);return}
+ if(st){sendReport(key);return}
+ openReportDialog(key,label)}
+function openReportDialog(key,label){
+ closeReportDialog();
+ let wrap=document.createElement('div');wrap.id='reportdialog';
+ wrap.style.cssText='position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box';
+ wrap.innerHTML='<div role="dialog" aria-modal="true" style="background:#fff;color:#111;max-width:480px;width:100%;border-radius:14px;padding:18px;box-sizing:border-box">'
+ +'<h3 style="margin:0 0 8px">'+T('发送问题报告？','Send issue report?','إرسال بلاغ عن مشكلة؟')+'</h3>'
+ +'<p style="margin:0 0 10px"><b>'+esc(reportType(key))+'</b> · '+esc(label)+'</p>'
+ +'<label style="display:block">'+T('补充说明（可选）','Optional note','ملاحظة اختيارية')
+ +'<textarea id="reportnote" maxlength="500" rows="3" style="display:block;width:100%;box-sizing:border-box;font:inherit;padding:10px;border:1px solid #888;border-radius:10px;margin-top:4px"></textarea></label>'
+ +'<input id="reportwebsite" name="website" autocomplete="off" tabindex="-1" aria-hidden="true" style="display:none">'
+ +'<p class="meta">'+(REPORT_ENDPOINT?T('匿名发送，不要求姓名或邮箱。发送后可点击撤回。','Sent anonymously; no name or email asked. You can withdraw it afterwards.','يُرسل دون اسم؛ لا يُطلب اسم أو بريد. يمكنك سحبه بعد ذلك.')
+   :T('匿名发送尚未启用：管理员还未部署接收接口。确认后报告会保存在本机并显示“待发送”，启用后点击重试即可发送，管理员现在还看不到。','Anonymous sending is not enabled yet: the admin has not deployed the receiving endpoint. Confirming saves it on this device as pending; tap retry once enabled. The admin cannot see it yet.','الإرسال دون اسم غير مفعّل بعد: لم ينشر المسؤول واجهة الاستلام. التأكيد يحفظه على هذا الجهاز كقيد الانتظار؛ اضغط إعادة المحاولة بعد التفعيل. لا يستطيع المسؤول رؤيته بعد.'))+'</p>'
+ +'<div style="display:flex;gap:8px;flex-wrap:wrap"><button id="reportsendbtn">'+T('发送报告','Send report','إرسال البلاغ')+'</button>'
+ +'<button class="alt" id="reportcancelbtn">'+T('取消','Cancel','إلغاء')+'</button></div></div>';
+ document.body.appendChild(wrap);
+ document.getElementById('reportcancelbtn').onclick=closeReportDialog;
+ document.getElementById('reportsendbtn').onclick=function(){
+  let note=(document.getElementById('reportnote')||{}).value||'';
+  let website=(document.getElementById('reportwebsite')||{}).value||'';
+  let d=migrateReports();
+  d[key]={label:label,lang:uiLang,date:today(),status:'pending',note:note.slice(0,500),website:website};
+  saveReports(d);closeReportDialog();refreshReportButtons();sendReport(key)};
+ let ta=document.getElementById('reportnote');if(ta)ta.focus()}
+function closeReportDialog(){let el=document.getElementById('reportdialog');if(el)el.remove()}
+async function sendReport(key){
+ let d=migrateReports(),st=d[key];if(!st||st.status==='sent')return;
+ if(!REPORT_ENDPOINT){st.status='pending';saveReports(d);refreshReportButtons();
+  alert(T('匿名发送尚未启用，报告已保存在本机（待发送），管理员还看不到。','Anonymous sending is not enabled yet; the report is saved on this device as pending and the admin cannot see it yet.','الإرسال دون اسم غير مفعّل بعد؛ البلاغ محفوظ على هذا الجهاز كقيد الانتظار ولا يستطيع المسؤول رؤيته بعد.'));return}
+ reportSending[key]=true;refreshReportButtons();
+ let payload={app:'tolkprov',website:st.website||'',note:(st.note||'').slice(0,500),
+  reports:[{key:key,type:({term:'terminology',realia:'realia',dlg:'dialogue'})[String(key).split(':')[0]]||String(key).split(':')[0],
+   itemId:String(key).split(':').slice(1).join(':'),title:st.label||key,label:st.label||key,
+   language:st.lang||uiLang,lang:st.lang||uiLang,note:(st.note||'').slice(0,500),
+   date:st.date||'',timestamp:st.date||''}]};
  try{let r=await fetch(REPORT_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
   if(!r.ok)throw new Error('HTTP '+r.status);
-  localStorage.setItem('tolkprov:reportsSubmitted',new Date().toISOString());localStorage.removeItem(REP_KEY);localStorage.removeItem('tolkprov:reportNote');syncReports();refreshReportButtons();
-  alert(T('报告已匿名发送，本地队列已清空。','Reports sent anonymously; the local queue has been cleared.','أُرسلت البلاغات دون اسم وتم مسح القائمة المحلية.'))}
- catch(e){alert(T('匿名发送失败，报告仍保存在本地。请稍后再试。','Anonymous sending failed; reports are still saved locally. Please try again later.','فشل الإرسال دون اسم؛ ما تزال البلاغات محفوظة محليًا. حاول مرة أخرى لاحقًا.'))}}
-function clearReports(){if(confirm(T('清空全部问题报告？','Clear all issue reports?','مسح جميع بلاغات المشكلات؟'))){localStorage.removeItem(REP_KEY);syncReports();refreshReportButtons()}}
+  let data=await r.json().catch(()=>({}));
+  d=migrateReports();if(d[key]){d[key].status='sent';d[key].reportId=data.id||'';d[key].withdrawToken=data.withdrawToken||'';d[key].sentAt=new Date().toISOString();delete d[key].website;saveReports(d)}}
+ catch(e){d=migrateReports();if(d[key]){d[key].status='failed';saveReports(d)}
+  alert(T('发送失败，报告仍保存在本机。点击该按钮可重试。','Sending failed; the report is still saved on this device. Tap the button to retry.','فشل الإرسال؛ ما يزال البلاغ محفوظًا على هذا الجهاز. اضغط الزر لإعادة المحاولة.'))}
+ delete reportSending[key];refreshReportButtons()}
+async function withdrawReport(key){
+ let d=migrateReports(),st=d[key];if(!st||st.status!=='sent')return;
+ if(!REPORT_ENDPOINT||!st.reportId||!st.withdrawToken){
+  alert(T('无法撤回：缺少撤回信息。','Cannot withdraw: withdraw information is missing.','لا يمكن السحب: معلومات السحب مفقودة.'));return}
+ reportSending[key]=true;refreshReportButtons();
+ try{let r=await fetch(REPORT_ENDPOINT.replace(/\/$/,'')+'/'+encodeURIComponent(st.reportId)+'/withdraw',
+   {method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({withdrawToken:st.withdrawToken})});
+  if(!r.ok)throw new Error('HTTP '+r.status);
+  d=migrateReports();delete d[key];saveReports(d)}
+ catch(e){alert(T('撤回失败，报告仍为已发送状态。请稍后再试。','Withdraw failed; the report is still marked sent. Please try again later.','فشل السحب؛ ما يزال البلاغ مُرسلًا. حاول مرة أخرى لاحقًا.'))}
+ delete reportSending[key];refreshReportButtons()}
 const app=document.getElementById('app');
 const SRS_KEY='tolkprov:srs',IVL=[1,3,7,14,30,60];
 function qid(j){let h=0,t=Q[j].q;for(let k=0;k<t.length;k++)h=(h*31+t.charCodeAt(k))>>>0;return 'q'+h.toString(36)}
@@ -172,7 +212,7 @@ function applyLang(rerender){let t=I18N[uiLang],set=(id,v)=>{let e=document.getE
  let ds=document.getElementById('dlgsearch');if(ds)ds.placeholder=t.dlgsearch;
  let sb=document.getElementById('sharebtn');if(sb){sb.setAttribute('aria-label',t.share);sb.title=t.share}
  let sel=document.getElementById('langsel');if(sel)sel.value=uiLang;document.documentElement.lang=uiLang;document.documentElement.dir=uiLang==='ar'?'rtl':'ltr';
- if(typeof srsStat==='function')srsStat();if(typeof best==='function')best();if(typeof syncReports==='function')syncReports();
+ if(typeof srsStat==='function')srsStat();if(typeof best==='function')best();migrateReports();
  if(rerender){if(mode==='bank')showBank();else if(started&&!done)render();
   if(TERMS){buildTermCats();termStat();
    if(termView==='bank')termBank();else if(termView==='list')renderTermList();
@@ -189,7 +229,7 @@ addEventListener('popstate',()=>{let n=new URLSearchParams(location.search).get(
 function showTab(n){['realia','term','swedish','dialog'].forEach(k=>{document.getElementById('panel-'+k).classList.toggle('on',k===n);
  let b=document.getElementById('tab-'+k);b.classList.toggle('on',k===n);b.setAttribute('aria-selected',k===n)});
  let u=new URL(location.href);if(n==='realia')u.searchParams.delete('tab');else u.searchParams.set('tab',n);history.replaceState(null,'',u);countTab(n)}
-applyLang();syncReports();
+applyLang();migrateReports();
 let initTab=new URLSearchParams(location.search).get('tab');if(['term','swedish','dialog'].includes(initTab))showTab(initTab);else countTab('realia');
 let deferredInstall=null;
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredInstall=e});
