@@ -158,11 +158,18 @@ function applyLang(rerender){let t=I18N[uiLang],set=(id,v)=>{let e=document.getE
    else if(termView==='flash'&&termQueue.length&&termIdx<termQueue.length)renderFlash(true);
    else if(termView==='quiz'&&quiz&&quiz.i<quiz.qs.length)renderQuiz();else if(termView==='hw'&&hw&&hw.i<hw.qs.length)renderManual()}
   EPS=null;if(document.getElementById('panel-dialog').classList.contains('on'))loadEps().then(()=>{if(dlgEp)openDlgById(dlgEp.id)}).catch(()=>{})}}
+/* GoatCounter virtual tab pageviews (aggregate only) */
+const GC_TAB={realia:['/tolkprov/realia','Tolkprov \u00b7 Realia'],term:['/tolkprov/terminology','Tolkprov \u00b7 Terminology'],swedish:['/tolkprov/swedish','Tolkprov \u00b7 Swedish proficiency'],dialog:['/tolkprov/dialogue','Tolkprov \u00b7 Oral dialogue']};
+let gcLastTab=null,gcQueue=[],gcTimer=null,gcTries=0;
+function gcFlush(){if(window.goatcounter&&window.goatcounter.count){while(gcQueue.length)window.goatcounter.count(gcQueue.shift());if(gcTimer){clearInterval(gcTimer);gcTimer=null}return true}return false}
+function countTab(n){let t=GC_TAB[n];if(!t||n===gcLastTab)return;gcLastTab=n;gcQueue.push({path:t[0],title:t[1]});if(gcFlush())return;
+ if(!gcTimer){gcTries=0;gcTimer=setInterval(()=>{if(gcFlush()||++gcTries>300){clearInterval(gcTimer);gcTimer=null}},100)}}
+addEventListener('popstate',()=>{let n=new URLSearchParams(location.search).get('tab');showTab(GC_TAB[n]?n:'realia')});
 function showTab(n){['realia','term','swedish','dialog'].forEach(k=>{document.getElementById('panel-'+k).classList.toggle('on',k===n);
  let b=document.getElementById('tab-'+k);b.classList.toggle('on',k===n);b.setAttribute('aria-selected',k===n)});
- let u=new URL(location.href);if(n==='realia')u.searchParams.delete('tab');else u.searchParams.set('tab',n);history.replaceState(null,'',u)}
+ let u=new URL(location.href);if(n==='realia')u.searchParams.delete('tab');else u.searchParams.set('tab',n);history.replaceState(null,'',u);countTab(n)}
 applyLang();syncReports();
-let initTab=new URLSearchParams(location.search).get('tab');if(['term','swedish','dialog'].includes(initTab))showTab(initTab);
+let initTab=new URLSearchParams(location.search).get('tab');if(['term','swedish','dialog'].includes(initTab))showTab(initTab);else countTab('realia');
 let deferredInstall=null;
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredInstall=e});
 async function installApp(){if(deferredInstall){deferredInstall.prompt();await deferredInstall.userChoice;deferredInstall=null;return}
@@ -536,5 +543,5 @@ if(['term','swedish','dialog'].includes(initTab))showTab(initTab);
 
 async function share(){let d={title:'Tolkprov',text:T('我正在使用这个 Tolkprov 备考网站，有 Realia 模拟考试和练习、错题复习、术语和口试对话练习，推荐给你：','I am using this Tolkprov preparation site — Realia mock exam and practice, review book, terminology and oral dialogue practice. Recommended: ','أستخدم موقع التحضير لامتحان Tolkprov هذا — محاكاة وتدريب Realia، دفتر مراجعة، مصطلحات وتدريب على الحوار الشفهي. أوصي به: '),url:'https://nordverk.github.io/tolkprov/'+location.search+location.hash};
  if(navigator.share)try{await navigator.share(d)}catch(e){}else{await navigator.clipboard.writeText(d.text+d.url);alert(T('链接已复制','Link copied','تم نسخ الرابط'))}}
-</script><script data-goatcounter="https://tolkprov.goatcounter.com/count"
+</script><script data-goatcounter="https://tolkprov.goatcounter.com/count" data-goatcounter-settings='{"no_onload": true}'
         async src="//gc.zgo.at/count.js"></script></body></html>
