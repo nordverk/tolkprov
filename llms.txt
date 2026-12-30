@@ -1,0 +1,5 @@
+# Tolkprov
+
+Free original practice for Kammarkollegiet auktorisationsprov för tolkar: Realia mock exam and practice (60 questions), terminology flashcards/fill-in/multiple choice with review book, Swedish proficiency (delprov 2, in preparation), and oral dialogue practice (403 episodes). Interface languages: Chinese, English, Arabic. Questions in Swedish.
+
+https://nordverk.github.io/tolkprov/

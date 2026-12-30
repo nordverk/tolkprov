@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nordverk.github.io/tolkprov/sitemap.xml
