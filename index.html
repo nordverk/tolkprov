@@ -61,6 +61,7 @@ function reportBtn(key,label){let st=reportState(key);
   :T('⚠ 报告问题','⚠ Report issue','⚠ الإبلاغ عن مشكلة');
  return '<button class="alt" data-report-key="'+esc(key)+'" onclick="reportTap(decodeURIComponent(\''+encodeURIComponent(key).replace(/'/g,'%27')+'\'),decodeURIComponent(\''+encodeURIComponent(label).replace(/'/g,'%27')+'\'))">'+txt+'</button>'}
 function refreshReportButtons(){
+ document.querySelectorAll('button[data-report-key]').forEach(function(b){let k=b.getAttribute('data-report-key'),st=reportState(k);b.textContent=reportSending[k]?T('发送中…','Sending…','جارٍ الإرسال…'):st&&st.status==='sent'?T('✓ 已发送报告，点击撤回','✓ Report sent — tap to withdraw','✓ تم إرسال البلاغ — اضغط للسحب'):st?T('⚠ 待发送/发送失败，点击重试','⚠ Pending/failed — tap to retry','⚠ قيد الانتظار/فشل — اضغط لإعادة المحاولة'):T('⚠ 报告问题','⚠ Report issue','⚠ الإبلاغ عن مشكلة')});
  if(mode==='bank')showBank();else if(started&&!done&&document.getElementById('panel-realia').classList.contains('on'))render();
  if(termView==='flash'&&termQueue.length&&termIdx<termQueue.length)renderFlash(true);
  else if(termView==='quiz'&&quiz&&quiz.i<quiz.qs.length&&!quiz.answered)renderQuiz();
