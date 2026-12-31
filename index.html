@@ -11,14 +11,15 @@
 <option value="zh">🇨🇳 中文</option><option value="en">🇬🇧 English</option><option value="ar">🇸🇦 العربية</option></select></div></header>
 <nav class="tabs" role="tablist">
 <button class="tab on" id="tab-realia" role="tab" aria-selected="true" onclick="showTab('realia')">常识</button>
-<button class="tab" id="tab-term" role="tab" aria-selected="false" onclick="showTab('term')">术语词汇</button>
 <button class="tab" id="tab-swedish" role="tab" aria-selected="false" onclick="showTab('swedish')">瑞典语能力</button>
+<button class="tab" id="tab-term" role="tab" aria-selected="false" onclick="showTab('term')">术语词汇</button>
 <button class="tab" id="tab-dialog" role="tab" aria-selected="false" onclick="showTab('dialog')">口试对话</button></nav>
 <section class="panel on" id="panel-realia">
 <div class="card"><h2 id="realiatitle" style="margin-top:0">常识（delprov 1）</h2><p id="intro">每次从 180 题题库按比例随机抽 60 题 · 60 分钟 · 四选一。按 Kammarkollegiet 公布的常识（Realia）结构：社会 10、劳动与教育 10、医疗照护 15、法律与移民 20、口译伦理与技巧 5。模拟考试和练习模式都在这个标签里选，不用另开标签。</p>
 <button id="btnmock" onclick="start('mock')">模拟考试（60分钟）</button><button class="alt" id="btnpractice" onclick="start('practice')">练习模式（即时讲解）</button>
 <button class="alt" id="reviewbtn" onclick="showBank()">错题本 · 复习</button><p id="best"></p><p id="srsstat"></p></div>
 <section id="app" class="card"><p id="appintro">原创练习题，非官方考试题。中文讲解帮助理解；正式考试为瑞典语。</p></section></section>
+<section class="panel" id="panel-swedish"><div class="card"><h2 id="swedishtitle" style="margin-top:0">瑞典语能力（delprov 2）</h2><p id="swedishdesc"></p><button id="swedmockbtn" onclick="swedStart('mock')">模拟考试（60分钟）</button><button class="alt" id="swedpracticebtn" onclick="swedStart('practice')">练习模式（即时讲解）</button><p id="swedbest"></p></div><section id="swedapp"></section></section>
 <section class="panel" id="panel-term"><div class="card"><h2 id="termtitle" style="margin-top:0">术语词汇</h2><p id="termdesc">瑞典语术语 → 中文释义。正式考试术语部分为瑞典语词译成口译语言（20 个语境词 + 40 个术语），这里按社会/医疗/移民/法律/通用分类随机抽练，错的自动进间隔复习。</p>
 <div id="termctl" class="termctl">
 <div class="termrow"><label class="termlabel" for="termcat" id="termcatlabel">类别</label><select id="termcat"></select></div>
@@ -39,7 +40,6 @@
 <label class="termtoggle"><input type="checkbox" id="termshowmean" onchange="localStorage.setItem('tolkprov:termShowMean',this.checked?'1':'0')"><span id="showmeanlabel">默认显示释义</span></label>
 </div>
 <p id="termstat" class="meta"></p></div><div id="termapp"><p class="meta" id="termloading">加载术语库…</p></div></div></section>
-<section class="panel" id="panel-swedish"><div class="card"><h2 id="swedishtitle" style="margin-top:0">瑞典语能力（delprov 2）</h2><p id="swedishdesc"></p><button id="swedmockbtn" onclick="swedStart('mock')">模拟考试（60分钟）</button><button class="alt" id="swedpracticebtn" onclick="swedStart('practice')">练习模式（即时讲解）</button><p id="swedbest"></p></div><section id="swedapp"></section></section>
 <section class="panel" id="panel-dialog"><div class="card"><h2 id="dialogtitle" style="margin-top:0">口试 · 对话</h2><p id="dialogdesc">口试角色扮演练习：随机抽一集对话，逐句听原句 → 自己口译 → 听参考译文，再自评。共 403 集（通用/社会/医疗/移民/法律），和口译练习同一题库。</p>
 <div><select id="dlgcat" style="font:inherit;padding:11px;border-radius:10px;border:1px solid #14532d;margin:4px"></select>
 <button id="dlgrandombtn" onclick="dlgRandom()">🎲 随机抽一集</button><button class="alt" id="scenbtn" onclick="scenList()">🎭 高难度角色扮演（12）</button>
