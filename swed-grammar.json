@@ -1,0 +1,2802 @@
+[
+ {
+  "answer": 1,
+  "ar": "في الجملة الفرعية تأتي كلمة النفي inte قبل الفعل المصرّف. لذلك نقول att han inte kunde komma.",
+  "en": "In a subordinate clause, the negating adverb inte comes before the finite verb. Hence att han inte kunde komma is correct.",
+  "options": [
+   "kunde inte komma",
+   "inte kunde komma",
+   "inte kunna komma",
+   "kunnat inte komma"
+  ],
+  "q": "Han förklarade att han ___ till mötet eftersom tåget var försenat.",
+  "topic": "bisatsordföljd",
+  "zh": "在以 att 引导的从句中，否定词 inte 放在限定动词 kunde 之前。因此应说 att han inte kunde komma。"
+ },
+ {
+  "answer": 2,
+  "ar": "عندما يبدأ الظرف الزمني الجملة يأتي الفعل المصرّف بعده مباشرة ثم الفاعل. لذلك نقول I går kväll stannade vi hemma.",
+  "en": "When a time adverbial is fronted, the finite verb comes immediately after it and the subject follows the verb. Hence I går kväll stannade vi hemma.",
+  "options": [
+   "vi stannade",
+   "vi stannar",
+   "stannade vi",
+   "stannar vi"
+  ],
+  "q": "I går kväll ___ hemma eftersom det regnade kraftigt.",
+  "topic": "inversion efter tidsadverbial",
+  "zh": "句首是时间状语 I går kväll 时，限定动词必须紧随其后，主语放在动词之后。因此应说 I går kväll stannade vi hemma。"
+ },
+ {
+  "answer": 3,
+  "ar": "للتعبير عن قول عام تُستخدم صيغة المبني للمجهول المنتهية بحرف في التعبير الثابت det sägs att. أما säger فتحتاج إلى فاعل صريح.",
+  "en": "For a general statement of what is said, Swedish uses the s-passive in the fixed expression det sägs att. The active säger would need an explicit subject.",
+  "options": [
+   "säger",
+   "blir säga",
+   "sagt",
+   "sägs"
+  ],
+  "q": "Det ___ ofta att motion är bra för hälsan.",
+  "topic": "s-passiv",
+  "zh": "表示泛泛而谈的说法时，瑞典语用带词尾的被动形式 sägs，构成固定说法 det sägs att。主动形式 säger 需要明确的主语。"
+ },
+ {
+  "answer": 1,
+  "ar": "جواز السفر يخصّها هي لا هو، لذلك لا يصح استخدام sitt التي تعود إلى han. والصواب hennes eget pass لتوضيح أنه جوازها.",
+  "en": "The passport is hers, not his, so the reflexive sitt, which would refer back to han, is impossible. Hennes eget pass makes clear that it belongs to her.",
+  "options": [
+   "sitt",
+   "hennes",
+   "sin",
+   "hans"
+  ],
+  "q": "Han bad henne att ta med ___ eget pass, inte hans.",
+  "topic": "sin eller hennes",
+  "zh": "护照属于她而不是他，所以不能用指回主语 han 的 sitt，必须用 hennes 来明确表示是她的。因此应说 hennes eget pass。"
+ },
+ {
+  "answer": 2,
+  "ar": "كلمة lärare من أسماء en، ولا يمكن حذف أداة النكرة عندما تسبقها صفة مثل erfaren. لذلك نقول en erfaren lärare.",
+  "en": "Lärare is an en-noun, and the indefinite article cannot be omitted when an adjective such as erfaren modifies it. Hence en erfaren lärare.",
+  "options": [
+   "ett",
+   "den",
+   "en",
+   "det"
+  ],
+  "q": "Hon är ___ erfaren lärare och arbetar på en skola i Lund.",
+  "topic": "artikel och bestämdhet",
+  "zh": "lärare 是共性名词，单数不定形式前用 en；有形容词 erfaren 修饰时，这个冠词不能省略。因此应说 en erfaren lärare。"
+ },
+ {
+  "answer": 0,
+  "ar": "التعبير الثابت هو ta hänsyn till ولا يمكن استبدال حرف الجر till بغيره. لذلك نقول ta hänsyn till de nya reglerna.",
+  "en": "The fixed expression is ta hänsyn till, and the preposition till cannot be replaced. Hence ta hänsyn till de nya reglerna.",
+  "options": [
+   "till",
+   "för",
+   "av",
+   "på"
+  ],
+  "q": "Vi måste ta hänsyn ___ de nya reglerna när vi planerar arbetet.",
+  "topic": "preposition i fast uttryck",
+  "zh": "固定搭配是 ta hänsyn till，介词 till 不能换成其他介词。因此应说 ta hänsyn till de nya reglerna。"
+ },
+ {
+  "answer": 1,
+  "ar": "في التركيب المعرّف det ... brevet يأخذ اسم المفعول الوصفي الصيغة المنتهية بحرف a. لذلك نقول det nyskrivna brevet.",
+  "en": "In the definite construction det ... brevet, an attributive participle takes the form ending in -a. Hence det nyskrivna brevet.",
+  "options": [
+   "nyskrivet",
+   "nyskrivna",
+   "nyskriven",
+   "nyskrivande"
+  ],
+  "q": "Det ___ brevet låg fortfarande oöppnat på bordet.",
+  "topic": "perfekt particip som adjektiv",
+  "zh": "在定指结构 det ... brevet 中，作定语的分词要用以 a 结尾的形式。因此应说 det nyskrivna brevet。"
+ },
+ {
+  "answer": 2,
+  "ar": "تستخدم جملة om صيغة الماضي hade لفرض غير واقعي في الحاضر، لذلك تحتاج الجملة الرئيسية إلى skulle مع المصدر. فنقول skulle jag gärna hjälpa dig.",
+  "en": "The om-clause uses the past tense hade for an unreal present condition, so the main clause needs skulle plus the infinitive. Hence skulle jag gärna hjälpa dig.",
+  "options": [
+   "ska",
+   "vill",
+   "skulle",
+   "kommer att"
+  ],
+  "q": "Om jag hade mer tid, ___ jag gärna hjälpa dig med flytten.",
+  "topic": "konditionalis",
+  "zh": "om 从句用过去时 hade 表示与现在事实相反的假设，主句要用 skulle 加动词原形。因此应说 skulle jag gärna hjälpa dig。"
+ },
+ {
+  "answer": 0,
+  "ar": "الكلمة السابقة staden تدل على مكان، والجملة الوصلية ينقصها ظرف مكان، لذلك نستخدم där. ولو استخدمنا som لاحتجنا أيضاً إلى i في النهاية.",
+  "en": "The antecedent staden denotes a place and the relative clause lacks a place adverbial, so där is required. With som, a final i would also be needed.",
+  "options": [
+   "där",
+   "som",
+   "vilken",
+   "var"
+  ],
+  "q": "Staden ___ jag växte upp har förändrats mycket sedan dess.",
+  "topic": "relativsats med där",
+  "zh": "先行词是表示地点的 staden，关系从句中缺少地点状语，所以用 där 引导。若用 som，句末还必须有介词 i。"
+ },
+ {
+  "answer": 3,
+  "ar": "يُعبَّر عن الغاية مع الفاعل نفسه باستخدام för att مع المصدر kunna. أما eftersom وtrots att فتحتاجان إلى جملة كاملة.",
+  "en": "Purpose with the same subject is expressed by för att plus the infinitive kunna. Eftersom and trots att would require a full clause.",
+  "options": [
+   "eftersom",
+   "trots att",
+   "så att",
+   "för att"
+  ],
+  "q": "Han sparar pengar ___ kunna resa nästa år.",
+  "topic": "subjunktion: för att",
+  "zh": "表示目的且主语相同时，用 för att 加动词原形 kunna。eftersom 和 trots att 后面需要完整的从句。"
+ },
+ {
+  "answer": 1,
+  "ar": "الفراغ مفعول به للفعل träffade، وصيغة المفعول للجمع هي dem، أما de فتُستخدم فاعلاً فقط. لذلك نقول Jag träffade dem.",
+  "en": "The blank is the object of träffade, and the plural object form is dem; de is only used as a subject. Hence Jag träffade dem.",
+  "options": [
+   "de",
+   "dem",
+   "den",
+   "det"
+  ],
+  "q": "Jag träffade ___ på stationen i går, men de såg inte mig.",
+  "topic": "de eller dem",
+  "zh": "空缺处是动词 träffade 的宾语，复数宾语形式是 dem；de 只用作主语。因此应说 Jag träffade dem。"
+ },
+ {
+  "answer": 2,
+  "ar": "الضمير العام يكون man عندما يكون فاعلاً وen عندما يكون مفعولاً به. وهنا الفراغ مفعول به للفعل göra، لذلك الصواب en.",
+  "en": "The generic pronoun is man as subject but en as object. Here the blank is the object of göra, so en is correct.",
+  "options": [
+   "man",
+   "sig",
+   "en",
+   "han"
+  ],
+  "q": "Det kan göra ___ trött att arbeta hela natten.",
+  "topic": "man och en",
+  "zh": "泛指的人作主语时用 man，作宾语时要用 en。这里空缺处是 göra 的宾语，所以应填 en。"
+ },
+ {
+  "answer": 3,
+  "ar": "عندما تحتوي الجملة أصلاً على inte يكون ضمير النكرة للشخص någon لا ingen، حتى لا يحدث نفي مزدوج. لذلك نقول inte någon hemma.",
+  "en": "When the sentence already contains inte, the indefinite pronoun for a person is någon, not ingen, which would create a double negation. Hence inte någon hemma.",
+  "options": [
+   "ingen",
+   "någonting",
+   "ingenting",
+   "någon"
+  ],
+  "q": "Det fanns inte ___ hemma när vi ringde.",
+  "topic": "någon i nekande sats",
+  "zh": "句子已经有否定词 inte 时，表示人的不定代词用 någon，不能再用 ingen 造成双重否定。因此应说 inte någon hemma。"
+ },
+ {
+  "answer": 1,
+  "ar": "صيغة المقارنة من lång غير قياسية وهي längre وتُستخدم مع än. أما långare فليست صيغة قياسية وlångast هي صيغة التفضيل العليا.",
+  "en": "The comparative of lång is the irregular form längre, used with än. Långare is not standard and långast is the superlative.",
+  "options": [
+   "långare",
+   "längre",
+   "mer längre",
+   "långast"
+  ],
+  "q": "Den här vägen är ___ än den andra, men den är vackrare.",
+  "topic": "adjektivkomparation",
+  "zh": "形容词 lång 的比较级是不规则形式 längre，后面与 än 连用。långare 不是标准形式，långast 是最高级。"
+ },
+ {
+  "answer": 2,
+  "ar": "في السؤال غير المباشر يكون ترتيب الكلمات كالجملة الفرعية، فيأتي الفاعل stationen قبل الفعل ligger دون قلب. لذلك نقول var stationen ligger.",
+  "en": "An indirect question has subordinate-clause word order, with the subject stationen before the finite verb ligger and no inversion. Hence var stationen ligger.",
+  "options": [
+   "ligger stationen",
+   "stationen ligga",
+   "stationen ligger",
+   "ligger det stationen"
+  ],
+  "q": "Vet du var ___?",
+  "topic": "indirekt fråga",
+  "zh": "间接疑问句是从句语序，主语 stationen 放在限定动词 ligger 之前，不像直接疑问句那样倒装。因此应说 var stationen ligger。"
+ },
+ {
+  "answer": 3,
+  "ar": "بعد har تُستخدم صيغة supinum، وصيغة kunna منها هي kunnat ويليها المصدر komma. لذلك نقول har inte kunnat komma.",
+  "en": "After har, the supine form is required; the supine of kunna is kunnat, followed by the infinitive komma. Hence har inte kunnat komma.",
+  "options": [
+   "kunna",
+   "kan",
+   "kunde",
+   "kunnat"
+  ],
+  "q": "Hon har inte ___ komma i dag eftersom hon är sjuk.",
+  "topic": "hjälpverb i supinum",
+  "zh": "助动词 har 后面要用 supinum 形式，kunna 的 supinum 是 kunnat，其后再接动词原形 komma。因此应说 har inte kunnat komma。"
+ },
+ {
+  "answer": 0,
+  "ar": "يجب أن يطابق الضمير الانعكاسي مع bestämma sig الفاعل، ومع vi يكون oss. لذلك نقول Vi bestämde oss för att stanna hemma.",
+  "en": "The reflexive pronoun with bestämma sig must agree with the subject; with vi it is oss. Hence Vi bestämde oss för att stanna hemma.",
+  "options": [
+   "oss",
+   "sig",
+   "dem",
+   "vi"
+  ],
+  "q": "Vi bestämde ___ för att stanna hemma i stället.",
+  "topic": "reflexivt pronomen",
+  "zh": "反身动词 bestämma sig 的反身代词要与主语一致；主语是 vi，所以用 oss。因此应说 Vi bestämde oss för att stanna hemma。"
+ },
+ {
+  "answer": 1,
+  "ar": "يُعبَّر عن مدة مستمرة حتى الآن باستخدام i مع طول المدة، مثل i tio år. أما om tio år فتعني بعد عشر سنوات.",
+  "en": "A period of time lasting up to now is expressed with i plus the length of time, as in i tio år. Om tio år would mean in ten years' time.",
+  "options": [
+   "på",
+   "i",
+   "om",
+   "vid"
+  ],
+  "q": "Hon har bott i Sverige ___ tio år.",
+  "topic": "tidsuttryck med preposition",
+  "zh": "表示持续到现在的一段时间时，用 i 加时间长度，如 i tio år。om tio år 表示十年以后，意思完全不同。"
+ },
+ {
+  "answer": 3,
+  "ar": "بعد det är عند تقديم معلومة جديدة يكون الاسم نكرة، ويُستخدم många مع جمع الأسماء المعدودة. لذلك نقول Det är många studenter som har anmält sig.",
+  "en": "After det är introducing new information, the noun is indefinite, and countable plurals take många. Hence Det är många studenter som har anmält sig.",
+  "options": [
+   "många student",
+   "mycket studenter",
+   "många studenterna",
+   "många studenter"
+  ],
+  "q": "Det är ___ som har anmält sig till kursen.",
+  "topic": "kongruens efter det är",
+  "zh": "det är 后面介绍新信息时，名词用不定形式；可数名词复数与 många 连用。因此应说 Det är många studenter som har anmält sig。"
+ },
+ {
+  "answer": 2,
+  "ar": "تُكتب الأسماء المركبة في السويدية كلمة واحدة، وهنا kundservicemedarbetare دون حرف ربط. وكتابتها كلمتين منفصلتين خطأ إملائي يسمى särskrivning.",
+  "en": "Swedish compound nouns are written as one word, here kundservicemedarbetare, with no linking -s-. Writing it as two words is särskrivning, a spelling error.",
+  "options": [
+   "kundservice medarbetare",
+   "kundservicesmedarbetare",
+   "kundservicemedarbetare",
+   "kundservice medarbetarna"
+  ],
+  "q": "Företaget söker en ___ med erfarenhet av servicearbete.",
+  "topic": "sammanskrivning",
+  "zh": "瑞典语复合名词要连写成一个词，这里是 kundservicemedarbetare，中间不加连接成分 s。分开写属于 särskrivning，是拼写错误。"
+ },
+ {
+  "answer": 0,
+  "ar": "في الجملة الموصولة التي تبدأ بـ som يأتي الظرف aldrig قبل الفعل المصرّف hade. لذلك نقول Det var något som han aldrig hade sett förut.",
+  "en": "In a relative clause introduced by som, the sentence adverbial aldrig comes before the finite verb hade. Hence Det var något som han aldrig hade sett förut.",
+  "options": [
+   "aldrig hade sett",
+   "hade aldrig sett",
+   "aldrig sett hade",
+   "hade sett aldrig"
+  ],
+  "q": "Det var något som han ___ förut.",
+  "topic": "bisatsordföljd: aldrig före finit verb",
+  "zh": "在 som 引导的关系从句中，句副词 aldrig 放在限定动词 hade 之前。因此应说 Det var något som han aldrig hade sett förut。"
+ },
+ {
+  "answer": 1,
+  "ar": "في الجملة الفرعية التي تبدأ بـ om يأتي الظرف kanske قبل الفعل المصرّف kommer. لذلك نقول om han kanske kommer i morgon.",
+  "en": "In a subordinate clause introduced by om, the sentence adverbial kanske comes before the finite verb kommer. Hence om han kanske kommer i morgon.",
+  "options": [
+   "kommer kanske",
+   "kanske kommer",
+   "kanske komma",
+   "komma kanske"
+  ],
+  "q": "Vi vet inte om han ___ i morgon.",
+  "topic": "bisatsordföljd: kanske före finit verb",
+  "zh": "在 om 引导的从句中，句副词 kanske 放在限定动词 kommer 之前。因此应说 om han kanske kommer i morgon。"
+ },
+ {
+  "answer": 2,
+  "ar": "في الجملة الفرعية السببية التي تبدأ بـ eftersom تأتي inte قبل الفعل المساعد المصرّف skulle، ويتبعه المصدر ta. لذلك نقول eftersom patienten inte skulle ta mer medicin.",
+  "en": "In a causal subordinate clause with eftersom, inte comes before the finite auxiliary skulle, which is followed by the infinitive ta. Hence eftersom patienten inte skulle ta mer medicin.",
+  "options": [
+   "skulle inte ta",
+   "inte ta skulle",
+   "inte skulle ta",
+   "skulle ta inte"
+  ],
+  "q": "Doseringen ändrades, eftersom patienten ___ mer medicin den dagen.",
+  "topic": "bisatsordföljd: inte före hjälpverb",
+  "zh": "在 eftersom 引导的原因从句中，否定词 inte 放在限定助动词 skulle 之前，后面接动词原形 ta。因此应说 eftersom patienten inte skulle ta mer medicin。"
+ },
+ {
+  "answer": 3,
+  "ar": "في الجملة الفرعية السببية التي تبدأ بـ eftersom تأتي inte قبل الفعل المصرّف kände. لذلك نقول eftersom han inte kände sig bra.",
+  "en": "In a causal subordinate clause with eftersom, inte comes before the finite verb kände. Hence eftersom han inte kände sig bra.",
+  "options": [
+   "kände inte",
+   "inte känna",
+   "känna inte",
+   "inte kände"
+  ],
+  "q": "Han stannade hemma eftersom han ___ sig bra.",
+  "topic": "bisatsordföljd: inte i eftersom-sats",
+  "zh": "在 eftersom 引导的原因从句中，否定词 inte 放在限定动词 kände 之前。因此应说 eftersom han inte kände sig bra。"
+ },
+ {
+  "answer": 2,
+  "ar": "عندما يبدأ ظرف المكان På kontoret الجملة، يأتي الفعل المصرّف arbetar بعده مباشرة ثم الفاعل vi. لذلك نقول På kontoret arbetar vi varje morgon.",
+  "en": "When the place adverbial På kontoret is fronted, the finite verb arbetar comes immediately after it and the subject vi follows the verb. Hence På kontoret arbetar vi varje morgon.",
+  "options": [
+   "vi arbetar",
+   "arbetar",
+   "arbetar vi",
+   "vi arbetade"
+  ],
+  "q": "På kontoret ___ varje morgon klockan åtta.",
+  "topic": "V2 efter rumsadverbial",
+  "zh": "句首是地点状语 På kontoret 时，限定动词 arbetar 必须紧随其后，主语 vi 放在动词之后。因此应说 På kontoret arbetar vi varje morgon。"
+ },
+ {
+  "answer": 1,
+  "ar": "عندما يُقدَّم المفعول به Den nya rapporten إلى بداية الجملة، يأتي الفعل المصرّف läste بعده مباشرة ثم الفاعل chefen. لذلك نقول Den nya rapporten läste chefen i går kväll.",
+  "en": "When the object Den nya rapporten is fronted, the finite verb läste comes immediately after it and the subject chefen follows the verb. Hence Den nya rapporten läste chefen i går kväll.",
+  "options": [
+   "chefen läste",
+   "läste chefen",
+   "läste",
+   "chefen läsa"
+  ],
+  "q": "Den nya rapporten ___ i går kväll.",
+  "topic": "V2 efter framflyttat objekt",
+  "zh": "宾语 Den nya rapporten 放在句首时，限定动词 läste 必须紧随其后，主语 chefen 放在动词之后。因此应说 Den nya rapporten läste chefen i går kväll。"
+ },
+ {
+  "answer": 3,
+  "ar": "عندما تسبق جملة فرعية الجملة الرئيسية، يأتي الفعل المصرّف gick بعدها مباشرة ثم الفاعل vi. لذلك نقول När mötet var slut, gick vi hem.",
+  "en": "When a subordinate clause precedes the main clause, the finite verb gick comes immediately after it and the subject vi follows the verb. Hence När mötet var slut, gick vi hem.",
+  "options": [
+   "vi gick",
+   "gick",
+   "gå vi",
+   "gick vi"
+  ],
+  "q": "När mötet var slut, ___ hem.",
+  "topic": "V2 efter inledande bisats",
+  "zh": "主句前面有时间从句 När mötet var slut 时，主句的限定动词 gick 必须紧跟在从句之后，主语 vi 放在动词之后。因此应说 När mötet var slut, gick vi hem。"
+ },
+ {
+  "answer": 0,
+  "ar": "القرار اتخذته اللجنة، لذا نحتاج إلى صيغة المبني للمجهول، ومع i går نستخدم صيغة الماضي fattades. لذلك نقول Beslutet fattades av nämnden i går.",
+  "en": "The decision was made by the committee, so the passive is needed; with i går the past-tense s-passive fattades is correct. Hence Beslutet fattades av nämnden i går.",
+  "options": [
+   "fattades",
+   "fattade",
+   "fattas",
+   "fattat"
+  ],
+  "q": "Beslutet ___ av nämnden i går.",
+  "topic": "s-passiv i preteritum",
+  "zh": "决定是由委员会作出的，需要用被动形式；时间是 i går，所以用过去时被动形式 fattades。因此应说 Beslutet fattades av nämnden i går。"
+ },
+ {
+  "answer": 2,
+  "ar": "يُعبَّر عن تعرّضه للدهس بـ blev مع اسم المفعول، ولأن الفاعل han مفرد من الجنس المشترك تكون الصيغة påkörd. لذلك نقول Han blev påkörd på övergångsstället i går.",
+  "en": "Being hit by a car is expressed with blev plus the past participle; the subject han is common-gender singular, so the participle is påkörd. Hence Han blev påkörd på övergångsstället i går.",
+  "options": [
+   "påkörde",
+   "blev påkört",
+   "blev påkörd",
+   "påkörd blev"
+  ],
+  "q": "Han ___ på övergångsstället i går.",
+  "topic": "bli-passiv med kongruens",
+  "zh": "表示他被车撞了，用 bli 的过去时 blev 加过去分词；主语 han 是共性单数，分词用 påkörd。因此应说 Han blev påkörd på övergångsstället i går。"
+ },
+ {
+  "answer": 1,
+  "ar": "الطلب يُقدَّم من شخص ما، لذا بعد الفعل المساعد ska نستخدم مصدر المبني للمجهول lämnas in. لذلك نقول Ansökan ska lämnas in senast den 31 maj.",
+  "en": "The application is submitted by someone, so after the modal ska the passive infinitive lämnas in is needed. Hence Ansökan ska lämnas in senast den 31 maj.",
+  "options": [
+   "ska lämna in",
+   "ska lämnas in",
+   "ska lämnats in",
+   "ska lämnas inlämna"
+  ],
+  "q": "Ansökan ___ senast den 31 maj.",
+  "topic": "s-passiv efter modalt hjälpverb",
+  "zh": "申请表是被递交的，助动词 ska 后面要用被动原形 lämnas in。因此应说 Ansökan ska lämnas in senast den 31 maj。"
+ },
+ {
+  "answer": 2,
+  "ar": "كلمة legitimation اسم مفرد من الجنس المشترك ويشير إلى وثيقة الفاعل نفسه، لذا نستخدم sin. لذلك نقول Varje deltagare ska ta med sin legitimation.",
+  "en": "Legitimation is a common-gender singular noun referring to the subject's own document, so sin is used. Hence Varje deltagare ska ta med sin legitimation.",
+  "options": [
+   "sitt",
+   "sina",
+   "sin",
+   "henne"
+  ],
+  "q": "Varje deltagare ska ta med ___ legitimation.",
+  "topic": "sin/sitt/sina: kongruens med substantivet",
+  "zh": "legitimation 是共性单数名词，且指的是主语自己持有的证件，所以用 sin。因此应说 Varje deltagare ska ta med sin legitimation。"
+ },
+ {
+  "answer": 0,
+  "ar": "الأطفال هم أطفال الفاعل Föräldrarna أنفسهم، وكلمة barn هنا جمع، لذا نستخدم sina لا deras التي تشير إلى أطفال غيرهم. لذلك نقول Föräldrarna hämtade sina egna barn.",
+  "en": "The children belong to the subject Föräldrarna and barn is plural here, so sina is used, not deras, which would refer to someone else's children. Hence Föräldrarna hämtade sina egna barn.",
+  "options": [
+   "sina",
+   "sin",
+   "sitt",
+   "deras"
+  ],
+  "q": "Föräldrarna hämtade ___ egna barn på förskolan, inte någon annans barn.",
+  "topic": "sina kontra deras",
+  "zh": "孩子是主语 Föräldrarna 自己的孩子，且 barn 在这里是复数，所以用 sina，不能用表示他人所有的 deras。因此应说 Föräldrarna hämtade sina egna barn。"
+ },
+ {
+  "answer": 1,
+  "ar": "الكلب يخص hon، لكن فاعل عبارة المصدر هو honom، ولو استخدمنا sin لأشارت إلى كلبه هو. لذلك الصحيح hennes hund.",
+  "en": "The dog belongs to hon, but the subject of the infinitive phrase is honom; sin would refer to his own dog. Hence hennes hund is correct.",
+  "options": [
+   "sin",
+   "hennes",
+   "sitt",
+   "sina"
+  ],
+  "q": "Hunden var hennes, så hon bad honom att ta hand om ___ hund medan hon var bortrest.",
+  "topic": "hennes när ägaren inte är subjekt",
+  "zh": "狗属于 hon，但不定式短语的主语是 honom；如果用 sin，就会指 honom 自己的狗。因此要用 hennes，应说 ta hand om hennes hund。"
+ },
+ {
+  "answer": 2,
+  "ar": "بعد ضمير الملكية Min يأتي الاسم في صيغة النكرة دون لاحقة التعريف. لذلك نقول Min nya bil لا Min nya bilen.",
+  "en": "After the possessive pronoun Min, the noun takes the indefinite form without the definite ending. Hence Min nya bil, not Min nya bilen.",
+  "options": [
+   "bilen",
+   "bilar",
+   "bil",
+   "bils"
+  ],
+  "q": "Min nya ___ står utanför huset.",
+  "topic": "obestämd form efter possessivpronomen",
+  "zh": "物主代词 Min 后面的名词要用不定形式，不能再加定冠词词尾。因此应说 Min nya bil，而不是 Min nya bilen。"
+ },
+ {
+  "answer": 3,
+  "ar": "بعد اسم الإشارة den här يأتي الاسم في صيغة المعرفة. لذلك نقول Den här texten är svår att förstå.",
+  "en": "After the demonstrative den här, the noun takes the definite form. Hence Den här texten är svår att förstå.",
+  "options": [
+   "text",
+   "texter",
+   "textens",
+   "texten"
+  ],
+  "q": "Den här ___ är svår att förstå.",
+  "topic": "bestämd form efter den här",
+  "zh": "指示说法 den här 后面的名词要用定指形式。因此应说 Den här texten är svår att förstå。"
+ },
+ {
+  "answer": 1,
+  "ar": "كلمة beslut اسم محايد، لذا أداة النكرة هي ett، بما يتوافق مع الصفة viktigt. لذلك نقول Det är ett viktigt beslut.",
+  "en": "Beslut is a neuter noun, so the indefinite article is ett, matching the adjective viktigt. Hence Det är ett viktigt beslut.",
+  "options": [
+   "en",
+   "ett",
+   "den",
+   "det"
+  ],
+  "q": "Det är ___ viktigt beslut för kommunen.",
+  "topic": "en/ett: ett beslut",
+  "zh": "beslut 是中性名词，不定冠词用 ett，形容词 viktigt 也与之呼应。因此应说 Det är ett viktigt beslut。"
+ },
+ {
+  "answer": 3,
+  "ar": "كلمة lägenhet اسم من الجنس المشترك، لذا الأداة en والصفة بصيغة الجنس المشترك liten. لذلك نقول Hon köpte en liten lägenhet i centrum.",
+  "en": "Lägenhet is a common-gender noun, so the article is en and the adjective takes the common-gender form liten. Hence Hon köpte en liten lägenhet i centrum.",
+  "options": [
+   "ett litet",
+   "en litet",
+   "ett liten",
+   "en liten"
+  ],
+  "q": "Hon köpte ___ lägenhet i centrum.",
+  "topic": "en/ett och adjektivkongruens",
+  "zh": "lägenhet 是共性名词，不定冠词用 en，形容词用共性形式 liten。因此应说 Hon köpte en liten lägenhet i centrum。"
+ },
+ {
+  "answer": 2,
+  "ar": "بين أداة التعريف Den والاسم المعرّف vägen تأتي الصفة في صيغة المعرفة smala. لذلك نقول Den smala vägen är avstängd.",
+  "en": "Between the definite article Den and the definite noun vägen, the adjective takes the definite form smala. Hence Den smala vägen är avstängd.",
+  "options": [
+   "smal",
+   "smalt",
+   "smala",
+   "smalast"
+  ],
+  "q": "Den ___ vägen är avstängd för trafik.",
+  "topic": "adjektiv i bestämd form",
+  "zh": "在定冠词 Den 和定指名词 vägen 之间，形容词要用定指形式 smala。因此应说 Den smala vägen är avstängd。"
+ },
+ {
+  "answer": 0,
+  "ar": "الفاعل Barnen جمع، لذا تأتي الصفة الخبرية أيضا بصيغة الجمع trötta. لذلك نقول Barnen är trötta efter den långa utflykten.",
+  "en": "The subject Barnen is plural, so the predicative adjective also takes the plural form trötta. Hence Barnen är trötta efter den långa utflykten.",
+  "options": [
+   "trötta",
+   "trött",
+   "tröttet",
+   "tröttaste"
+  ],
+  "q": "Barnen är ___ efter den långa utflykten.",
+  "topic": "adjektiv i plural som predikatsfyllnad",
+  "zh": "主语 Barnen 是复数，作表语的形容词也要用复数形式 trötta。因此应说 Barnen är trötta efter den långa utflykten。"
+ },
+ {
+  "answer": 1,
+  "ar": "التعبير الثابت هو intresserad av بمعنى مهتم بشيء ما. لذلك نقول Hon är intresserad av historia och språk.",
+  "en": "The fixed collocation is intresserad av, meaning interested in something. Hence Hon är intresserad av historia och språk.",
+  "options": [
+   "på",
+   "av",
+   "för",
+   "om"
+  ],
+  "q": "Hon är intresserad ___ historia och språk.",
+  "topic": "preposition: intresserad av",
+  "zh": "固定搭配是 intresserad av，表示对某事感兴趣。因此应说 Hon är intresserad av historia och språk。"
+ },
+ {
+  "answer": 0,
+  "ar": "التعبير الثابت هو vänta på بمعنى انتظار شخص أو شيء. لذلك نقول Vi väntar på svar från myndigheten.",
+  "en": "The fixed collocation is vänta på, meaning to wait for someone or something. Hence Vi väntar på svar från myndigheten.",
+  "options": [
+   "på",
+   "av",
+   "till",
+   "för"
+  ],
+  "q": "Vi väntar ___ svar från myndigheten.",
+  "topic": "preposition: vänta på",
+  "zh": "固定搭配是 vänta på，表示等待某人或某事。因此应说 Vi väntar på svar från myndigheten。"
+ },
+ {
+  "answer": 3,
+  "ar": "التعبير الثابت هو leda till بمعنى يؤدي إلى نتيجة ما. لذلك نقول Brist på sömn kan leda till allvarliga problem.",
+  "en": "The fixed collocation is leda till, meaning to lead to a result. Hence Brist på sömn kan leda till allvarliga problem.",
+  "options": [
+   "för",
+   "på",
+   "av",
+   "till"
+  ],
+  "q": "Brist på sömn kan leda ___ allvarliga problem.",
+  "topic": "preposition: leda till",
+  "zh": "固定搭配是 leda till，表示导致某种结果。因此应说 Brist på sömn kan leda till allvarliga problem。"
+ },
+ {
+  "answer": 1,
+  "ar": "التعبير الثابت هو nöjd med بمعنى راضٍ عن شيء ما، ومع الفاعل الجمع تكون الصفة nöjda. لذلك نقول Vi är nöjda med resultatet.",
+  "en": "The fixed collocation is nöjd med, meaning satisfied with something; with a plural subject the adjective is nöjda. Hence Vi är nöjda med resultatet.",
+  "options": [
+   "av",
+   "med",
+   "på",
+   "för"
+  ],
+  "q": "Vi är nöjda ___ resultatet av undersökningen.",
+  "topic": "preposition: nöjd med",
+  "zh": "固定搭配是 nöjd med，表示对某事满意；主语是复数，形容词用 nöjda。因此应说 Vi är nöjda med resultatet。"
+ },
+ {
+  "answer": 0,
+  "ar": "التعبير الثابت هو rädd för بمعنى خائف من شيء ما. لذلك نقول Barnet är rädd för mörkret.",
+  "en": "The fixed collocation is rädd för, meaning afraid of something. Hence Barnet är rädd för mörkret.",
+  "options": [
+   "för",
+   "av",
+   "till",
+   "med"
+  ],
+  "q": "Barnet är rädd ___ mörkret.",
+  "topic": "preposition: rädd för",
+  "zh": "固定搭配是 rädd för，表示害怕某事。因此应说 Barnet är rädd för mörkret。"
+ },
+ {
+  "answer": 3,
+  "ar": "التعبير الثابت هو delta i بمعنى المشاركة في نشاط أو دورة. لذلك نقول Hon deltar i kursen varje vecka.",
+  "en": "The fixed collocation is delta i, meaning to participate in an activity or course. Hence Hon deltar i kursen varje vecka.",
+  "options": [
+   "av",
+   "till",
+   "med",
+   "i"
+  ],
+  "q": "Hon deltar ___ kursen varje vecka.",
+  "topic": "preposition: delta i",
+  "zh": "固定搭配是 delta i，表示参加某项活动或课程。因此应说 Hon deltar i kursen varje vecka。"
+ },
+ {
+  "answer": 1,
+  "ar": "يُعبَّر عن مشكلة متنامية باسم الفاعل växande صفةً قبل الاسم المحايد problem. لذلك نقول ett växande problem.",
+  "en": "A growing problem is expressed with the present participle växande as an attributive adjective before the neuter noun problem. Hence ett växande problem.",
+  "options": [
+   "växt",
+   "växande",
+   "växer",
+   "växa"
+  ],
+  "q": "Arbetslösheten är ett ___ problem i regionen.",
+  "topic": "presens particip som adjektiv",
+  "zh": "表示正在增长的问题，用现在分词 växande 作定语，放在中性名词 problem 之前。因此应说 ett växande problem。"
+ },
+ {
+  "answer": 3,
+  "ar": "كلمة huset مفرد محايد، لذا يأتي اسم المفعول بصيغة المحايد byggt. لذلك نقول Huset är byggt av trä och tegel.",
+  "en": "Huset is neuter singular, so the past participle takes the neuter form byggt. Hence Huset är byggt av trä och tegel.",
+  "options": [
+   "byggd",
+   "byggda",
+   "bygga",
+   "byggt"
+  ],
+  "q": "Huset är ___ av trä och tegel.",
+  "topic": "perfekt particip: kongruens med ett-ord",
+  "zh": "huset 是中性单数，过去分词要用中性形式 byggt。因此应说 Huset är byggt av trä och tegel。"
+ },
+ {
+  "answer": 0,
+  "ar": "كلمة dokumenten جمع معرّف، لذا يأتي اسم المفعول بصيغة الجمع المعرّف underskrivna. لذلك نقول De underskrivna dokumenten ska arkiveras i morgon.",
+  "en": "Dokumenten is definite plural, so the past participle takes the definite plural form underskrivna. Hence De underskrivna dokumenten ska arkiveras i morgon.",
+  "options": [
+   "underskrivna",
+   "underskriven",
+   "underskrivet",
+   "underskriva"
+  ],
+  "q": "De ___ dokumenten ska arkiveras i morgon.",
+  "topic": "perfekt particip i bestämd plural",
+  "zh": "dokumenten 是定指复数，过去分词要用定指复数形式 underskrivna。因此应说 De underskrivna dokumenten ska arkiveras i morgon。"
+ },
+ {
+  "answer": 2,
+  "ar": "هذا افتراض مخالف لما حدث في الماضي، لذا تستخدم الجملة الرئيسية skulle ha مع صيغة supinum وهي hjälpt. لذلك نقول Om han hade vetat det, skulle han ha hjälpt till.",
+  "en": "This is a counterfactual about the past, so the main clause uses skulle ha plus the supine hjälpt. Hence Om han hade vetat det, skulle han ha hjälpt till.",
+  "options": [
+   "ska",
+   "hade",
+   "skulle",
+   "vill"
+  ],
+  "q": "Om han hade vetat det, ___ han ha hjälpt till.",
+  "topic": "konditionalis: skulle ha + supinum",
+  "zh": "这是与过去事实相反的假设，主句用 skulle ha 加动词的 supinum 形式 hjälpt。因此应说 Om han hade vetat det, skulle han ha hjälpt till。"
+ },
+ {
+  "answer": 3,
+  "ar": "الجملة الموصولة ينقصها مفعول به يشير إلى Boken، لذا نستخدم ضمير الوصل som. لذلك نقول Boken som jag läste i går var mycket spännande.",
+  "en": "The relative clause lacks an object referring to Boken, so the relative pronoun som is used. Hence Boken som jag läste i går var mycket spännande.",
+  "options": [
+   "där",
+   "vars",
+   "vilket",
+   "som"
+  ],
+  "q": "Boken ___ jag läste i går var mycket spännande.",
+  "topic": "relativpronomen: som som objekt",
+  "zh": "关系从句中缺少宾语，指代 Boken，用关系代词 som。因此应说 Boken som jag läste i går var mycket spännande。"
+ },
+ {
+  "answer": 1,
+  "ar": "الكلمة السابقة Sjukhuset مكان، والجملة الموصولة تقول إنها تعمل هناك، لذا نستخدم där. لذلك نقول Sjukhuset där hon arbetar ligger i Växjö.",
+  "en": "The antecedent Sjukhuset is a place and the relative clause says she works there, so där is used. Hence Sjukhuset där hon arbetar ligger i Växjö.",
+  "options": [
+   "som",
+   "där",
+   "vars",
+   "vilket"
+  ],
+  "q": "Sjukhuset ___ hon arbetar ligger i Växjö.",
+  "topic": "relativadverb: där om plats",
+  "zh": "先行词 Sjukhuset 是地点，关系从句表示她在那里工作，用 där。因此应说 Sjukhuset där hon arbetar ligger i Växjö。"
+ },
+ {
+  "answer": 2,
+  "ar": "يُعبَّر عن الملكية بـ vars ويتبعها الاسم bil مباشرة: الرجل الذي سُرقت سيارته. لذلك نقول Mannen vars bil blev stulen ringde genast polisen.",
+  "en": "Possession is expressed with vars, followed directly by the noun bil: the man whose car was stolen. Hence Mannen vars bil blev stulen ringde genast polisen.",
+  "options": [
+   "som",
+   "där",
+   "vars",
+   "vilken"
+  ],
+  "q": "Mannen ___ bil blev stulen ringde genast polisen.",
+  "topic": "relativpronomen: vars",
+  "zh": "表示那名男子的汽车被盗，所属关系用 vars，后面直接接名词 bil。因此应说 Mannen vars bil blev stulen ringde genast polisen。"
+ },
+ {
+  "answer": 0,
+  "ar": "الإشارة هنا ليست إلى اسم واحد بل إلى الواقعة السابقة كلها وهي تأخره، لذا نستخدم vilket. لذلك نقول Han kom för sent till lektionen, vilket irriterade läraren.",
+  "en": "The reference is not to a single noun but to the whole preceding fact that he was late, so vilket is used. Hence Han kom för sent till lektionen, vilket irriterade läraren.",
+  "options": [
+   "vilket",
+   "som",
+   "där",
+   "vars"
+  ],
+  "q": "Han kom för sent till lektionen, ___ irriterade läraren.",
+  "topic": "relativpronomen: vilket om hel sats",
+  "zh": "这里指代的不是某个名词，而是前面整件事他迟到这一事实，所以用 vilket。因此应说 Han kom för sent till lektionen, vilket irriterade läraren。"
+ },
+ {
+  "answer": 3,
+  "ar": "صيغة المقارنة من bra غير منتظمة وهي bättre، ويتبعها än. لذلك نقول Hennes hälsa är bättre nu än förra året.",
+  "en": "The comparative of bra is the irregular form bättre, followed by än. Hence Hennes hälsa är bättre nu än förra året.",
+  "options": [
+   "brare",
+   "bäst",
+   "godare",
+   "bättre"
+  ],
+  "q": "Hennes hälsa är ___ nu än förra året.",
+  "topic": "oregelbunden komparation: bra – bättre",
+  "zh": "bra 的比较级是不规则形式 bättre，后面接 än 表示比较。因此应说 Hennes hälsa är bättre nu än förra året。"
+ },
+ {
+  "answer": 1,
+  "ar": "للتعبير عن أنها الأكبر سنا بين جميع التلاميذ نستخدم صيغة التفضيل غير المنتظمة äldst ويتبعها av alla. لذلك نقول Hon är äldst av alla elever i klassen.",
+  "en": "Being the oldest of all the pupils takes the irregular superlative äldst, followed by av alla. Hence Hon är äldst av alla elever i klassen.",
+  "options": [
+   "äldre",
+   "äldst",
+   "gammalast",
+   "äldste"
+  ],
+  "q": "Hon är ___ av alla elever i klassen.",
+  "topic": "oregelbunden superlativ: gammal – äldst",
+  "zh": "表示在所有学生中年纪最大，用 gammal 的不规则最高级 äldst，后面接 av alla。因此应说 Hon är äldst av alla elever i klassen。"
+ },
+ {
+  "answer": 0,
+  "ar": "يُقدَّم السؤال غير المباشر بنعم أو لا بـ om، وهنا بمعنى ما إذا كان سيأتي غدا. لذلك نقول Jag undrar om han kommer i morgon.",
+  "en": "An indirect yes/no question is introduced by om, here asking whether he is coming tomorrow. Hence Jag undrar om han kommer i morgon.",
+  "options": [
+   "om",
+   "att",
+   "som",
+   "där"
+  ],
+  "q": "Jag undrar ___ han kommer i morgon.",
+  "topic": "indirekt ja/nej-fråga med om",
+  "zh": "间接的是非问句用 om 引导，相当于问他明天是否来。因此应说 Jag undrar om han kommer i morgon。"
+ },
+ {
+  "answer": 3,
+  "ar": "الجملة بعد om جملة فرعية، لذا يأتي الفاعل قبل الفعل المصرّف دون قلب للترتيب. لذلك نقول Vet du om han kommer i morgon?",
+  "en": "The clause after om is a subordinate clause, so the subject comes before the finite verb with no inversion. Hence Vet du om han kommer i morgon?",
+  "options": [
+   "kommer han",
+   "han komma",
+   "kommer",
+   "han kommer"
+  ],
+  "q": "Vet du om ___ i morgon?",
+  "topic": "ordföljd i indirekt fråga med om",
+  "zh": "om 引导的是从句，语序是主语在限定动词之前，不能倒装。因此应说 Vet du om han kommer i morgon?"
+ },
+ {
+  "answer": 0,
+  "ar": "بعد har يأتي الفعل الناقص بصيغة supinum، وصيغة vill هي velat، ويتبعها المصدر resa. لذلك نقول Han har länge velat resa till Japan.",
+  "en": "After har, the modal verb takes its supine form; for vill this is velat, followed by the infinitive resa. Hence Han har länge velat resa till Japan.",
+  "options": [
+   "velat",
+   "vill",
+   "ville",
+   "vilja"
+  ],
+  "q": "Han har länge ___ resa till Japan.",
+  "topic": "modalt hjälpverb i supinum: velat",
+  "zh": "助动词 har 后面要用情态动词的 supinum 形式，vill 的对应形式是 velat，后面接原形 resa。因此应说 Han har länge velat resa till Japan。"
+ },
+ {
+  "answer": 1,
+  "ar": "الفعل känna sig فعل انعكاسي بمعنى الشعور بحالة ما، ومع الفاعل hon يكون الضمير الانعكاسي sig. لذلك نقول Hon kände sig trött efter det långa arbetspasset.",
+  "en": "Känna sig is a reflexive verb meaning to feel a certain way; with the subject hon the reflexive pronoun is sig. Hence Hon kände sig trött efter det långa arbetspasset.",
+  "options": [
+   "henne",
+   "sig",
+   "sin",
+   "dem"
+  ],
+  "q": "Hon kände ___ trött efter det långa arbetspasset.",
+  "topic": "reflexivt verb: känna sig",
+  "zh": "känna sig 是反身动词，表示感到某种状态；主语是 hon，反身代词用 sig。因此应说 Hon kände sig trött efter det långa arbetspasset。"
+ },
+ {
+  "answer": 2,
+  "ar": "تُكتب الأسماء المركبة في السويدية كلمة واحدة، لذا تُكتب طابعة الليزر laserskrivare لا منفصلة. لذلك نقول Vi behöver en laserskrivare för att skriva ut dokumenten.",
+  "en": "Swedish compound nouns are written as one word, so laser printer is laserskrivare, not written separately. Hence Vi behöver en laserskrivare för att skriva ut dokumenten.",
+  "options": [
+   "laser skrivare",
+   "skrivare laser",
+   "laserskrivare",
+   "lasers skrivare"
+  ],
+  "q": "Vi behöver en ___ för att skriva ut dokumenten.",
+  "topic": "sammanskrivning av sammansatt substantiv",
+  "zh": "瑞典语复合名词要连写成一个词，激光打印机写作 laserskrivare，不能分开写。因此应说 Vi behöver en laserskrivare för att skriva ut dokumenten。"
+ },
+ {
+  "q": "I morse ___ hon till bussen för att hinna i tid.",
+  "options": [
+   "springde",
+   "sprang",
+   "sprungit",
+   "springa"
+  ],
+  "answer": 1,
+  "topic": "starkt verb: preteritum",
+  "zh": "动词 springa 是强变化动词，过去时是 sprang。I morse 表明事情发生在过去，因此不能用原形 springa，也不能用需要助动词的 sprungit。",
+  "en": "Springa is a strong verb whose preterite is sprang. I morse places the event in the past, so neither the infinitive springa nor the supine sprungit, which needs an auxiliary, fits.",
+  "ar": "الفعل springa فعل قوي وصيغة الماضي منه sprang. وتدل عبارة I morse على الماضي، فلا يصح المصدر springa ولا صيغة sprungit التي تحتاج إلى فعل مساعد."
+ },
+ {
+  "q": "I går ___ vi en film om Sveriges historia.",
+  "options": [
+   "har sett",
+   "se",
+   "såg",
+   "sett"
+  ],
+  "answer": 2,
+  "topic": "preteritum vid bestämd förfluten tid",
+  "zh": "I går 是明确的过去时间点，此时瑞典语用过去时 såg，不用现在完成时 har sett，也不用原形 se。",
+  "en": "I går is a definite point in the past, so Swedish uses the preterite såg, not the present perfect har sett or the infinitive se.",
+  "ar": "عبارة I går تدل على وقت محدد في الماضي، لذلك يُستخدم الماضي såg لا صيغة har sett ولا المصدر se."
+ },
+ {
+  "q": "När vi kom till stationen hade tåget redan ___.",
+  "options": [
+   "avgår",
+   "avgick",
+   "avgå",
+   "avgått"
+  ],
+  "answer": 3,
+  "topic": "pluskvamperfekt",
+  "zh": "hade 加动词的 supinum 形式构成过去完成时，表示火车在我们到达之前已经开走，因此用 avgått。",
+  "en": "Hade plus the supine forms the pluperfect. The train had already left before we arrived, so avgått is correct.",
+  "ar": "تتكون صيغة الماضي التام من hade مع صيغة supinum. فقد غادر القطار قبل وصولنا، لذلك نقول avgått."
+ },
+ {
+  "q": "Hon har redan ___ ett glas vatten.",
+  "options": [
+   "druckit",
+   "drack",
+   "dricker",
+   "dricka"
+  ],
+  "answer": 0,
+  "topic": "starkt verb: supinum",
+  "zh": "har 后面要用 supinum 形式。强变化动词 dricka 的 supinum 是 druckit，过去时则是 drack。",
+  "en": "After har, the supine is required. The strong verb dricka has the supine druckit; drack is its preterite.",
+  "ar": "بعد har تُستخدم صيغة supinum. وصيغة الفعل القوي dricka هي druckit، أما drack فهي صيغة الماضي."
+ },
+ {
+  "q": "Vi ___ träffas i morgon klockan tio; det är redan bestämt.",
+  "options": [
+   "ska att",
+   "vill att",
+   "ska",
+   "skulle att"
+  ],
+  "answer": 2,
+  "topic": "futurum med ska",
+  "zh": "表示已经决定好的计划时用 ska 加动词原形，不加 att。ska att、vill att 和 skulle att 都不是正确的形式。",
+  "en": "For a decided plan, ska is followed directly by the infinitive without att. Ska att, vill att and skulle att are not correct forms here.",
+  "ar": "للتعبير عن خطة مقررة يُستخدم ska مع المصدر مباشرة دون att. أما ska att وvill att وskulle att فليست صيغا صحيحة هنا."
+ },
+ {
+  "q": "Det ___ att regna i morgon enligt prognosen.",
+  "options": [
+   "kommer",
+   "ska",
+   "vill",
+   "måste"
+  ],
+  "answer": 0,
+  "topic": "futurum med kommer att",
+  "zh": "表示对未来的预测时可用 kommer att 加动词原形。ska、vill 和 måste 后面都不加 att。",
+  "en": "A prediction about the future can be expressed with kommer att plus the infinitive. Ska, vill and måste are not followed by att.",
+  "ar": "للتعبير عن توقع مستقبلي يُستخدم kommer att مع المصدر. أما ska وvill وmåste فلا يتبعها att."
+ },
+ {
+  "q": "___ inte att låsa dörren när du går!",
+  "options": [
+   "Glömmer",
+   "Glömt",
+   "Att glömma",
+   "Glöm"
+  ],
+  "answer": 3,
+  "topic": "imperativ",
+  "zh": "这是命令句，要用动词的命令式 Glöm，后面接 inte att 和动词原形。",
+  "en": "This is a command, so the imperative Glöm is required, followed by inte att and the infinitive.",
+  "ar": "هذه جملة أمر، لذلك يُستخدم فعل الأمر Glöm ويتبعه inte att ثم المصدر."
+ },
+ {
+  "q": "Hon måste ___ hem nu eftersom barnen väntar.",
+  "options": [
+   "att gå",
+   "gå",
+   "går",
+   "gått"
+  ],
+  "answer": 1,
+  "topic": "infinitiv utan att efter modalverb",
+  "zh": "情态动词 måste 后面直接接动词原形 gå，不加 att。",
+  "en": "The modal verb måste is followed directly by the infinitive gå, without att.",
+  "ar": "يتبع الفعل الناقص måste المصدر gå مباشرة دون att."
+ },
+ {
+  "q": "Vi bestämde oss för ___ stanna hemma i kväll.",
+  "options": [
+   "att",
+   "för",
+   "som",
+   "till"
+  ],
+  "answer": 0,
+  "topic": "infinitiv med att",
+  "zh": "bestämma sig för 后面要用 att 加动词原形，表示决定做某事。",
+  "en": "Bestämma sig för is followed by att plus the infinitive to express a decision to do something.",
+  "ar": "يتبع التعبير bestämma sig för كلمة att ثم المصدر للتعبير عن قرار بفعل شيء."
+ },
+ {
+  "q": "Jag har sett filmen och ___ att den var mycket bra.",
+  "options": [
+   "vet om",
+   "tror på",
+   "tycks",
+   "tycker"
+  ],
+  "answer": 3,
+  "topic": "tycker vid åsikt",
+  "zh": "tycker 表示基于亲身经历的看法。说话人已经看过电影，因此这里用 tycker 最合适。",
+  "en": "Tycker expresses an opinion based on experience. Since the speaker has seen the film, tycker is the right choice.",
+  "ar": "يعبر tycker عن رأي مبني على تجربة. وبما أن المتكلم شاهد الفيلم، فهو الاختيار الصحيح."
+ },
+ {
+  "q": "Jag ___ att det blir regn i morgon, men jag är inte säker.",
+  "options": [
+   "vet",
+   "tror",
+   "tycker på",
+   "tycks"
+  ],
+  "answer": 1,
+  "topic": "tror vid osäkerhet",
+  "zh": "tror 表示对尚未确定的事情的猜测或相信，后句也说明说话人不确定，因此用 tror；vet 表示确知，与不确定矛盾。",
+  "en": "Tror expresses a belief or guess about something uncertain, which matches the statement that the speaker is not sure; vet would claim certain knowledge and contradict it.",
+  "ar": "يعبر tror عن اعتقاد أو تخمين بشأن أمر غير مؤكد، وهو ما يناسب قول المتكلم إنه غير متأكد؛ أما vet فيفيد اليقين ويناقض ذلك."
+ },
+ {
+  "q": "Jag ___ resa till Norge i sommar; biljetterna är redan köpta.",
+  "options": [
+   "tycker att",
+   "tror att",
+   "tänker",
+   "tycks att"
+  ],
+  "answer": 2,
+  "topic": "tänker + infinitiv: avsikt",
+  "zh": "tänker 加动词原形表示打算或计划做某事，因此 tänker resa 表示打算去旅行。",
+  "en": "Tänker plus the infinitive expresses an intention or plan, so tänker resa means intends to travel.",
+  "ar": "يعبر tänker مع المصدر عن نية أو خطة، لذلك يعني tänker resa أنه ينوي السفر."
+ },
+ {
+  "q": "Kan du hjälpa ___ med väskan? Jag klarar det inte själv.",
+  "options": [
+   "dig",
+   "sig",
+   "min",
+   "mig"
+  ],
+  "answer": 3,
+  "topic": "objektpronomen: mig",
+  "zh": "说话人请求对方帮助自己，因此宾语要用第一人称宾格形式 mig。",
+  "en": "The speaker is asking for help for himself or herself, so the first-person object pronoun mig is required.",
+  "ar": "يطلب المتكلم المساعدة لنفسه، لذلك يُستخدم ضمير المفعول به للمتكلم mig."
+ },
+ {
+  "q": "Hon var ensam i rummet och satte ___ ner på stolen för att vila.",
+  "options": [
+   "sig",
+   "henne",
+   "hon",
+   "sin"
+  ],
+  "answer": 0,
+  "topic": "reflexivt pronomen: sig",
+  "zh": "sätta sig ner 是反身动词短语，主语是第三人称时反身代词用 sig。",
+  "en": "Sätta sig ner is a reflexive expression; with a third-person subject the reflexive pronoun is sig.",
+  "ar": "التعبير sätta sig ner انعكاسي، ومع فاعل للغائب يُستخدم الضمير الانعكاسي sig."
+ },
+ {
+  "q": "Har du ___ frågor om texten?",
+  "options": [
+   "någon",
+   "något",
+   "några",
+   "någonting"
+  ],
+  "answer": 2,
+  "topic": "några före plural",
+  "zh": "frågor 是复数名词，前面要用复数形式 några。någon 和 något 用于单数。",
+  "en": "Frågor is plural, so the plural form några is needed. Någon and något are singular.",
+  "ar": "كلمة frågor جمع، لذلك يلزم الشكل några. أما någon وnågot فللمفرد."
+ },
+ {
+  "q": "Det finns ___ mjölk kvar i kylskåpet.",
+  "options": [
+   "inget",
+   "ingen",
+   "inga",
+   "något"
+  ],
+  "answer": 1,
+  "topic": "ingen före en-ord",
+  "zh": "mjölk 是以 en 为冠词的名词，否定形式用 ingen。inget 用于以 ett 为冠词的名词，inga 用于复数。",
+  "en": "Mjölk is an en-word, so the negative form is ingen. Inget is for ett-words and inga for plurals.",
+  "ar": "كلمة mjölk من كلمات en، لذلك صيغة النفي هي ingen. أما inget فللكلمات ett وinga للجمع."
+ },
+ {
+  "q": "___ eleverna var närvarande i dag.",
+  "options": [
+   "Allt",
+   "Alla",
+   "All",
+   "Varje"
+  ],
+  "answer": 1,
+  "topic": "alla + bestämd plural",
+  "zh": "alla 后面接定指复数 eleverna，表示全体学生。allt 用于不可数或中性单数，varje 后面接单数。",
+  "en": "Alla is followed by the definite plural eleverna, meaning all the pupils. Allt is for uncountables and varje takes a singular noun.",
+  "ar": "يتبع alla جمع معرّف هو eleverna بمعنى جميع التلاميذ. أما allt فلغير المعدود وvarje يتبعه مفرد."
+ },
+ {
+  "q": "___ morgon utan undantag tar hon en promenad.",
+  "options": [
+   "Alla",
+   "Allt",
+   "Varannan",
+   "Varje"
+  ],
+  "answer": 3,
+  "topic": "varje + singular",
+  "zh": "varje 后面接单数名词 morgon，表示每一个早晨。varannan 表示每隔一个，与 utan undantag 矛盾。",
+  "en": "Varje takes the singular noun morgon and means every morning. Varannan means every other one, which contradicts utan undantag.",
+  "ar": "يتبع varje اسم مفرد هو morgon ويعني كل صباح. أما varannan فيعني كل صباحين، وهو ما يناقض utan undantag."
+ },
+ {
+  "q": "Det var så ___ folk på torget att det var svårt att ta sig fram.",
+  "options": [
+   "mycket",
+   "flera",
+   "få",
+   "lite"
+  ],
+  "answer": 0,
+  "topic": "mycket före oräknebart substantiv",
+  "zh": "folk 在这里是不可数名词，表示人群，因此用 mycket。få 用于可数复数，flera folk 也不成立。",
+  "en": "Folk is uncountable here, referring to a crowd, so mycket is correct. Få is used with countable plurals, and flera folk does not work here.",
+  "ar": "كلمة folk هنا غير معدودة وتدل على حشد، لذلك يُستخدم mycket. أما få فللجمع المعدود، ولا يصح flera folk هنا."
+ },
+ {
+  "q": "Bara ___ elever kom till lektionen; de flesta var sjuka.",
+  "options": [
+   "lite",
+   "mycket",
+   "få",
+   "många"
+  ],
+  "answer": 2,
+  "topic": "få före räknebar plural",
+  "zh": "elever 是可数复数，表示数量少时用 få。lite 和 mycket 用于不可数名词。",
+  "en": "Elever is a countable plural, so a small number is expressed with få. Lite and mycket go with uncountables.",
+  "ar": "كلمة elever جمع معدود، لذلك يُعبَّر عن العدد القليل بـ få. أما lite وmycket فلغير المعدود."
+ },
+ {
+  "q": "Hon ___ till arbetet varje dag.",
+  "options": [
+   "alltid går",
+   "alltid gå",
+   "gå alltid",
+   "går alltid"
+  ],
+  "answer": 3,
+  "topic": "adverbialets plats i huvudsats",
+  "zh": "在主句中，限定动词 går 放在主语之后，频率副词 alltid 放在限定动词之后。",
+  "en": "In a main clause the finite verb går follows the subject, and the frequency adverb alltid comes after the finite verb.",
+  "ar": "في الجملة الرئيسية يأتي الفعل المصرّف går بعد الفاعل، ويأتي ظرف التكرار alltid بعد الفعل المصرّف."
+ },
+ {
+  "q": "Vi stannade hemma ___ det regnade kraftigt.",
+  "options": [
+   "därför",
+   "eftersom",
+   "trots",
+   "även"
+  ],
+  "answer": 1,
+  "topic": "subjunktion: eftersom",
+  "zh": "eftersom 引导原因从句，说明留在家里的原因。därför 单独使用时是副词，不能这样引导从句；trots 和 även 后面也不能直接接从句。",
+  "en": "Eftersom introduces a clause of reason explaining why we stayed at home. Därför on its own is an adverb and cannot introduce the clause in this way, and trots and även cannot be followed directly by a clause.",
+  "ar": "تقدم eftersom جملة سببية توضح سبب البقاء في البيت. أما därför وحدها فهي ظرف ولا تقدم الجملة بهذا الشكل، ولا يتبع trots وäven جملة مباشرة."
+ },
+ {
+  "q": "___ han var sjuk gick han till arbetet.",
+  "options": [
+   "Trots",
+   "Därför",
+   "Trots att",
+   "För"
+  ],
+  "answer": 2,
+  "topic": "subjunktion: trots att",
+  "zh": "trots att 表示让步：尽管生病，他还是去上班了。单独的 trots、därför 和 för 后面都不能这样直接接从句。",
+  "en": "Trots att expresses concession: although he was ill, he went to work. Trots, därför and för on their own cannot be followed directly by a clause in this way.",
+  "ar": "تعبر trots att عن التنازل: رغم مرضه ذهب إلى العمل. أما trots وdärför وför وحدها فلا يتبعها جملة مباشرة بهذا الشكل."
+ },
+ {
+  "q": "___ det skulle regna i morgon tänker vi åka ändå.",
+  "options": [
+   "Även om",
+   "Trots",
+   "Eftersom",
+   "Medan"
+  ],
+  "answer": 0,
+  "topic": "subjunktion: även om",
+  "zh": "även om 加 skulle 表示假设的让步：即使明天下雨，我们还是打算去。单独的 trots 后面不能直接接从句。",
+  "en": "Även om with skulle expresses a hypothetical concession: even if it were to rain tomorrow, we still plan to go. Trots on its own cannot be followed directly by a clause.",
+  "ar": "تعبر även om مع skulle عن تنازل افتراضي: حتى لو أمطرت غدا سنذهب. أما trots وحدها فلا يتبعها جملة مباشرة."
+ },
+ {
+  "q": "Tvätta händerna ___ du äter, så att de är rena när du börjar äta.",
+  "options": [
+   "efter att",
+   "medan",
+   "innan",
+   "trots att"
+  ],
+  "answer": 2,
+  "topic": "subjunktion: innan",
+  "zh": "innan 表示在吃饭之前洗手，符合动作顺序。efter att 后面通常要用完成形式，而且顺序也相反。",
+  "en": "Innan means wash your hands before you eat, which gives the right sequence. Efter att would normally need a perfect form and would reverse the order.",
+  "ar": "تعني innan اغسل يديك قبل أن تأكل، وهو الترتيب الصحيح. أما efter att فيحتاج عادة إلى صيغة تامة ويعكس الترتيب."
+ },
+ {
+  "q": "Vi var mätta och belåtna. ___ vi hade ätit gick vi ut på en promenad.",
+  "options": [
+   "Innan att",
+   "Därför",
+   "Även",
+   "Efter att"
+  ],
+  "answer": 3,
+  "topic": "subjunktion: efter att",
+  "zh": "efter att 加过去完成时 hade ätit，表示吃完之后才出去散步。",
+  "en": "Efter att with the pluperfect hade ätit shows that the walk happened after the meal was finished.",
+  "ar": "تدل efter att مع الماضي التام hade ätit على أن النزهة حدثت بعد انتهاء الأكل."
+ },
+ {
+  "q": "___ hon lagade mat lyssnade hon samtidigt på radio.",
+  "options": [
+   "Innan",
+   "Medan",
+   "Efter att",
+   "Trots"
+  ],
+  "answer": 1,
+  "topic": "subjunktion: medan",
+  "zh": "medan 表示两个动作同时发生，与 samtidigt 相呼应。",
+  "en": "Medan shows that two actions happen at the same time, matching samtidigt.",
+  "ar": "تدل medan على حدوث فعلين في الوقت نفسه، وهو ما يناسب samtidigt."
+ },
+ {
+  "q": "Hon bor ___ Stockholm sedan många år.",
+  "options": [
+   "i",
+   "på",
+   "till",
+   "av"
+  ],
+  "answer": 0,
+  "topic": "preposition vid ortnamn",
+  "zh": "表示居住在某个城市时用介词 i，因此说 bor i Stockholm。",
+  "en": "Living in a city is expressed with the preposition i, hence bor i Stockholm.",
+  "ar": "يُعبَّر عن السكن في مدينة بحرف الجر i، لذلك نقول bor i Stockholm."
+ },
+ {
+  "q": "Mötet är ___ måndag klockan nio.",
+  "options": [
+   "på",
+   "i",
+   "till",
+   "vid"
+  ],
+  "answer": 0,
+  "topic": "preposition vid veckodag",
+  "zh": "表示在星期几时用介词 på，因此说 på måndag。",
+  "en": "A day of the week takes the preposition på, hence på måndag.",
+  "ar": "يأخذ يوم الأسبوع حرف الجر på، لذلك نقول på måndag."
+ },
+ {
+  "q": "___ huvudstad är Stockholm.",
+  "options": [
+   "Sverige",
+   "Svenska",
+   "Sveriges",
+   "Svenskas"
+  ],
+  "answer": 2,
+  "topic": "genitiv -s",
+  "zh": "表示所属关系时，专有名词 Sverige 后面加词尾构成所有格 Sveriges。",
+  "en": "Possession is expressed by adding the genitive ending to the proper noun Sverige, giving Sveriges.",
+  "ar": "يُعبَّر عن الملكية بإضافة نهاية الإضافة إلى اسم العلم Sverige فيصبح Sveriges."
+ },
+ {
+  "q": "De här ___ är nya och mycket intressanta.",
+  "options": [
+   "böcker",
+   "boken",
+   "bok",
+   "böckerna"
+  ],
+  "answer": 3,
+  "topic": "bestämd plural efter de här",
+  "zh": "de här 后面要用定指复数形式 böckerna。",
+  "en": "De här is followed by the definite plural form böckerna.",
+  "ar": "يتبع de här جمع معرّف هو böckerna."
+ },
+ {
+  "q": "Hon föredrar det ___ framför det gamla.",
+  "options": [
+   "ny",
+   "nya",
+   "nytt",
+   "nye"
+  ],
+  "answer": 1,
+  "topic": "substantiverat adjektiv: det nya",
+  "zh": "det 后面形容词要用定指形式 nya，这里 det nya 表示新的那个，与 det gamla 相对。",
+  "en": "After det the adjective takes the definite form nya; det nya means the new one, contrasting with det gamla.",
+  "ar": "بعد det يأخذ الصفة الشكل المعرّف nya، ويعني det nya الشيء الجديد مقابل det gamla."
+ },
+ {
+  "q": "Det ___ många sjöar i Sverige.",
+  "options": [
+   "blir",
+   "har",
+   "finns",
+   "gör"
+  ],
+  "answer": 2,
+  "topic": "det finns",
+  "zh": "表示某地存在某物时用 det finns，因此说 det finns många sjöar。",
+  "en": "Existence in a place is expressed with det finns, hence det finns många sjöar.",
+  "ar": "يُعبَّر عن وجود شيء في مكان بـ det finns، لذلك نقول det finns många sjöar."
+ },
+ {
+  "q": "I Sverige ___ man mycket kaffe.",
+  "options": [
+   "dricker",
+   "dricks",
+   "druckit",
+   "att dricka"
+  ],
+  "answer": 0,
+  "topic": "man + aktiv form",
+  "zh": "man 作主语时动词要用主动形式 dricker。dricks 是被动形式，不能与 man 这样连用。",
+  "en": "With man as subject the verb is active: man dricker. Dricks is passive and cannot be used with man in this way.",
+  "ar": "مع man فاعلا يكون الفعل بصيغة المعلوم: man dricker. أما dricks فهي صيغة مجهول ولا تُستخدم مع man بهذا الشكل."
+ },
+ {
+  "q": "Var ___ du någonstans?",
+  "options": [
+   "du bor",
+   "bor",
+   "bo",
+   "bott"
+  ],
+  "answer": 1,
+  "topic": "ordföljd i direkt fråga",
+  "zh": "直接疑问句中疑问词 var 后面紧跟限定动词 bor，然后才是主语 du。",
+  "en": "In a direct question the finite verb bor comes immediately after the question word var, before the subject du.",
+  "ar": "في السؤال المباشر يأتي الفعل المصرّف bor مباشرة بعد كلمة الاستفهام var وقبل الفاعل du."
+ },
+ {
+  "q": "Jag har ___ pengar kvar, så jag kan inte köpa biljetten.",
+  "options": [
+   "ingen",
+   "inget",
+   "någonting",
+   "inga"
+  ],
+  "answer": 3,
+  "topic": "negation: inga + plural",
+  "zh": "pengar 是复数名词，否定形式用 inga。ingen 和 inget 用于单数。",
+  "en": "Pengar is plural, so the negative form is inga. Ingen and inget are singular.",
+  "ar": "كلمة pengar جمع، لذلك صيغة النفي هي inga. أما ingen وinget فللمفرد."
+ },
+ {
+  "q": "Jag ___ om att läsa böcker på kvällen.",
+  "options": [
+   "håller",
+   "ser",
+   "väntar",
+   "tycker"
+  ],
+  "answer": 3,
+  "topic": "partikelverb: tycka om",
+  "zh": "tycka om 是小品词动词，表示喜欢，因此说 tycker om att läsa。",
+  "en": "Tycka om is a particle verb meaning to like, hence tycker om att läsa.",
+  "ar": "الفعل tycka om فعل ذو أداة ويعني يحب، لذلك نقول tycker om att läsa."
+ },
+ {
+  "q": "Hon ___ på att laga mat just nu, så hon kan inte svara i telefon.",
+  "options": [
+   "hålls",
+   "hållit",
+   "håller",
+   "hålla"
+  ],
+  "answer": 2,
+  "topic": "partikelverb: hålla på att",
+  "zh": "håller på att 加动词原形表示正在做某事，与 just nu 相呼应。",
+  "en": "Håller på att plus the infinitive expresses an action in progress, matching just nu.",
+  "ar": "يعبر håller på att مع المصدر عن فعل جارٍ الآن، وهو ما يناسب just nu."
+ },
+ {
+  "q": "Det beror helt ___ vädret om vi kan åka i morgon.",
+  "options": [
+   "på",
+   "av",
+   "för",
+   "om"
+  ],
+  "answer": 0,
+  "topic": "verb + preposition: bero på",
+  "zh": "bero 后面固定接介词 på，表示取决于。",
+  "en": "Bero is followed by the fixed preposition på, meaning to depend on.",
+  "ar": "يتبع bero حرف الجر الثابت på بمعنى يعتمد على."
+ },
+ {
+  "q": "Gruppen består ___ fem personer från olika länder.",
+  "options": [
+   "på",
+   "av",
+   "med",
+   "för"
+  ],
+  "answer": 1,
+  "topic": "verb + preposition: bestå av",
+  "zh": "bestå 后面固定接介词 av，表示由……组成。",
+  "en": "Bestå is followed by the fixed preposition av, meaning to consist of.",
+  "ar": "يتبع bestå حرف الجر الثابت av بمعنى يتكون من."
+ },
+ {
+  "answer": 2,
+  "ar": "عندما تبدأ الجملة بجملة فرعية مع eftersom يأتي الفعل المصرّف kom في بداية الجملة الرئيسية ثم الفاعل hon. لذلك نقول kom hon sent.",
+  "en": "When an eftersom-clause is fronted, the main clause begins with the finite verb kom, followed by the subject hon. Hence kom hon sent.",
+  "options": [
+   "hon kom sent",
+   "sent hon kom",
+   "kom hon sent",
+   "hon sent kom"
+  ],
+  "q": "Eftersom bussen var sen, ___ till arbetet.",
+  "topic": "ordföljd huvudsats efter bisats",
+  "zh": "句首是 eftersom 引导的从句时，主句的限定动词 kom 要紧跟其后，主语 hon 放在动词之后。因此应说 kom hon sent。"
+ },
+ {
+  "answer": 0,
+  "ar": "في الجملة الفرعية مع om تأتي كلمة النفي inte قبل الفعل المصرّف hade. لذلك نقول om eleverna inte hade förstått uppgiften.",
+  "en": "In the om-clause, the negating adverb inte comes before the finite verb hade. Hence om eleverna inte hade förstått uppgiften.",
+  "options": [
+   "inte hade förstått",
+   "hade inte förstått",
+   "inte förstått hade",
+   "hade förstått inte"
+  ],
+  "q": "Läraren frågade om eleverna ___ uppgiften.",
+  "topic": "BIFF i bisats",
+  "zh": "在 om 引导的从句中，否定词 inte 放在限定动词 hade 之前。因此应说 om eleverna inte hade förstått uppgiften。"
+ },
+ {
+  "answer": 3,
+  "ar": "عندما يُقدَّم المفعول به Den filmen في بداية الجملة يأتي الفعل المصرّف har بعده مباشرة ثم الفاعل jag. لذلك نقول Den filmen har jag sett.",
+  "en": "When the object Den filmen is fronted, the finite verb har follows it immediately and the subject jag comes after the verb. Hence Den filmen har jag sett.",
+  "options": [
+   "jag har sett",
+   "har sett jag",
+   "jag sett har",
+   "har jag sett"
+  ],
+  "q": "Den filmen ___ redan.",
+  "topic": "inversion efter frontat objekt",
+  "zh": "宾语 Den filmen 提到句首时，限定动词 har 紧随其后，主语 jag 放在动词之后。因此应说 Den filmen har jag sett。"
+ },
+ {
+  "answer": 1,
+  "ar": "الجسر بُني على يد آخرين والحدث في الماضي، لذلك نستخدم صيغة المبني للمجهول في الماضي byggdes. أما byggde فتحتاج إلى فاعل يقوم بالبناء.",
+  "en": "The bridge was built by others and the event is in the past, so the past-tense passive byggdes is required. The active byggde would need a builder as subject.",
+  "options": [
+   "byggs",
+   "byggdes",
+   "byggde",
+   "byggt"
+  ],
+  "q": "Bron ___ under förra året och öppnades i maj.",
+  "topic": "passiv i preteritum",
+  "zh": "桥是被建造的，且事情发生在去年，要用过去时的被动形式 byggdes。主动形式 byggde 需要执行者作主语。"
+ },
+ {
+  "answer": 0,
+  "ar": "كلمة nycklar جمع، وللدلالة على مفاتيح الفاعلة hon نفسها نستخدم صيغة الجمع sina مع egna. لذلك نقول sina egna nycklar.",
+  "en": "Nycklar is plural, and for the subject hon's own keys the plural possessive sina is used, matching egna. Hence sina egna nycklar.",
+  "options": [
+   "sina",
+   "sin",
+   "sitt",
+   "sig"
+  ],
+  "q": "Hon lade ___ egna nycklar i väskan innan hon gick.",
+  "topic": "pronomen sin/sina",
+  "zh": "nycklar 是复数，指主语 hon 自己的钥匙时要用复数形式 sina，并与 egna 搭配。因此应说 sina egna nycklar。"
+ },
+ {
+  "answer": 0,
+  "ar": "الفراغ فاعل للفعل måste، وصيغة الفاعل للجمع هي De، أما Dem فتُستخدم مفعولاً به فقط. لذلك نقول De som anländer sent.",
+  "en": "The blank is the subject of måste, and the plural subject form is De; Dem is only an object form. Hence De som anländer sent.",
+  "options": [
+   "De",
+   "Dem",
+   "Deras",
+   "Dess"
+  ],
+  "q": "___ som anländer sent måste anmäla sig i receptionen.",
+  "topic": "de/dem som subjekt",
+  "zh": "空缺处是 måste 的主语，复数主语形式是 De；Dem 只能作宾语。因此应说 De som anländer sent。"
+ },
+ {
+  "answer": 3,
+  "ar": "كلمة frågor جمع معدود، لذلك نستخدم några بمعنى أيّ في هذا السياق المنفي، أما någon وnågot فللمفرد. لذلك نقول hade några frågor.",
+  "en": "Frågor is a countable plural, so 'any' is några in this negative context; någon and något are singular. Hence hade några frågor.",
+  "options": [
+   "någon",
+   "något",
+   "ingen",
+   "några"
+  ],
+  "q": "Ingen av deltagarna hade ___ frågor efter föreläsningen.",
+  "topic": "någon/ingen: några",
+  "zh": "frågor 是复数可数名词，否定句中表示一些要用 några；någon 和 något 是单数形式。因此应说 hade några frågor。"
+ },
+ {
+  "answer": 1,
+  "ar": "المقصود السماء المعروفة التي يراها الجميع، لذلك نستخدم الصيغة المعرّفة himlen. أما himmel المجردة أو en himmel فلا تناسبان هذا التعبير الثابت.",
+  "en": "The sky everyone can see takes the definite form himlen. The bare himmel or indefinite en himmel does not fit this established expression.",
+  "options": [
+   "himmel",
+   "himlen",
+   "en himmel",
+   "himlens"
+  ],
+  "q": "Solen skiner och ___ är blå.",
+  "topic": "artikel/bestämdhet",
+  "zh": "这里指大家都知道的那片天空，要用定指形式 himlen。光秃秃的 himmel 或不定形式 en himmel 都不符合这个固定说法。"
+ },
+ {
+  "answer": 2,
+  "ar": "كلمة förslag اسم محايد، لذلك أداة النكرة هي ett وتناسب الصفة intressant. لذلك نقول ett intressant förslag.",
+  "en": "Förslag is a neuter noun, so the indefinite article is ett, matching the adjective intressant. Hence ett intressant förslag.",
+  "options": [
+   "en",
+   "den",
+   "ett",
+   "det"
+  ],
+  "q": "Det var ___ intressant förslag, men det var för dyrt.",
+  "topic": "en/ett",
+  "zh": "förslag 是中性名词，单数不定形式前用 ett，形容词 intressant 也与之配合。因此应说 ett intressant förslag。"
+ },
+ {
+  "answer": 3,
+  "ar": "كلمة stolar جمع وتسبقها två، لذلك تأخذ الصفة صيغة الجمع röda. لذلك نقول två röda stolar.",
+  "en": "Stolar is plural, preceded by två, so the adjective takes the plural form röda. Hence två röda stolar.",
+  "options": [
+   "röd",
+   "rött",
+   "rödaste",
+   "röda"
+  ],
+  "q": "Hon köpte två ___ stolar till köket.",
+  "topic": "adjektivkongruens plural",
+  "zh": "stolar 是复数，前面又有 två，形容词要用复数形式 röda。因此应说 två röda stolar。"
+ },
+ {
+  "answer": 3,
+  "ar": "المقارنة بين ثلاثة بدائل تتطلب صيغة التفضيل العليا، وبعد det تأخذ الصيغة المعرّفة billigaste. لذلك نقول det billigaste.",
+  "en": "Comparing among three alternatives requires the superlative, and after det it takes the definite form billigaste. Hence det billigaste.",
+  "options": [
+   "billigare",
+   "billig",
+   "mer billig",
+   "billigaste"
+  ],
+  "q": "Av de tre alternativen är det första det ___.",
+  "topic": "komparation superlativ",
+  "zh": "三个选项中比较要用最高级，且前面有 det，所以用定指最高级形式 billigaste。因此应说 det billigaste。"
+ },
+ {
+  "answer": 1,
+  "ar": "التعبير الثابت هو intresserad av ولا يمكن استبدال حرف الجر. لذلك نقول intresserad av historia.",
+  "en": "The fixed expression is intresserad av, and the preposition cannot be replaced. Hence intresserad av historia.",
+  "options": [
+   "på",
+   "av",
+   "med",
+   "till"
+  ],
+  "q": "Hon är intresserad ___ historia och läser mycket om medeltiden.",
+  "topic": "prepositioner fasta uttryck",
+  "zh": "固定搭配是 intresserad av，后面的介词不能换。因此应说 intresserad av historia。"
+ },
+ {
+  "answer": 2,
+  "ar": "خلع الحذاء يُقال ta av sig، أما ta på sig فيعني لبسه، وهو عكس ما يحدث عند الوصول إلى البيت. لذلك نقول tog av sig skorna.",
+  "en": "Taking off shoes is ta av sig; ta på sig means putting them on, the opposite of what happens on arriving home. Hence tog av sig skorna.",
+  "options": [
+   "på",
+   "upp",
+   "av",
+   "in"
+  ],
+  "q": "Han tog ___ sig skorna direkt efter att han kommit hem.",
+  "topic": "partikelverb",
+  "zh": "表示脱下鞋子要用动词短语 ta av sig；ta på sig 表示穿上，与刚到家的情境相反。因此应说 tog av sig skorna。"
+ },
+ {
+  "answer": 0,
+  "ar": "الفعل gifta sig انعكاسي، ومع الفاعل de يبقى الضمير الانعكاسي sig. لذلك نقول De gifte sig.",
+  "en": "Gifta sig is a reflexive verb, and with the subject de the reflexive pronoun remains sig. Hence De gifte sig.",
+  "options": [
+   "sig",
+   "honom",
+   "oss",
+   "henne"
+  ],
+  "q": "De gifte ___ i somras efter att ha varit tillsammans i fem år.",
+  "topic": "reflexiva verb",
+  "zh": "gifta sig 是反身动词，主语是 de 时反身代词仍用 sig。因此应说 De gifte sig。"
+ },
+ {
+  "answer": 3,
+  "ar": "بعد الفعل الناقص ville يأتي المصدر åka، لا صيغة الحاضر أو الماضي أو التام. لذلك نقول ville åka hem.",
+  "en": "The modal ville is followed by the infinitive åka, not a present, past or supine form. Hence ville åka hem.",
+  "options": [
+   "åker",
+   "åkte",
+   "åkt",
+   "åka"
+  ],
+  "q": "Han ville ___ hem tidigt eftersom han var trött.",
+  "topic": "hjälpverb med infinitiv",
+  "zh": "情态动词 ville 后面接动词原形 åka，不能用现在时、过去时或完成形式。因此应说 ville åka hem。"
+ },
+ {
+  "answer": 1,
+  "ar": "جملة om تعبّر عن شرط غير واقعي في الماضي، لذلك تحتاج الجملة الرئيسية إلى skulle ha مع صيغة التام valt. لذلك نقول skulle ha valt en annan väg.",
+  "en": "The om-clause states an unreal past condition, so the main clause needs skulle ha plus the supine valt. Hence skulle ha valt en annan väg.",
+  "options": [
+   "skulle valde",
+   "skulle ha valt",
+   "skulle ha välja",
+   "har skulle valt"
+  ],
+  "q": "Om vi hade vetat det i förväg, ___ en annan väg.",
+  "topic": "konditionalis i förfluten tid",
+  "zh": "om 从句表示过去未实现的假设，主句要用 skulle ha 加完成形式 valt。因此应说 skulle ha valt en annan väg。"
+ },
+ {
+  "answer": 2,
+  "ar": "الفراغ فاعل للفعل ligger في الجملة الوصلية والكلمة السابقة boken، لذلك نستخدم som. لذلك نقول Boken som ligger på bordet.",
+  "en": "The blank is the subject of ligger in the relative clause, with boken as antecedent, so som is required. Hence Boken som ligger på bordet.",
+  "options": [
+   "där",
+   "vilket",
+   "som",
+   "vars"
+  ],
+  "q": "Boken ___ ligger på bordet tillhör Sara.",
+  "topic": "relativsatser med som",
+  "zh": "空缺处是关系从句中 ligger 的主语，先行词是 boken，所以用 som 引导。因此应说 Boken som ligger på bordet。"
+ },
+ {
+  "answer": 1,
+  "ar": "يُقدَّم السؤال غير المباشر بنعم أو لا بكلمة om لا att. لذلك نقول Vet du om tåget går i tid i dag eller inte.",
+  "en": "An indirect yes/no question is introduced by om, not att. Hence Vet du om tåget går i tid i dag eller inte.",
+  "options": [
+   "att",
+   "om",
+   "som",
+   "där"
+  ],
+  "q": "Vet du ___ tåget går i tid i dag eller inte?",
+  "topic": "indirekt fråga med om",
+  "zh": "间接是非疑问句用 om 引导，不能用 att。因此应说 Vet du om tåget går i tid i dag eller inte。"
+ },
+ {
+  "answer": 3,
+  "ar": "يُكتب الاسم المركب كلمة واحدة مع حرف ربط s بين barnbok وförfattare، وبعد en يكون نكرة. لذلك نكتب barnboksförfattare.",
+  "en": "The compound is written as one word with a linking -s- between barnbok and författare, and after en it is indefinite. Hence barnboksförfattare.",
+  "options": [
+   "barnbokförfattare",
+   "barnboks författare",
+   "barnboksförfattaren",
+   "barnboksförfattare"
+  ],
+  "q": "Han är en känd ___ och har skrivit många böcker för barn.",
+  "topic": "sammanskrivning med foge-s",
+  "zh": "复合名词要连写，且 barnbok 与 författare 之间要有连接成分 s，前面有 en 时用不定形式。因此应写 barnboksförfattare。"
+ },
+ {
+  "answer": 1,
+  "ar": "الفعل gå قوي التصريف وصيغة ماضيه غير القياسية هي gick، أما gådde فليست صيغة قياسية. لذلك نقول I går gick hon.",
+  "en": "Gå is a strong verb whose past tense is the irregular gick; gådde is not standard. Hence I går gick hon.",
+  "options": [
+   "gådde",
+   "gick",
+   "går",
+   "gått"
+  ],
+  "q": "I går ___ hon till affären för att handla.",
+  "topic": "verbformer starka verb",
+  "zh": "gå 是强变化动词，过去时是不规则形式 gick；gådde 不是标准形式。因此应说 I går gick hon。"
+ },
+ {
+  "answer": 2,
+  "ar": "يُعبَّر عن عمل مستقبلي مخطط له باستخدام ska مع المصدر flytta. لذلك نقول Nästa år ska vi flytta.",
+  "en": "A planned future action is expressed with ska plus the infinitive flytta. Hence Nästa år ska vi flytta.",
+  "options": [
+   "vilja",
+   "har",
+   "ska",
+   "var"
+  ],
+  "q": "Nästa år ___ vi flytta till en större lägenhet.",
+  "topic": "futurum med ska",
+  "zh": "表示已计划好的将来行动用 ska 加动词原形 flytta。因此应说 Nästa år ska vi flytta。"
+ },
+ {
+  "answer": 0,
+  "ar": "بعد viktigt تُقدَّم عبارة المصدر بكلمة att مع komma. لذلك نقول viktigt att komma i tid.",
+  "en": "After viktigt, the infinitive phrase is introduced by att plus komma. Hence viktigt att komma i tid.",
+  "options": [
+   "att",
+   "och",
+   "om",
+   "som"
+  ],
+  "q": "Det är viktigt ___ komma i tid till intervjun.",
+  "topic": "infinitiv med att",
+  "zh": "viktigt 后面接动词短语作说明时要用 att 加原形 komma。因此应说 viktigt att komma i tid。"
+ },
+ {
+  "answer": 0,
+  "ar": "في الجملة الرئيسية تأتي inte بعد الفعل المصرّف kan وقبل المصدر komma. لذلك نقول Jag kan inte komma.",
+  "en": "In a main clause, inte comes after the finite verb kan and before the infinitive komma. Hence Jag kan inte komma.",
+  "options": [
+   "kan inte komma",
+   "inte kan komma",
+   "kan komma inte",
+   "inte komma kan"
+  ],
+  "q": "Jag ___ i morgon eftersom jag arbetar sent.",
+  "topic": "adverbplacering i huvudsats",
+  "zh": "主句中否定词 inte 放在限定动词 kan 之后、原形 komma 之前。因此应说 Jag kan inte komma。"
+ },
+ {
+  "answer": 1,
+  "ar": "للتعبير عن اجتماع الصفتين نستخدم الزوج både ... och. لذلك نقول både teoretisk och praktisk.",
+  "en": "To say that both qualities apply, Swedish uses the correlative pair både ... och. Hence både teoretisk och praktisk.",
+  "options": [
+   "antingen",
+   "både",
+   "varken",
+   "utan"
+  ],
+  "q": "Kursen är ___ teoretisk och praktisk.",
+  "topic": "konjunktioner både–och",
+  "zh": "表示两者兼具时用 både ... och 这一对连词。因此应说 både teoretisk och praktisk。"
+ },
+ {
+  "answer": 2,
+  "ar": "للدلالة على أن السيارة للجار نستخدم صيغة الملكية Grannens قبل bil. لذلك نقول Grannens bil.",
+  "en": "To show that the car belongs to the neighbour, the genitive Grannens is placed before bil. Hence Grannens bil.",
+  "options": [
+   "Grannen",
+   "Grannar",
+   "Grannens",
+   "till grannen"
+  ],
+  "q": "Vår granne heter Erik. ___ bil står parkerad utanför huset.",
+  "topic": "genitiv",
+  "zh": "表示邻居的汽车要用所有格形式 Grannens，放在 bil 前面。因此应说 Grannens bil。"
+ },
+ {
+  "answer": 0,
+  "ar": "كلمة folk هنا اسم جماعي غير معدود، لذلك نستخدم mycket لا många التي تحتاج إلى جمع معدود. لذلك نقول mycket folk.",
+  "en": "Folk here is an uncountable collective noun, so 'a lot of' is mycket, not många, which needs a countable plural. Hence mycket folk.",
+  "options": [
+   "mycket",
+   "många",
+   "flera",
+   "varje"
+  ],
+  "q": "Det var ___ folk på torget under marknaden.",
+  "topic": "kvantifikatorer mycket/många",
+  "zh": "folk 在这里是不可数集合名词，表示很多要用 mycket，不能用修饰可数复数的 många。因此应说 mycket folk。"
+ },
+ {
+  "answer": 1,
+  "ar": "بعد många يأتي جمع النكرة لاسم معدود وهو böcker. لذلك نقول Hur många böcker.",
+  "en": "Många is followed by the indefinite plural of a countable noun, böcker. Hence Hur många böcker.",
+  "options": [
+   "bok",
+   "böcker",
+   "boken",
+   "böckerna"
+  ],
+  "q": "Hur många ___ har du läst i år?",
+  "topic": "kvantifikatorer många",
+  "zh": "många 后面接可数名词的不定复数形式 böcker。因此应说 Hur många böcker。"
+ },
+ {
+  "answer": 1,
+  "ar": "في الجملة الفرعية مع om تأتي inte قبل الفعل المصرّف var. لذلك نقول om hon inte var hemma.",
+  "en": "In the om-clause, inte comes before the finite verb var. Hence om hon inte var hemma.",
+  "options": [
+   "var inte",
+   "inte var",
+   "inte vara",
+   "varit inte"
+  ],
+  "q": "Han undrade om hon ___ hemma i går.",
+  "topic": "bisatsordföljd",
+  "zh": "在 om 引导的从句中，否定词 inte 放在限定动词 var 之前。因此应说 om hon inte var hemma。"
+ },
+ {
+  "answer": 2,
+  "ar": "أُغلقت النافذة بفعل الريح أثناء الليل، لذلك نستخدم صيغة المبني للمجهول في الماضي stängdes مع av vinden.",
+  "en": "The window was shut by the wind during the night, so the past passive stängdes is required, followed by the agent av vinden.",
+  "options": [
+   "stängde",
+   "stängt",
+   "stängdes",
+   "stängs"
+  ],
+  "q": "Fönstret ___ av vinden under natten.",
+  "topic": "passiv med agent",
+  "zh": "窗户是被风关上的，且发生在昨夜，要用过去时被动形式 stängdes，后面可接 av vinden。"
+ },
+ {
+  "answer": 0,
+  "ar": "كلمة gosedjur اسم محايد مفرد، لذلك نستخدم sitt للدلالة على لعبة الطفل نفسه مع eget. لذلك نقول sitt eget gosedjur.",
+  "en": "Gosedjur is a neuter singular noun, so the child's own toy takes sitt, matching eget. Hence sitt eget gosedjur.",
+  "options": [
+   "sitt",
+   "sin",
+   "sina",
+   "sig"
+  ],
+  "q": "Barnet letade efter ___ eget gosedjur.",
+  "topic": "pronomen sitt",
+  "zh": "gosedjur 是中性单数名词，指孩子自己的东西时用 sitt，并与 eget 配合。因此应说 sitt eget gosedjur。"
+ },
+ {
+  "answer": 2,
+  "ar": "كلمة böckerna جمع معرّف، لذلك تسبقها أداة التعريف للجمع De. لذلك نقول De böckerna på hyllan.",
+  "en": "Böckerna is a definite plural, so it is preceded by the plural definite article De. Hence De böckerna på hyllan.",
+  "options": [
+   "Dem",
+   "Den",
+   "De",
+   "Det"
+  ],
+  "q": "___ böckerna på hyllan är mina.",
+  "topic": "de/dem bestämd artikel plural",
+  "zh": "böckerna 是复数定指形式，前面要用复数定冠词 De。因此应说 De böckerna på hyllan。"
+ },
+ {
+  "answer": 1,
+  "ar": "الشطر الثاني يقول إن الهاتف كان صامتاً طوال اليوم، أي لم يتصل أحد، لذلك الفاعل هو ضمير النفي للشخص Ingen. لذلك نقول Ingen har ringt.",
+  "en": "The second half says the phone has been silent all day, so nobody has called: the negative pronoun for a person, Ingen, is the subject. Hence Ingen har ringt.",
+  "options": [
+   "Någon",
+   "Ingen",
+   "Ingenting",
+   "Något"
+  ],
+  "q": "___ har ringt i dag, så telefonen har varit tyst hela dagen.",
+  "topic": "någon/ingen som subjekt",
+  "zh": "后半句说电话整天没响，表示没有人打来，要用表示人的否定代词 Ingen 作主语。因此应说 Ingen har ringt。"
+ },
+ {
+  "answer": 2,
+  "ar": "في تركيب التعريف المزدوج Den ... bilen تأخذ الصفة الصيغة المنتهية بحرف a وهي röda. لذلك نقول Den röda bilen.",
+  "en": "In the double-definite construction Den ... bilen, the adjective takes the form ending in -a, röda. Hence Den röda bilen.",
+  "options": [
+   "röd",
+   "rött",
+   "röda",
+   "rödas"
+  ],
+  "q": "Den ___ bilen är min, den andra tillhör min bror.",
+  "topic": "artikel/bestämdhet adjektiv",
+  "zh": "在 Den ... bilen 这一双重定指结构中，形容词要用以 a 结尾的形式 röda。因此应说 Den röda bilen。"
+ },
+ {
+  "answer": 0,
+  "ar": "كلمة barn اسم محايد كما تدل صيغة الصفة litet، لذلك الأداة هي ett. لذلك نقول ett litet barn.",
+  "en": "Barn is a neuter noun, as the adjective form litet also shows, so the article is ett. Hence ett litet barn.",
+  "options": [
+   "ett",
+   "en",
+   "den",
+   "det"
+  ],
+  "q": "Hon har ___ litet barn som börjar förskolan i höst.",
+  "topic": "en/ett med adjektiv",
+  "zh": "barn 是中性名词，形容词形式 litet 也表明要用 ett。因此应说 ett litet barn。"
+ },
+ {
+  "answer": 0,
+  "ar": "الفاعل huset محايد مفرد، لذلك تأخذ الصفة الخبرية صيغة المحايد gammalt. لذلك نقول Huset är gammalt.",
+  "en": "The subject huset is neuter singular, so the predicative adjective takes the neuter form gammalt. Hence Huset är gammalt.",
+  "options": [
+   "gammalt",
+   "gammal",
+   "gamla",
+   "gamle"
+  ],
+  "q": "Huset är ___ och trädgården är stor.",
+  "topic": "adjektivkongruens predikativ",
+  "zh": "主语 huset 是中性单数，作表语的形容词要用中性形式 gammalt。因此应说 Huset är gammalt。"
+ },
+ {
+  "answer": 1,
+  "ar": "صيغة المقارنة من liten غير قياسية وهي mindre وتُستخدم مع än، أما minst فهي صيغة التفضيل العليا. لذلك نقول mindre än den förra.",
+  "en": "The comparative of liten is the irregular mindre, used with än; minst is the superlative. Hence mindre än den förra.",
+  "options": [
+   "litenare",
+   "mindre",
+   "litet",
+   "minst"
+  ],
+  "q": "Den här lägenheten är ___ än den förra.",
+  "topic": "komparation oregelbunden",
+  "zh": "liten 的比较级是不规则形式 mindre，后面与 än 连用；minst 是最高级。因此应说 mindre än den förra。"
+ },
+ {
+  "answer": 1,
+  "ar": "التعبير الثابت هو rädd för بمعنى خائف من شيء. لذلك نقول rädd för spindlar.",
+  "en": "The fixed expression is rädd för, meaning afraid of something. Hence rädd för spindlar.",
+  "options": [
+   "av",
+   "för",
+   "på",
+   "till"
+  ],
+  "q": "Han är rädd ___ spindlar och undviker källaren.",
+  "topic": "prepositioner fasta uttryck",
+  "zh": "固定搭配是 rädd för，表示害怕某物。因此应说 rädd för spindlar。"
+ },
+ {
+  "answer": 3,
+  "ar": "تشغيل المصباح يُقال slå på، أما slå av فيعني إطفاءه وهو يناقض الظلام في الغرفة. لذلك نقول slå på lampan.",
+  "en": "Switching a lamp on is slå på; slå av means switching it off, which contradicts the darkness. Hence slå på lampan.",
+  "options": [
+   "slå in",
+   "slå av",
+   "slå upp",
+   "slå på"
+  ],
+  "q": "Kan du ___ lampan? Det är mörkt här inne.",
+  "topic": "partikelverb slå på",
+  "zh": "表示打开灯要用动词短语 slå på；slå av 表示关掉，与屋里很暗的情境相反。因此应说 slå på lampan。"
+ },
+ {
+  "answer": 3,
+  "ar": "مع الفاعل Ni يكون الضمير الانعكاسي للفعل sätta sig هو er. لذلك نقول Ni kan sätta er ner.",
+  "en": "With the subject Ni, the reflexive pronoun of sätta sig is er. Hence Ni kan sätta er ner.",
+  "options": [
+   "sig",
+   "oss",
+   "dem",
+   "er"
+  ],
+  "q": "Ni kan sätta ___ ner, så hämtar jag kaffe.",
+  "topic": "reflexiva verb pronomen",
+  "zh": "主语是 Ni，反身动词 sätta sig 的反身代词要用 er。因此应说 Ni kan sätta er ner。"
+ },
+ {
+  "answer": 3,
+  "ar": "بعد hade نحتاج إلى صيغة التام، وصيغة التام من vilja هي velat ويليها المصدر resa. لذلك نقول hade velat resa.",
+  "en": "After hade, the supine is required; the supine of vilja is velat, followed by the infinitive resa. Hence hade velat resa.",
+  "options": [
+   "vill",
+   "ville",
+   "vilja",
+   "velat"
+  ],
+  "q": "Hon hade ___ resa till konferensen, men hon blev sjuk.",
+  "topic": "hjälpverb supinum",
+  "zh": "hade 后面要用完成形式，vilja 的完成形式是 velat，其后再接原形 resa。因此应说 hade velat resa。"
+ },
+ {
+  "answer": 2,
+  "ar": "للتعبير المهذب عن الرغبة في شيء نستخدم العبارة الثابتة skulle vilja ha. لذلك نقول Jag skulle vilja ha en kopp kaffe.",
+  "en": "A polite request uses the fixed phrase skulle vilja ha. Hence Jag skulle vilja ha en kopp kaffe.",
+  "options": [
+   "var",
+   "vilja",
+   "skulle",
+   "har"
+  ],
+  "q": "Jag ___ vilja ha en kopp kaffe, tack.",
+  "topic": "konditionalis artig begäran",
+  "zh": "礼貌地表达想要某物时用 skulle vilja ha 这一固定说法。因此应说 Jag skulle vilja ha en kopp kaffe。"
+ },
+ {
+  "answer": 0,
+  "ar": "الفراغ يعبّر عن الملكية، أي ابن المرأة، لذلك نستخدم كلمة الوصل للملكية vars. لذلك نقول Kvinnan vars son.",
+  "en": "The blank expresses possession, the woman's son, so the possessive relative vars is required. Hence Kvinnan vars son.",
+  "options": [
+   "vars",
+   "som",
+   "där",
+   "vilken"
+  ],
+  "q": "Kvinnan ___ son går i min klass arbetar på banken.",
+  "topic": "relativsatser med vars",
+  "zh": "空缺处表示所属关系，即那位女士的儿子，要用表示所属的关系词 vars。因此应说 Kvinnan vars son。"
+ },
+ {
+  "answer": 3,
+  "ar": "في السؤال غير المباشر يكون ترتيب الكلمات كالجملة الفرعية، فيأتي الفاعل mötet قبل الفعل المصرّف börjar دون قلب. لذلك نقول när mötet börjar.",
+  "en": "An indirect question has subordinate-clause word order, with the subject mötet before the finite verb börjar and no inversion. Hence när mötet börjar.",
+  "options": [
+   "börjar mötet",
+   "mötet börja",
+   "börjar det mötet",
+   "mötet börjar"
+  ],
+  "q": "Kan du säga mig när ___?",
+  "topic": "indirekt fråga ordföljd",
+  "zh": "间接疑问句是从句语序，主语 mötet 放在限定动词 börjar 之前，不倒装。因此应说 när mötet börjar。"
+ },
+ {
+  "answer": 3,
+  "ar": "تُكتب الصفة المركبة كلمة واحدة، ومع bil مفرداً نكرة تأخذ صيغة fyrhjulsdriven. لذلك نكتب en fyrhjulsdriven bil.",
+  "en": "The compound adjective is written as one word, and with the indefinite singular bil it takes the form fyrhjulsdriven. Hence en fyrhjulsdriven bil.",
+  "options": [
+   "fyrhjuls driven",
+   "fyr hjulsdriven",
+   "fyrhjulsdrivna",
+   "fyrhjulsdriven"
+  ],
+  "q": "De köpte en ___ bil inför vintern.",
+  "topic": "sammanskrivning adjektiv",
+  "zh": "复合形容词要连写成一个词，且 bil 是单数不定形式，所以用 fyrhjulsdriven。因此应写 en fyrhjulsdriven bil。"
+ },
+ {
+  "answer": 2,
+  "ar": "بعد har نحتاج إلى صيغة التام، وصيغة التام من springa غير القياسية هي sprungit. لذلك نقول har sprungit hela vägen.",
+  "en": "After har, the supine is required; the supine of springa is the irregular sprungit. Hence har sprungit hela vägen.",
+  "options": [
+   "springt",
+   "sprang",
+   "sprungit",
+   "springer"
+  ],
+  "q": "De har ___ hela vägen hem från stationen.",
+  "topic": "verbformer starka verb supinum",
+  "zh": "har 后面要用完成形式，springa 的完成形式是不规则的 sprungit。因此应说 har sprungit hela vägen。"
+ },
+ {
+  "answer": 0,
+  "ar": "يُعبَّر عن المستقبل في النشرة الجوية باستخدام kommer att مع المصدر snöa، وبعد الظرف المقدَّم يأتي الفاعل det بعد الفعل. لذلك نقول Enligt prognosen kommer det att snöa.",
+  "en": "A forecast future uses kommer att plus the infinitive snöa, and after the fronted adverbial the subject det follows the verb. Hence Enligt prognosen kommer det att snöa.",
+  "options": [
+   "kommer det",
+   "vill det",
+   "måste det",
+   "kan det"
+  ],
+  "q": "Enligt prognosen ___ att snöa i helgen.",
+  "topic": "futurum kommer att",
+  "zh": "表示预报中的将来天气用 kommer att 加原形 snöa，句首状语之后主语 det 放在动词之后。因此应说 Enligt prognosen kommer det att snöa。"
+ },
+ {
+  "answer": 3,
+  "ar": "بعد الفعل الناقص måste يأتي المصدر gå مباشرة دون att. لذلك نقول måste gå nu.",
+  "en": "The modal måste is followed directly by the bare infinitive gå, without att. Hence måste gå nu.",
+  "options": [
+   "att gå",
+   "går",
+   "gått",
+   "gå"
+  ],
+  "q": "Han måste ___ nu för att hinna med tåget.",
+  "topic": "infinitiv utan att",
+  "zh": "情态动词 måste 后面直接接动词原形 gå，不加 att。因此应说 måste gå nu。"
+ },
+ {
+  "answer": 2,
+  "ar": "في الجملة الفرعية مع eftersom يأتي ظرف الجملة aldrig قبل الفعل المصرّف hade. لذلك نقول eftersom hon aldrig hade sett havet.",
+  "en": "In the eftersom-clause, the sentence adverb aldrig comes before the finite verb hade. Hence eftersom hon aldrig hade sett havet.",
+  "options": [
+   "hade aldrig sett",
+   "aldrig sett hade",
+   "aldrig hade sett",
+   "hade sett aldrig"
+  ],
+  "q": "Hon stannade länge vid stranden, eftersom hon ___ havet förut.",
+  "topic": "adverbplacering i bisats",
+  "zh": "在 eftersom 引导的从句中，句子副词 aldrig 放在限定动词 hade 之前。因此应说 eftersom hon aldrig hade sett havet。"
+ },
+ {
+  "answer": 2,
+  "ar": "للتعبير عن نفي الأمرين معاً نستخدم الزوج varken ... eller. لذلك نقول varken svenska eller engelska.",
+  "en": "To say neither of two things, Swedish uses the correlative pair varken ... eller. Hence varken svenska eller engelska.",
+  "options": [
+   "både",
+   "utan",
+   "varken",
+   "men"
+  ],
+  "q": "Hon talar ___ svenska eller engelska, utan bara spanska.",
+  "topic": "konjunktioner varken–eller",
+  "zh": "表示两者都不时用 varken ... eller 这一对连词。因此应说 varken svenska eller engelska。"
+ },
+ {
+  "answer": 0,
+  "ar": "الاسم المنتهي بحرف s مثل Lars لا تُضاف إليه s أخرى للملكية، بل يوضع Lars مباشرة قبل hus. لذلك نكتب Lars hus.",
+  "en": "A name already ending in -s, such as Lars, takes no extra genitive -s; Lars is placed directly before hus. Hence Lars hus.",
+  "options": [
+   "Lars",
+   "Larses",
+   "Lars's",
+   "Larss"
+  ],
+  "q": "___ hus ligger vid sjön, och Lars bor där året runt.",
+  "topic": "genitiv namn på -s",
+  "zh": "以 s 结尾的名字 Lars 作所有格时不再加 s，直接用 Lars 放在 hus 前面。因此应写 Lars hus。"
+ },
+ {
+  "q": "Handläggaren kontrollerade om ansökan ___ ännu, trots att fristen snart löpte ut.",
+  "options": [
+   "hade inte inkommit",
+   "inte hade inkommit",
+   "inte inkommit hade",
+   "hade inkommit inte"
+  ],
+  "answer": 1,
+  "topic": "bisatsordföljd",
+  "zh": "在 om 引导的从句中，否定词 inte 应放在限定动词 hade 之前，因此应说 om ansökan inte hade inkommit。",
+  "en": "In the om-clause, inte comes before the finite verb hade, hence om ansökan inte hade inkommit.",
+  "ar": "في الجملة الفرعية مع om تأتي inte قبل الفعل المصرّف hade، لذلك نقول om ansökan inte hade inkommit."
+ },
+ {
+  "q": "I går, efter en lång utredning, ___ att avslå ansökan.",
+  "options": [
+   "beslutade myndigheten",
+   "myndigheten beslutade",
+   "myndigheten beslutat",
+   "beslutat myndigheten"
+  ],
+  "answer": 0,
+  "topic": "V2",
+  "zh": "句首状语之后限定动词必须居第二位，主语放在动词之后，因此应说 beslutade myndigheten。",
+  "en": "After a fronted adverbial the finite verb must be second and the subject follows it, hence beslutade myndigheten.",
+  "ar": "بعد الظرف في أول الجملة يجب أن يكون الفعل المصرّف ثانيًا ويأتي الفاعل بعده، لذلك نقول beslutade myndigheten."
+ },
+ {
+  "q": "Beslutet ___ till den sökande per post i morgon.",
+  "options": [
+   "skickar",
+   "skickat",
+   "skickas",
+   "skickande"
+  ],
+  "answer": 2,
+  "topic": "s-passiv/bli-passiv",
+  "zh": "主语 beslutet 是动作的承受者，且没有施动者，应使用被动形式 skickas。",
+  "en": "The subject beslutet receives the action and no agent is named, so the s-passive skickas is required.",
+  "ar": "الفاعل beslutet يتلقى الفعل ولا يُذكر من يقوم به، لذلك تُستخدم صيغة المبني للمجهول skickas."
+ },
+ {
+  "q": "Den ___ patienten ombads att sitta kvar i väntrummet.",
+  "options": [
+   "väntad",
+   "väntat",
+   "väntas",
+   "väntande"
+  ],
+  "answer": 3,
+  "topic": "particip",
+  "zh": "这里表示正在等待的病人，应使用现在分词 väntande 作定语。",
+  "en": "The patient is in the process of waiting, so the present participle väntande is used attributively.",
+  "ar": "المريض في حالة انتظار، لذلك يُستخدم اسم الفاعل väntande صفةً له."
+ },
+ {
+  "q": "Kommunen skickade informationen till ___ som berördes av beslutet.",
+  "options": [
+   "dess",
+   "deras",
+   "dem",
+   "hennes"
+  ],
+  "answer": 2,
+  "topic": "pronomen",
+  "zh": "介词 till 后面应使用宾格形式 dem。",
+  "en": "After the preposition till the object form dem is required.",
+  "ar": "بعد حرف الجر till تُستخدم صيغة المفعول dem."
+ },
+ {
+  "q": "Hon arbetar som ___ på vårdcentralen sedan tio år tillbaka.",
+  "options": [
+   "ett sjuksköterska",
+   "sjuksköterskan",
+   "den sjuksköterska",
+   "sjuksköterska"
+  ],
+  "answer": 3,
+  "topic": "bestämdhet",
+  "zh": "表示职业时 som 后面通常不加冠词，因此应说 arbetar som sjuksköterska。",
+  "en": "After som, a profession is normally used without an article: arbetar som sjuksköterska.",
+  "ar": "بعد som يُذكر اسم المهنة عادةً دون أداة، لذلك نقول arbetar som sjuksköterska."
+ },
+ {
+  "q": "Ansökan ska vara myndigheten tillhanda senast ___ fredag.",
+  "options": [
+   "i",
+   "på",
+   "från",
+   "om"
+  ],
+  "answer": 1,
+  "topic": "prepositioner",
+  "zh": "表示在某一天截止时使用 på 加星期几，因此应说 senast på fredag。",
+  "en": "For a deadline on a particular weekday Swedish uses på: senast på fredag.",
+  "ar": "للتعبير عن موعد نهائي في يوم محدد يُستخدم på مع اسم اليوم: senast på fredag."
+ },
+ {
+  "q": "Avgiften ___ hushållets sammanlagda inkomst.",
+  "options": [
+   "beror på",
+   "beror med",
+   "beror till",
+   "beror från"
+  ],
+  "answer": 0,
+  "topic": "verb+preposition",
+  "zh": "固定搭配是 bero på，表示取决于，因此应说 avgiften beror på inkomsten。",
+  "en": "The fixed collocation is bero på, meaning depend on: avgiften beror på inkomsten.",
+  "ar": "التركيب الثابت هو bero på بمعنى يعتمد على: avgiften beror på inkomsten."
+ },
+ {
+  "q": "Utöver lön får de anställda friskvårdsbidrag. ___ erbjuds de flexibel arbetstid.",
+  "options": [
+   "Däremot",
+   "Dessutom",
+   "Följaktligen",
+   "I stället"
+  ],
+  "answer": 1,
+  "topic": "konnektorer",
+  "zh": "后一句是在前一句基础上补充另一项待遇，应使用表示此外的 dessutom。",
+  "en": "The second sentence adds another benefit to the first, so dessutom (moreover) is correct.",
+  "ar": "الجملة الثانية تضيف ميزة أخرى إلى الأولى، لذلك تُستخدم dessutom بمعنى علاوة على ذلك."
+ },
+ {
+  "q": "Beslutet fattades för tre veckor ___.",
+  "options": [
+   "i",
+   "om",
+   "sedan",
+   "till"
+  ],
+  "answer": 2,
+  "topic": "tidsuttryck",
+  "zh": "表示三周前使用 för tre veckor sedan。",
+  "en": "Three weeks ago is expressed as för tre veckor sedan.",
+  "ar": "يُعبَّر عن قبل ثلاثة أسابيع بقول för tre veckor sedan."
+ },
+ {
+  "q": "Om ansökan ___ i tid, hade den kunnat prövas före sommaren.",
+  "options": [
+   "inkommer",
+   "inkomma",
+   "inkommen",
+   "hade inkommit"
+  ],
+  "answer": 3,
+  "topic": "konditionala satser",
+  "zh": "这是与过去事实相反的假设，从句应使用 hade 加 supinum 形式 inkommit。",
+  "en": "This is an unreal past condition, so the clause needs hade plus the supine inkommit.",
+  "ar": "هذا شرط مخالف لما حدث في الماضي، لذلك تحتاج الجملة إلى hade مع صيغة inkommit."
+ },
+ {
+  "q": "Kommunen anställde en jurist ___ erfarenhet av förvaltningsrätt var omfattande.",
+  "options": [
+   "vars",
+   "vilket",
+   "vilken",
+   "som"
+  ],
+  "answer": 0,
+  "topic": "relativ vars/vilket",
+  "zh": "这里表示这位法学家的经验，属于所有格关系，应使用 vars。",
+  "en": "Possession is expressed here, so the relative possessive vars is required.",
+  "ar": "هنا توجد علاقة ملكية، لذلك تُستخدم vars."
+ },
+ {
+  "q": "Handläggaren frågade ___ den sökande hade bifogat alla intyg.",
+  "options": [
+   "att",
+   "som",
+   "om",
+   "vad"
+  ],
+  "answer": 2,
+  "topic": "indirekt tal/fråga",
+  "zh": "间接是非问句用 om 引导，表示是否。",
+  "en": "An indirect yes/no question is introduced by om, meaning whether.",
+  "ar": "يُقدَّم السؤال غير المباشر بنعم أو لا بكلمة om بمعنى ما إذا."
+ },
+ {
+  "q": "Enligt beslutet är det obligatoriskt: sökanden ___ komplettera ansökan senast den 15 maj.",
+  "options": [
+   "kan",
+   "måste",
+   "bör",
+   "får"
+  ],
+  "answer": 1,
+  "topic": "modalverb",
+  "zh": "既然是强制要求，应使用表示必须的 måste，而不是表示可以或应该的词。",
+  "en": "Since completion is obligatory, måste (must) is required, not kan, bör or får.",
+  "ar": "بما أن الاستكمال إلزامي، تُستخدم måste بمعنى يجب."
+ },
+ {
+  "q": "När utredningen var klar hade handläggaren redan ___ beslutet.",
+  "options": [
+   "fattade",
+   "fattas",
+   "fattande",
+   "fattat"
+  ],
+  "answer": 3,
+  "topic": "supinum",
+  "zh": "hade 后面应使用 supinum 形式 fattat，构成过去完成时。",
+  "en": "After hade the supine fattat is used to form the past perfect.",
+  "ar": "بعد hade تُستخدم صيغة fattat لتكوين الماضي التام."
+ },
+ {
+  "q": "De ___ ansökningarna ska arkiveras separat.",
+  "options": [
+   "avslagen",
+   "avslaget",
+   "avslagna",
+   "avslagne"
+  ],
+  "answer": 2,
+  "topic": "perfekt particip kongruens",
+  "zh": "ansökningarna 是复数定指形式，过去分词应与之配合，使用 avslagna。",
+  "en": "Ansökningarna is plural definite, so the past participle must be avslagna.",
+  "ar": "كلمة ansökningarna جمع معرّف، لذلك يجب أن يكون اسم المفعول avslagna."
+ },
+ {
+  "q": "Den ___ handläggaren ansvarar för ärendet.",
+  "options": [
+   "ansvariga",
+   "ansvarig",
+   "ansvarigt",
+   "ansvariges"
+  ],
+  "answer": 0,
+  "topic": "adjektiv bestämd form",
+  "zh": "den 加定指名词时，形容词应使用定指形式 ansvariga。",
+  "en": "With den and a definite noun, the adjective takes the definite form ansvariga.",
+  "ar": "مع den واسم معرّف تأخذ الصفة الصيغة المعرّفة ansvariga."
+ },
+ {
+  "q": "Patienten remitterades till en specialist för ___.",
+  "options": [
+   "hjärtaundersökning",
+   "hjärtundersökning",
+   "hjärtatundersökning",
+   "hjärtansundersökning"
+  ],
+  "answer": 1,
+  "topic": "sammansatta ord",
+  "zh": "复合词中 hjärta 以 hjärt- 的形式与 undersökning 组合，构成 hjärtundersökning。",
+  "en": "In the compound, hjärta appears as hjärt- before undersökning: hjärtundersökning.",
+  "ar": "في الكلمة المركبة تظهر hjärta بصورة hjärt- قبل undersökning: hjärtundersökning."
+ },
+ {
+  "q": "Läkaren förklarade varför patienten ___ äta före operationen.",
+  "options": [
+   "fick inte",
+   "inte få",
+   "få inte",
+   "inte fick"
+  ],
+  "answer": 3,
+  "topic": "bisatsordföljd",
+  "zh": "在 varför 引导的从句中，inte 应放在限定动词 fick 之前。",
+  "en": "In the subordinate clause introduced by varför, inte precedes the finite verb fick.",
+  "ar": "في الجملة الفرعية التي تبدأ بـ varför تأتي inte قبل الفعل المصرّف fick."
+ },
+ {
+  "q": "Trots den korta fristen ___ alla betyg i tid.",
+  "options": [
+   "lämnade skolan",
+   "skolan lämnade",
+   "skolan lämnat",
+   "lämnat skolan"
+  ],
+  "answer": 0,
+  "topic": "V2",
+  "zh": "句首是状语 trots den korta fristen，限定动词 lämnade 必须居第二位，主语 skolan 放在其后。",
+  "en": "After the fronted adverbial, the finite verb lämnade is second and the subject skolan follows.",
+  "ar": "بعد الظرف في أول الجملة يكون الفعل lämnade ثانيًا ويأتي الفاعل skolan بعده."
+ },
+ {
+  "q": "Ansökningarna ___ av nämnden i går.",
+  "options": [
+   "blev avslagen",
+   "blev avslaget",
+   "blev avslagna",
+   "blev avslagne"
+  ],
+  "answer": 2,
+  "topic": "s-passiv/bli-passiv",
+  "zh": "bli 加过去分词构成被动，复数主语 ansökningarna 要求分词使用 avslagna。",
+  "en": "Bli plus a past participle forms the passive; the plural subject requires avslagna.",
+  "ar": "تتكون صيغة المبني للمجهول من bli واسم المفعول، والفاعل الجمع يتطلب avslagna."
+ },
+ {
+  "q": "___ av resultaten beslutade nämnden att fortsätta projektet.",
+  "options": [
+   "Uppmuntrat",
+   "Uppmuntrade",
+   "Uppmuntrande",
+   "Uppmuntrad"
+  ],
+  "answer": 3,
+  "topic": "particip",
+  "zh": "分词修饰单数主语 nämnden，表示受到鼓舞，应使用 uppmuntrad。",
+  "en": "The participle describes the singular subject nämnden as encouraged: uppmuntrad.",
+  "ar": "يصف اسم المفعول الفاعل المفرد nämnden بأنه تشجّع: uppmuntrad."
+ },
+ {
+  "q": "Chefen bad Anna att ta med ___ eget anställningsavtal till mötet, inte chefens.",
+  "options": [
+   "sin",
+   "hennes",
+   "sitt",
+   "hans"
+  ],
+  "answer": 1,
+  "topic": "pronomen",
+  "zh": "合同属于 Anna 而不是主语 chefen，因此不能用指回主语的 sin 或 sitt，必须用 hennes。",
+  "en": "The contract is Anna's, not the subject chefens, so hennes is required instead of reflexive sin/sitt.",
+  "ar": "العقد يخص Anna لا الفاعل chefen، لذلك تُستخدم hennes لا sin أو sitt."
+ },
+ {
+  "q": "___ information som lämnades vid mötet var ofullständig.",
+  "options": [
+   "Den",
+   "Det",
+   "De",
+   "Ett"
+  ],
+  "answer": 0,
+  "topic": "bestämdhet",
+  "zh": "information 是 en 类名词，后面有定语从句限定所指信息时使用 den information som。",
+  "en": "Information is an en-noun; the specific information is den information som lämnades.",
+  "ar": "كلمة information من أسماء en، والمعلومات المحددة هي den information som lämnades."
+ },
+ {
+  "q": "Hon är ansvarig ___ enhetens budget.",
+  "options": [
+   "om",
+   "till",
+   "för",
+   "av"
+  ],
+  "answer": 2,
+  "topic": "prepositioner",
+  "zh": "固定搭配是 ansvarig för，表示对某事负责。",
+  "en": "The collocation is ansvarig för, responsible for.",
+  "ar": "التركيب الثابت هو ansvarig för بمعنى مسؤول عن."
+ },
+ {
+  "q": "Arbetsgruppen ___ fem representanter från olika förvaltningar.",
+  "options": [
+   "består från",
+   "består av",
+   "består på",
+   "består till"
+  ],
+  "answer": 1,
+  "topic": "verb+preposition",
+  "zh": "固定搭配是 bestå av，表示由……组成。",
+  "en": "The fixed collocation is bestå av, consisting of.",
+  "ar": "التركيب الثابت هو bestå av بمعنى يتكوّن من."
+ },
+ {
+  "q": "I storstäderna är väntetiden ofta lång. På landsbygden är den ___ oftast kort.",
+  "options": [
+   "dessutom",
+   "följaktligen",
+   "också",
+   "däremot"
+  ],
+  "answer": 3,
+  "topic": "konnektorer",
+  "zh": "前后形成大城市与农村的对比，应使用表示相反的 däremot。",
+  "en": "The sentences contrast cities with the countryside, so däremot (by contrast) is correct.",
+  "ar": "تقارن الجملتان بين المدن والريف، لذلك تُستخدم däremot بمعنى في المقابل."
+ },
+ {
+  "q": "Kursen börjar ___ två veckor, den 15 januari.",
+  "options": [
+   "om",
+   "i",
+   "sedan",
+   "för"
+  ],
+  "answer": 0,
+  "topic": "tidsuttryck",
+  "zh": "表示从现在起两周后使用 om två veckor。",
+  "en": "In two weeks' time from now is om två veckor.",
+  "ar": "يُعبَّر عن بعد أسبوعين من الآن بقول om två veckor."
+ },
+ {
+  "q": "___ du behöver hjälp, kan du kontakta receptionen.",
+  "options": [
+   "Att",
+   "Om",
+   "Men",
+   "Och"
+  ],
+  "answer": 1,
+  "topic": "konditionala satser",
+  "zh": "这里表示如果需要帮助这一条件，应使用 om 引导条件从句。",
+  "en": "This states a condition, so om (if) introduces the clause.",
+  "ar": "هذا شرط، لذلك تُقدَّم الجملة بكلمة om بمعنى إذا."
+ },
+ {
+  "q": "Beslutet överklagades, ___ ledde till en ny prövning.",
+  "options": [
+   "vars",
+   "vilken",
+   "vilket",
+   "vem"
+  ],
+  "answer": 2,
+  "topic": "relativ vars/vilket",
+  "zh": "vilket 在这里指代前面整个事件，即上诉这件事。",
+  "en": "Vilket here refers to the whole preceding event, the appeal.",
+  "ar": "تشير vilket هنا إلى الحدث السابق كله، أي الاستئناف."
+ },
+ {
+  "q": "Läraren sade i går att provet ___ i dag, och det hölls också i morse.",
+  "options": [
+   "skulle hållas",
+   "ska hållas",
+   "hållas skulle",
+   "skulle håller"
+  ],
+  "answer": 0,
+  "topic": "indirekt tal/fråga",
+  "zh": "转述过去所说的话时，将来时 ska 相应变为 skulle，因此应说 skulle hållas。",
+  "en": "In reported speech about the past, ska shifts to skulle: skulle hållas.",
+  "ar": "في الكلام المنقول عن الماضي تتحول ska إلى skulle: skulle hållas."
+ },
+ {
+  "q": "Enligt sekretesslagen är det förbjudet: handläggaren ___ inte lämna ut uppgifterna.",
+  "options": [
+   "måste",
+   "bör",
+   "vill",
+   "får"
+  ],
+  "answer": 3,
+  "topic": "modalverb",
+  "zh": "表示禁止时使用 får inte；måste inte 表示不必，意思完全不同。",
+  "en": "Prohibition is får inte; måste inte means need not, a different meaning.",
+  "ar": "يُعبَّر عن المنع بقول får inte، أما måste inte فتعني لا يلزم."
+ },
+ {
+  "q": "Skolan har ___ samtliga elevers betyg till kommunen.",
+  "options": [
+   "skickade",
+   "skickat",
+   "skickas",
+   "skickande"
+  ],
+  "answer": 1,
+  "topic": "supinum",
+  "zh": "har 后面应使用 supinum 形式 skickat，构成现在完成时。",
+  "en": "After har the supine skickat forms the present perfect.",
+  "ar": "بعد har تُستخدم صيغة skickat لتكوين المضارع التام."
+ },
+ {
+  "q": "Ett ___ beslut kan överklagas inom tre veckor.",
+  "options": [
+   "undertecknad",
+   "undertecknade",
+   "undertecknat",
+   "undertecknande"
+  ],
+  "answer": 2,
+  "topic": "perfekt particip kongruens",
+  "zh": "beslut 是 ett 类名词，过去分词应使用中性形式 undertecknat。",
+  "en": "Beslut is an ett-noun, so the past participle takes the neuter form undertecknat.",
+  "ar": "كلمة beslut من أسماء ett، لذلك يأخذ اسم المفعول صيغة undertecknat."
+ },
+ {
+  "q": "De ___ eleverna fick extra stöd i svenska.",
+  "options": [
+   "nyanländ",
+   "nyanlänt",
+   "nyanländes",
+   "nyanlända"
+  ],
+  "answer": 3,
+  "topic": "adjektiv bestämd form",
+  "zh": "de 加复数定指名词时，形容词应使用 nyanlända。",
+  "en": "With de and a plural definite noun, the adjective is nyanlända.",
+  "ar": "مع de واسم جمع معرّف تكون الصفة nyanlända."
+ },
+ {
+  "q": "Myndigheten införde ett nytt ___ för ansökningar.",
+  "options": [
+   "handläggningssystem",
+   "handläggningsystem",
+   "handläggningarsystem",
+   "handläggningssystemet"
+  ],
+  "answer": 0,
+  "topic": "sammansatta ord",
+  "zh": "handläggning 与 system 组合时中间加 s，构成 handläggningssystem；ett nytt 后面使用不定指形式。",
+  "en": "Handläggning joins system with a linking s: handläggningssystem, indefinite after ett nytt.",
+  "ar": "ترتبط handläggning بـ system بحرف s: handläggningssystem، وهي غير معرّفة بعد ett nytt."
+ },
+ {
+  "q": "Eleven var förvirrad eftersom hon ___ uppgiften.",
+  "options": [
+   "hade aldrig förstått",
+   "aldrig förstått hade",
+   "aldrig hade förstått",
+   "hade förstått aldrig"
+  ],
+  "answer": 2,
+  "topic": "bisatsordföljd",
+  "zh": "在 eftersom 引导的从句中，句副词 aldrig 应放在限定动词 hade 之前，因此应说 eftersom hon aldrig hade förstått。",
+  "en": "In the eftersom-clause the sentence adverb aldrig precedes the finite verb hade: eftersom hon aldrig hade förstått.",
+  "ar": "في الجملة الفرعية مع eftersom يأتي الظرف aldrig قبل الفعل المصرّف hade: eftersom hon aldrig hade förstått."
+ },
+ {
+  "q": "Ansökan ___ i går efter en kort utredning.",
+  "options": [
+   "handläggaren avslog",
+   "avslog handläggaren",
+   "handläggaren avslagit",
+   "avslagit handläggaren"
+  ],
+  "answer": 1,
+  "topic": "V2",
+  "zh": "句首是宾语 ansökan，限定动词 avslog 必须居第二位，主语 handläggaren 放在其后。",
+  "en": "With the object ansökan fronted, the finite verb avslog is second and the subject handläggaren follows.",
+  "ar": "عند تقديم المفعول ansökan يكون الفعل avslog ثانيًا ويأتي الفاعل handläggaren بعده."
+ },
+ {
+  "q": "I Sverige ___ personuppgifter enligt dataskyddsförordningen.",
+  "options": [
+   "behandlas",
+   "behandlar",
+   "behandlat",
+   "behandlande"
+  ],
+  "answer": 0,
+  "topic": "s-passiv/bli-passiv",
+  "zh": "personuppgifter 是被处理的对象，应使用被动形式 behandlas。",
+  "en": "Personuppgifter are the object being processed, so the passive behandlas is required.",
+  "ar": "البيانات الشخصية هي ما تتم معالجته، لذلك تُستخدم صيغة المبني للمجهول behandlas."
+ },
+ {
+  "q": "Den ___ sjuksköterskan arbetar på akutmottagningen.",
+  "options": [
+   "jourhavd",
+   "jourhaft",
+   "jourhas",
+   "jourhavande"
+  ],
+  "answer": 3,
+  "topic": "particip",
+  "zh": "表示值班的护士使用现在分词构成的 jourhavande。",
+  "en": "The nurse on duty is den jourhavande sjuksköterskan, with the present participle.",
+  "ar": "الممرضة المناوبة هي den jourhavande sjuksköterskan بصيغة اسم الفاعل."
+ },
+ {
+  "q": "Patienten vände ___ till receptionen för att få hjälp.",
+  "options": [
+   "sin",
+   "sitt",
+   "sig",
+   "sina"
+  ],
+  "answer": 2,
+  "topic": "pronomen",
+  "zh": "vända sig till 是反身搭配，表示向某处求助，因此应使用 sig。",
+  "en": "Vända sig till is reflexive, meaning turn to, so sig is required.",
+  "ar": "تركيب vända sig till انعكاسي بمعنى يتوجه إلى، لذلك تُستخدم sig."
+ },
+ {
+  "q": "___ barnen på förskolan ska tvätta händerna före lunch.",
+  "options": [
+   "All",
+   "Alla",
+   "Allt",
+   "Varje"
+  ],
+  "answer": 1,
+  "topic": "bestämdhet",
+  "zh": "alla 后面接定指复数名词 barnen，表示所有孩子。",
+  "en": "Alla is followed by the definite plural barnen: alla barnen.",
+  "ar": "تأتي alla قبل الجمع المعرّف barnen: alla barnen."
+ },
+ {
+  "q": "Hon har arbetat på myndigheten ___ 2019.",
+  "options": [
+   "i",
+   "om",
+   "för",
+   "sedan"
+  ],
+  "answer": 3,
+  "topic": "prepositioner",
+  "zh": "表示自某一年以来一直持续使用 sedan 加年份。",
+  "en": "Since a point in time continuing to now is sedan plus the year.",
+  "ar": "يُعبَّر عن منذ سنة معينة حتى الآن بكلمة sedan مع السنة."
+ },
+ {
+  "q": "Bristande dokumentation kan ___ att ansökan avslås.",
+  "options": [
+   "leda till",
+   "leda av",
+   "leda på",
+   "leda från"
+  ],
+  "answer": 0,
+  "topic": "verb+preposition",
+  "zh": "固定搭配是 leda till，表示导致某种结果。",
+  "en": "The collocation is leda till, leading to a result.",
+  "ar": "التركيب الثابت هو leda till بمعنى يؤدي إلى."
+ },
+ {
+  "q": "Budgeten minskade kraftigt samtidigt som kostnaderna steg. ___ tvingades verksamheten minska personalen.",
+  "options": [
+   "Dessutom",
+   "Följaktligen",
+   "Däremot",
+   "I stället"
+  ],
+  "answer": 1,
+  "topic": "konnektorer",
+  "zh": "后一句是前一句造成的结果，应使用表示因此的 följaktligen。",
+  "en": "The second sentence is the consequence of the first, so följaktligen (consequently) is correct.",
+  "ar": "الجملة الثانية نتيجة للأولى، لذلك تُستخدم följaktligen بمعنى وبالتالي."
+ },
+ {
+  "q": "Utbildningen ___ att stärka deltagarnas språkkunskaper.",
+  "options": [
+   "syftar med",
+   "syftar av",
+   "syftar till",
+   "syftar från"
+  ],
+  "answer": 2,
+  "topic": "verb+preposition",
+  "zh": "表示目的是为了做某事时使用 syfta till 加 att 不定式。",
+  "en": "Purpose with an att-infinitive is syfta till att.",
+  "ar": "يُعبَّر عن الهدف مع مصدر att بقول syfta till att."
+ },
+ {
+  "q": "Bedömningen ___ de uppgifter som sökanden har lämnat.",
+  "options": [
+   "utgår till",
+   "utgår av",
+   "utgår på",
+   "utgår från"
+  ],
+  "answer": 3,
+  "topic": "verb+preposition",
+  "zh": "固定搭配是 utgå från，表示以某事为出发点或依据。",
+  "en": "The collocation is utgå från, based on or starting from.",
+  "ar": "التركيب الثابت هو utgå från بمعنى ينطلق من أو يستند إلى."
+ },
+ {
+  "q": "Mötet hölls inte på plats, utan ___ digitalt.",
+  "options": [
+   "i stället",
+   "däremot",
+   "dessutom",
+   "följaktligen"
+  ],
+  "answer": 0,
+  "topic": "konnektorer",
+  "zh": "这里表示不是现场举行，而是改为线上举行，应使用 i stället。",
+  "en": "The meeting was held digitally instead of on site, so i stället is correct.",
+  "ar": "عُقد الاجتماع رقميًا بدلًا من الحضور، لذلك تُستخدم i stället."
+ },
+ {
+  "q": "Om jag ___ chef, skulle jag anställa fler tolkar.",
+  "options": [
+   "är",
+   "vara",
+   "vore",
+   "varit"
+  ],
+  "answer": 2,
+  "topic": "konditionala satser",
+  "zh": "这是与现实相反的假设，vara 的假设形式是 vore，与 skulle 相呼应。",
+  "en": "This is an unreal condition; the hypothetical form of vara is vore, matching skulle.",
+  "ar": "هذا شرط مخالف للواقع، وصيغة vara الافتراضية هي vore بما يناسب skulle."
+ },
+ {
+  "q": "Skolan sökte en lärare ___ modersmål var arabiska.",
+  "options": [
+   "vilket",
+   "vars",
+   "vilken",
+   "som"
+  ],
+  "answer": 1,
+  "topic": "relativ vars/vilket",
+  "zh": "这里表示这位教师的母语，属于所有格关系，应使用 vars。",
+  "en": "Possession, the teacher's mother tongue, requires vars.",
+  "ar": "الملكية هنا، أي لغة المعلم الأم، تتطلب vars."
+ }
+]
