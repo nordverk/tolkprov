@@ -65,6 +65,21 @@ button:disabled{opacity:.5}
       </select>
     </div>
     <div>
+      <label for="typeSel">类型</label>
+      <select id="typeSel">
+        <option value="">全部类型</option>
+        <option value="suggestion">💡 建议 suggestion</option>
+        <option value="question">题目 question</option>
+        <option value="audio-hiss">音频 audio-hiss</option>
+        <option value="terminology">术语 terminology</option>
+        <option value="realia">常识 realia</option>
+        <option value="dialogue">对话 dialogue</option>
+        <option value="content">内容 content</option>
+        <option value="bug">bug</option>
+        <option value="other">其他 other</option>
+      </select>
+    </div>
+    <div>
       <label for="statusSel">状态</label>
       <select id="statusSel">
         <option value="">未撤回（默认）</option>
@@ -132,7 +147,7 @@ function render(records){
       const d=el('div','rep');
       d.appendChild(el('div','title',rep.title||rep.label||'(无标题)'));
       const bits=[];
-      if(rep.type)bits.push('类型 '+rep.type);
+      if(rep.type)bits.push('类型 '+(rep.type==='suggestion'?'💡 建议 suggestion':rep.type));
       if(rep.language||rep.lang)bits.push('语言 '+(rep.language||rep.lang));
       if(rep.level)bits.push('级别 '+rep.level);
       if(rep.category)bits.push('类别 '+rep.category);
@@ -173,6 +188,7 @@ async function load(){
   const params=new URLSearchParams();
   if($('appSel').value)params.set('app',$('appSel').value);
   if($('statusSel').value)params.set('status',$('statusSel').value);
+  if($('typeSel').value)params.set('type',$('typeSel').value);
   const url=API+(params.toString()?'?'+params.toString():'');
   let res;
   try{res=await api('GET',url);}
@@ -199,6 +215,7 @@ $('loginBtn').onclick=()=>{
 $('secret').addEventListener('keydown',e=>{if(e.key==='Enter')$('loginBtn').click();});
 $('refreshBtn').onclick=load;
 $('appSel').onchange=load;
+$('typeSel').onchange=load;
 $('statusSel').onchange=load;
 $('logoutBtn').onclick=()=>{
   sessionStorage.removeItem(KEY);
