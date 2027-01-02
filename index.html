@@ -914,9 +914,9 @@ async function openDlg(ep){if(typeof nvStats!=='undefined')nvStats.startTask('ep
  '<button onclick="dlgFinish()">'+T('标记完成','Mark done','تعليم كمنجز')+'</button>'+
  '<button onclick="dlgRandom()">'+T('下一集 🎲','Next 🎲','التالي 🎲')+'</button></div>'+
  '<div><span id="dlgreport">'+reportBtn('dlg:'+ep.id,'Dialog: '+epTitle(ep))+'</span> <span id="dlgmsg"></span></div>'+
- '<audio id="dlgaudio" preload="metadata" src="'+ep.audio+'"></audio>';
+ '<audio id="dlgaudio" preload="auto" src="'+ep.audio+'"></audio>';
  let a=document.getElementById('dlgaudio');a.playbackRate=dlgSpeed;
- a.ontimeupdate=dlgTick;a.onplay=dlgSyncBtns;a.onpause=dlgSyncBtns;a.onended=dlgSyncBtns;
+ a.ontimeupdate=dlgTick;a.onplay=dlgSyncBtns;a.onpause=dlgSyncBtns;a.onended=dlgSyncBtns;a.onwaiting=()=>{let pb=document.getElementById('dlgplay');if(pb)pb.textContent='⏳'};a.onplaying=dlgSyncBtns;
  dlgSyncBtns();dlgTick();
  if(row)row.scrollIntoView({behavior:'smooth',block:'start'})}
 function dlgAudio(){return document.getElementById('dlgaudio')}
@@ -939,7 +939,7 @@ function dlgPrevTurn(){let a=dlgAudio();if(!a)return;let k=dlgTurnAt(a.currentTi
 function dlgNextTurn(){let a=dlgAudio();if(!a)return;let k=dlgTurnAt(a.currentTime);
  if(k<dlgTurns.length-1){a.currentTime=dlgTurns[k+1].start;a.play()}}
 function dlgReplay(ref){let a=dlgAudio();if(!a)return;let t=dlgTurns[dlgTurnAt(a.currentTime)];
- a.currentTime=ref?t.answer_start:t.start;a.play()}
+ a.currentTime=ref?Math.max(0,t.answer_start-0.15):t.start;a.play()}
 function dlgOrigEnd(t){return t.start+Math.max(0.5,(t.answer_start-t.start-0.6)/1.95)}
 function dlgSkipWait(){let a=dlgAudio();if(!a)return;let t=dlgTurns[dlgTurnAt(a.currentTime)];
  if(a.currentTime>=dlgOrigEnd(t)&&a.currentTime<t.answer_start){a.currentTime=t.answer_start;a.playbackRate=dlgSpeed;a.play()}}
