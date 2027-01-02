@@ -96,7 +96,7 @@ export default {
       try { payload = JSON.parse(text); } catch { return json({ error: 'Invalid JSON' }, 400); }
       if (payload.website) return json({ ok: true }); // honeypot: silently drop bots
       const app = clean(payload.app || 'tolkprov', 40);
-      if (!['tolkprov', 'tolk-ovning', 'svenska-ovning'].includes(app)) {
+      if (!['tolkprov', 'tolk-ovning', 'svenska-ovning', 'sweden-tools', 'medborgarskapsprov', 'still-good'].includes(app)) {
         return json({ error: 'Invalid app' }, 400);
       }
       if (!Array.isArray(payload.reports) || payload.reports.length < 1 ||

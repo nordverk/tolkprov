@@ -59,6 +59,9 @@ button:disabled{opacity:.5}
         <option value="tolkprov">Tolkprov</option>
         <option value="tolk-ovning">口译练习</option>
         <option value="svenska-ovning">瑞典语练习</option>
+        <option value="sweden-tools">瑞典生活工具箱</option>
+        <option value="medborgarskapsprov">国籍考试练习</option>
+        <option value="still-good">Still Good</option>
       </select>
     </div>
     <div>
@@ -86,7 +89,7 @@ button:disabled{opacity:.5}
 const API='https://nordverk-reports.nordverk-app.workers.dev/reports';
 const KEY='nordverk-admin-secret';
 const $=id=>document.getElementById(id);
-const APP_NAMES={'tolkprov':'Tolkprov','tolk-ovning':'口译练习','svenska-ovning':'瑞典语练习'};
+const APP_NAMES={'tolkprov':'Tolkprov','tolk-ovning':'口译练习','svenska-ovning':'瑞典语练习','sweden-tools':'瑞典生活工具箱','medborgarskapsprov':'国籍考试练习','still-good':'Still Good'};
 const STATUS_NAMES={'new':'新报告','read':'已读','done':'已处理','ignored':'已忽略','withdrawn':'已撤回'};
 
 function showMsg(text,ok){
