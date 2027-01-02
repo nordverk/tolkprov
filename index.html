@@ -180,13 +180,13 @@ function toggleMark(j){let d=loadSRS(),id=qid(j);d[id]=d[id]||{wrong:0,marked:fa
  if(mode==='bank')showBank(false);else if(!done)render()}
 function recordResults(includeUn){let d=loadSRS();
  queue.forEach(j=>{let q=Q[j];if(ans[j]<0&&includeUn===false)return;let id=qid(j);
-  if(ans[j]!==q.a){d[id]=d[id]||{wrong:0,marked:false,box:0,due:today()};
+  if(ans[j]!==q.a){if(typeof nvStats!=='undefined')nvStats.error('realia:'+q.c);d[id]=d[id]||{wrong:0,marked:false,box:0,due:today()};
    d[id].wrong++;d[id].box=0;d[id].due=plusDays(1);d[id].last=today()}
   else if(d[id]&&d[id].wrong>0&&mode==='review'){d[id].box=Math.min(d[id].box+1,IVL.length-1);
    d[id].due=plusDays(IVL[d[id].box]);if(d[id].box>=IVL.length-1&&!d[id].marked){/* keep, long interval */}}});
  saveSRS(d)}
 let queue=[];
-function startReview(){let d=loadSRS(),t=today();
+function startReview(){if(typeof nvStats!=='undefined')nvStats.startTask('realia-review');let d=loadSRS(),t=today();
  queue=Q.map((q,j)=>j).filter(j=>{let x=d[qid(j)];return x&&(x.wrong>0||x.marked)&&x.due<=t});
  if(!queue.length)queue=Q.map((q,j)=>j).filter(j=>{let x=d[qid(j)];return x&&(x.wrong>0||x.marked)});
  if(!queue.length){app.innerHTML='<h2>'+T('复习队列是空的','Review queue is empty','قائمة المراجعة فارغة')+'</h2><p>'+T('做完一套题后，错题会自动进来；也可以在题目旁点「☆ 标记复习」把不确定的题加进来。','After a set, wrong answers arrive automatically; or tap “☆ Mark for review” beside a question to add it.','بعد إنهاء مجموعة تدخل الإجابات الخاطئة تلقائيًا؛ أو اضغط «☆ تعليم للمراجعة» بجانب سؤال لإضافته.')+'</p>';return}
@@ -282,7 +282,7 @@ function realiaNavHtml(){let d=loadSRS(),answered=queue.filter(k=>ans[k]>=0).len
  let cells=queue.map((j,pos)=>qNavCell(pos+1,ans[j]>=0,pos===i,!!(d[qid(j)]||{}).marked,'jumpRealia('+pos+')')).join('');
  return qNavBtn('realia',answered,queue.length)+qNavPanel('realia',qNavLegend(true)+'<div class="qnavgrid">'+cells+'</div>')}
 function jumpRealia(pos){i=Math.min(queue.length-1,Math.max(0,pos));qNavOpen.realia=false;render();scrollQ()}
-function start(m){started=true;mode=m;i=0;queue=drawSession(m);ans=Array(Q.length).fill(-1);done=false;left=3600;clearInterval(timer);
+function start(m){if(typeof nvStats!=='undefined')nvStats.startTask('realia-'+m);started=true;mode=m;i=0;queue=drawSession(m);ans=Array(Q.length).fill(-1);done=false;left=3600;clearInterval(timer);
  if(m==='mock')timer=setInterval(()=>{left--;let t=document.getElementById('time');if(t)t.textContent=fmt(left);if(left<=0)finish(true)},1000);render();scrollQ()}
 function cur(){return queue[i]}
 function render(){let j=cur(),q=Q[j],total=queue.length,answered=queue.filter(k=>ans[k]>=0).length;
@@ -310,7 +310,7 @@ function setConfirmUn(un,show,checked){let row=document.getElementById('confirmu
 function confirmUnChecked(){let box=document.getElementById('confirmun');return !box||box.checked}
 function restoreConfirmLabels(){let t=I18N[uiLang];document.getElementById('confirmtitle').textContent=t.confirmtitle;document.getElementById('confirmcancel').textContent=t.confirmcancel;document.getElementById('confirmok').textContent=t.confirmok;document.getElementById('confirmcancel').onclick=closeConfirm}
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeConfirm();closeClearBank()}});
-function finish(auto,includeUn){if(done)return;closeConfirm();done=true;clearInterval(timer);recordResults(includeUn!==false);
+function finish(auto,includeUn){if(done)return;if(typeof nvStats!=='undefined')nvStats.complete('realia-'+mode);closeConfirm();done=true;clearInterval(timer);recordResults(includeUn!==false);
  let idx=queue,score=idx.filter(j=>ans[j]===Q[j].a).length,total=idx.length;
  if(mode==='mock'){let old=+localStorage.getItem('tolkprov:best')||0;if(score>old)localStorage.setItem('tolkprov:best',score);best()}
  let cats={};idx.forEach(j=>{let q=Q[j];cats[q.c]=cats[q.c]||[0,0];cats[q.c][1]++;if(ans[j]===q.a)cats[q.c][0]++});
@@ -472,16 +472,16 @@ function toggleTermMarkQuiz(){cancelAutoNext();toggleTermMark(quiz.qs[quiz.i].t)
 function termGrade(t,ok,dir){let d=termSRS(),k=t.sv.toLowerCase();
  d[k]=d[k]||{box:0,due:today(),wrong:0,marked:false};d[k].seen=(d[k].seen||0)+1;if(dir==='sv2x'||dir==='x2sv')d[k].dir=dir;
  if(ok){d[k].box=Math.min(d[k].box+1,IVL.length-1);d[k].due=plusDays(IVL[d[k].box])}
- else{d[k].box=0;d[k].wrong=(d[k].wrong||0)+1;d[k].due=plusDays(1)}
+ else{if(typeof nvStats!=='undefined')nvStats.error('term:'+t.dom);d[k].box=0;d[k].wrong=(d[k].wrong||0)+1;d[k].due=plusDays(1)}
  termSave(d)}
-async function termFlash(){await loadTerms();termView='flash';flashDirs={};let pool=termPool(),d=termSRS(),t=today();
+async function termFlash(){if(typeof nvStats!=='undefined')nvStats.startTask('term-practice-flash');await loadTerms();termView='flash';flashDirs={};let pool=termPool(),d=termSRS(),t=today();
  let due=shuffle(pool.filter(x=>d[x.sv.toLowerCase()]&&d[x.sv.toLowerCase()].due<=t));
  let fresh=shuffle(pool.filter(x=>!d[x.sv.toLowerCase()]));
  termQueue=due.concat(fresh).slice(0,+(document.getElementById('quizcount')||{}).value||20);termIdx=0;
  if(!termQueue.length){document.getElementById('termapp').innerHTML='<p>'+T('这个类别没有到期或新术语了，换个类别或做选择题。','No due or new terms in this category — try another category or multiple choice.','لا مصطلحات مستحقة أو جديدة في هذه الفئة — جرّب فئة أخرى أو أسئلة الاختيار.')+'</p>';document.getElementById('termapp').scrollIntoView({behavior:'smooth',block:'start'});return}
  renderFlash();document.getElementById('termapp').scrollIntoView({behavior:'smooth',block:'start'})}
 function renderFlash(keep){let el=document.getElementById('termapp');
- if(termIdx>=termQueue.length){el.innerHTML='<h3>'+T('闪卡记忆完成 ✓','Flashcards done ✓','انتهت بطاقات الذاكرة ✓')+'</h3><p>'+T('认识的间隔拉长（1→3→7→14→30→60 天），不认识的已进术语错题本，明天再来。','Known terms get longer intervals (1→3→7→14→30→60 days); unknown ones are in the term review book for tomorrow.','تحصل المصطلحات المعروفة على فترات أطول (1←3←7←14←30←60 يومًا)؛ وغير المعروفة في دفتر مراجعة المصطلحات لغدٍ.')+'</p><button onclick="termFlash()">'+T('再来一组','Another set','مجموعة أخرى')+'</button><button class="alt" onclick="termBank()">'+T('术语错题本','Terminology review book','دفتر مراجعة المصطلحات')+'</button>';termStat();return}
+ if(termIdx>=termQueue.length){if(typeof nvStats!=='undefined')if(termQueue.length&&!termQueue._nvd){termQueue._nvd=1;nvStats.complete('term-practice-flash')}el.innerHTML='<h3>'+T('闪卡记忆完成 ✓','Flashcards done ✓','انتهت بطاقات الذاكرة ✓')+'</h3><p>'+T('认识的间隔拉长（1→3→7→14→30→60 天），不认识的已进术语错题本，明天再来。','Known terms get longer intervals (1→3→7→14→30→60 days); unknown ones are in the term review book for tomorrow.','تحصل المصطلحات المعروفة على فترات أطول (1←3←7←14←30←60 يومًا)؛ وغير المعروفة في دفتر مراجعة المصطلحات لغدٍ.')+'</p><button onclick="termFlash()">'+T('再来一组','Another set','مجموعة أخرى')+'</button><button class="alt" onclick="termBank()">'+T('术语错题本','Terminology review book','دفتر مراجعة المصطلحات')+'</button>';termStat();return}
  let t=termQueue[termIdx];let was=keep&&termRevealed;termRevealed=false;
  let fdir=flashDirs[t.sv.toLowerCase()]||'sv2x';
  el.innerHTML='<p class="meta">'+T('闪卡记忆 ','Flashcard ','بطاقة ذاكرة ')+(termIdx+1)+'/'+termQueue.length+' · '+domName(t.dom)+' · '+(fdir==='x2sv'?T('中文 → 瑞典语','English → Swedish','العربية ← السويدية'):T('瑞典语 → 中文','Swedish → English','السويدية ← العربية'))+'</p>'+
@@ -531,7 +531,7 @@ function confirmTermFinish(kind){let sess=kind==='quiz'?quiz:hw;if(!sess)return 
   sess.i=sess.qs.length;if(kind==='quiz')renderQuiz();else renderManual()};
  document.getElementById('confirmbg').classList.add('open');return false}
 function termAdvance(kind,idx){let sess=kind==='quiz'?quiz:hw;if(!sess||sess.i!==idx)return;
- if(idx+1>=sess.qs.length){if(!confirmTermFinish(kind))return;sess.i=sess.qs.length}else sess.i=idx+1;
+ if(idx+1>=sess.qs.length){if(!confirmTermFinish(kind))return;sess.i=sess.qs.length;if(typeof nvStats!=='undefined')if(!sess._nvd){sess._nvd=1;nvStats.complete('term-practice-'+kind)}}else sess.i=idx+1;
  if(kind==='quiz')renderQuiz();else renderManual()}
 
 /* --- confusable same-category distractors (no backend, rule-based) --- */
@@ -651,7 +651,7 @@ function pickDistractors(t,dir){
   for(let i=0;i<top.length;i++){r-=weights[i];if(r<=0){pick=top[i].c;break}}
   chosen.push(pick);pool=pool.filter(c=>c!==pick)}
  return chosen.map(c=>c.x)}
-async function termQuiz(){await loadTerms();termView='quiz';cancelAutoNext();
+async function termQuiz(){if(typeof nvStats!=='undefined')nvStats.startTask('term-practice-quiz');await loadTerms();termView='quiz';cancelAutoNext();
  let n=+(document.getElementById('quizcount')||{}).value||10;
  let pool=shuffle(termPool()).slice(0,n),dirSel=termDirOf();
  let dirs=termDirs(pool.length,dirSel);quiz={qs:pool.map((t,di)=>{let dir=dirs[di];
@@ -673,13 +673,13 @@ function pickTerm(k){let cur=quiz.qs[quiz.i];if(cur.counted)return;
  cur.picked=k;cur.ok=cur.opts[k].sv===cur.t.sv;cur.counted=true;
  termGrade(cur.t,cur.ok,cur.dir);let idx=quiz.i;renderQuiz();scrollReveal(document.getElementById('quizfb'));
  scheduleAutoNext(()=>termAdvance('quiz',idx))}
-function quizNav(d){cancelAutoNext();let target=quiz.i+d;if(d>0&&target>=quiz.qs.length&&!confirmTermFinish('quiz'))return;quiz.i=Math.max(0,Math.min(quiz.qs.length,target));renderQuiz()}
+function quizNav(d){cancelAutoNext();let target=quiz.i+d;if(d>0&&target>=quiz.qs.length&&!confirmTermFinish('quiz'))return;quiz.i=Math.max(0,Math.min(quiz.qs.length,target));if(typeof nvStats!=='undefined')if(quiz.i>=quiz.qs.length&&!quiz._nvd){quiz._nvd=1;nvStats.complete('term-practice-quiz')}renderQuiz()}
 async function termList(){await loadTerms();termView='list';let el=document.getElementById('termapp');
  el.innerHTML='<input id="termsearch" placeholder="'+T('搜索瑞典语/中文/英文','Search Swedish/Chinese/English','ابحث بالسويدية/العربية/الإنجليزية')+'" style="font:inherit;padding:11px;border-radius:10px;border:1px solid #14532d;width:100%;box-sizing:border-box" oninput="renderTermList()"><div id="termlist"></div>';
  renderTermList();document.getElementById('termapp').scrollIntoView({behavior:'smooth',block:'start'})}
 function renderTermList(){let kw=(document.getElementById('termsearch').value||'').trim().toLowerCase();
  if(!kw){document.getElementById('termlist').innerHTML='<p class="meta">'+T('输入瑞典语/中文/英文搜索，只在已选类别中搜索。','Type Swedish, Chinese or English to search — selected categories only.','اكتب بالسويدية أو العربية أو الإنجليزية للبحث — في الفئات المختارة فقط.')+'</p>';return}
- let items=termPool().filter(t=>t.sv.toLowerCase().includes(kw)||t.zh.includes(kw)||t.en.toLowerCase().includes(kw)||(TERM_AR[t.sv]||'').includes(kw));
+ let items=termPool().filter(t=>t.sv.toLowerCase().includes(kw)||t.zh.includes(kw)||t.en.toLowerCase().includes(kw)||(TERM_AR[t.sv]||'').includes(kw));if(typeof nvStats!=='undefined')if(kw.length>=2&&!items.length){clearTimeout(window._nvTermMiss);window._nvTermMiss=setTimeout(()=>{let e=document.getElementById('termsearch');if(e&&e.value.trim().toLowerCase()===kw&&typeof nvStats!=='undefined')nvStats.searchMiss(kw)},800)}
  document.getElementById('termlist').innerHTML='<p class="meta">'+items.length+T(' 条',' terms',' مصطلحًا')+(items.length>100?T('（只显示前 100）',' (first 100 shown)',' (تُعرض أول 100)'):'')+'</p>'+
  items.slice(0,100).map(t=>{let x=termSRS()[t.sv.toLowerCase()]||{};
   return '<p><b>'+esc(t.sv)+'</b> · '+esc(meaning(t))+' <span class="meta">'+domName(t.dom)+(x.wrong?' · '+T('错 ','Wrong ','أخطاء ')+x.wrong+T(' 次',' times',' مرات'):'')+(x.marked?T(' · ★已标记',' · ★ marked',' · ★ مُعلَّم'):'')+'</span> '+markBtn(t,'toggleTermMarkIdx('+TERMS.indexOf(t)+')')+'</p>'}).join('')}
@@ -699,7 +699,7 @@ function termBankItems(){let d=termSRS();
 let hw=null,hwPending=false;
 function hwTarget(t){return uiLang==='zh'?t.zh:uiLang==='ar'?(TERM_AR[t.sv]||t.en):t.en}
 function hwDirOf(){return termDirOf()}
-async function termManual(){await loadTerms();termView='hw';cancelAutoNext();
+async function termManual(){if(typeof nvStats!=='undefined')nvStats.startTask('term-practice-manual');await loadTerms();termView='hw';cancelAutoNext();
  let n=+(document.getElementById('quizcount')||{}).value||10;
  let pool=shuffle(termPool()).slice(0,n),dir=hwDirOf();
  let dirs=termDirs(pool.length,dir);hw={qs:pool.map((t,di)=>({t,dir:dirs[di],answer:'',ok:null,counted:false,verdict:null,reason:'',source:''})),i:0};
@@ -723,7 +723,7 @@ function toggleTermMarkHW(){cancelAutoNext();toggleTermMark(hw.qs[hw.i].t);let a
 function hwNav(d){cancelAutoNext();let inp=document.getElementById('hwtype');
  if(inp&&hw.i<hw.qs.length)hw.qs[hw.i].answer=inp.value;
  let target=hw.i+d;if(d>0&&target>=hw.qs.length&&!confirmTermFinish('hw'))return;
- hw.i=Math.max(0,Math.min(hw.qs.length,target));renderManual()}
+ hw.i=Math.max(0,Math.min(hw.qs.length,target));if(typeof nvStats!=='undefined')if(hw.i>=hw.qs.length&&!hw._nvd){hw._nvd=1;nvStats.complete('term-practice-hw')}renderManual()}
 function hwNorm(x){return String(x||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u064b-\u0652\u0640]/g,'').replace(/[إأآ]/g,'ا').replace(/ى/g,'ي').replace(/[^a-z0-9\u4e00-\u9fff\u0600-\u06ff]+/g,'')}
 const SYN=[['其他需受保护的人','其他需要受保护的人','其他需保护者','符合辅助保护资格者','需辅助保护者','辅助保护资格者','person eligible for subsidiary protection','person in need of subsidiary protection','شخص مؤهل للحصول على الحماية الفرعية','alternativt skyddsbehövande','subsidiärt skyddsbehövande'],['雇佣','雇用','聘用','就业','工作'],['工资','薪水','薪资','工钱'],['雇主','用人单位'],['雇员','员工','职工','工作人员'],['解雇','辞退','开除'],['辞职','离职'],['失业','待业'],['申请','申报'],['投诉','申诉'],['医生','大夫'],['病人','患者'],['就业保护法','就业保护','雇佣保护法','雇佣保护','就业保障法','就业保障'],['打断','中断','中止','终止'],['interrupt','interruption'],['治疗','医治','诊治'],['疼痛','疼','痛'],['发烧','发热'],['怀孕','妊娠'],['孩子','儿童','小孩'],['父母','家长'],['老师','教师'],['学生','学员'],['警察','警员'],['法院','法庭'],['犯罪','犯法','违法'],['偷窃','盗窃','偷盗'],['抢劫','抢夺'],['威胁','恐吓'],['住房','住所','住处'],['房租','租金'],['搬家','迁居'],['离婚','离异'],['死亡','去世','逝世'],['出生','诞生'],['钱','金钱'],['债务','欠债','负债'],['贷款','借款'],['养老金','退休金'],['补贴','补助','津贴'],['收入','所得'],['税收','税款'],['居留许可','居留证','居住许可'],['公民','国民'],['难民','避难者'],['口译员','译员'],['保密','守密'],['拒绝','驳回'],['上诉','申诉'],['调查','审查','核查'],['会议','会面','见面'],['通知','告知'],['信件','函件'],['表格','表单'],['证明','证书','证明书'],['身份证','身份证明'],['地址','住址'],['疾病','病症'],['症状','征兆'],['药物','药品'],['手术','开刀'],['急诊','急救'],['残疾','残障'],['老人','老年人','长者'],['护理','照护','照顾','照料'],['帮助','援助','协助'],['问题','疑问'],['回答','答复','回复'],['解释','说明','阐明'],['理解','明白'],['重要','要紧'],['困难','难题'],['安全','平安'],['成瘾','上瘾'],['酒精','酒'],['毒品','麻醉品'],['吸烟','抽烟'],['工作','职业','岗位','职位'],['合同','协议','合约'],['法律','法规'],['权利','权益'],['义务','责任','职责'],['规则','规定','规章'],['费用','收费'],['价格','价钱'],['免费','无偿'],['付费','付款','支付'],['银行账户','账户'],['市镇','市政府','地方政府'],['机构','机关'],['幼儿园','托儿所'],['大学','高校'],['教育','教学'],['培训','训练'],['考试','测验','考核'],['成绩','分数'],['瑞典语','瑞典文'],['中文','汉语','华语'],
 ['employment','job','work'],['salary','wage','pay'],['employee','worker'],['dismissal','firing'],['resign','quit'],['doctor','physician'],['treatment','therapy'],['pain','ache'],['child','kid'],['student','pupil'],['police officer','policeman'],['court','tribunal'],['prison','jail'],['crime','offence','offense'],['theft','stealing'],['housing','accommodation'],['money','funds'],['benefit','allowance','subsidy'],['income','earnings'],['confidentiality','secrecy'],['consent','permission'],['refusal','rejection'],['investigation','inquiry'],['meeting','appointment'],['illness','disease'],['medicine','medication'],['surgery','operation'],['help','assistance'],['answer','reply'],['addiction','dependence'],['drugs','narcotics'],['contract','agreement'],['law','legislation'],['duty','obligation'],['fee','charge'],['cost','price'],['free','free of charge'],['education','schooling'],['exam','test'],
@@ -844,7 +844,7 @@ function dlgRenderCatalog(){let el=document.getElementById('dlglist');if(!el||!E
     if(all.some(a=>a===kw||(kw.length>=5&&a.startsWith(kw)&&a.length-kw.length<=3)))all.forEach(a=>terms.add(a))}
   let items=dlgSorted(EPS.filter(e=>{let hay=(epTitle(e)+' '+e.title+' '+dlgGroupName(e)+' '+e.id.replace(/-/g,' ')+' '+(e.tags||[]).join(' ')+' '+(e.search_tags||[]).join(' ')).toLowerCase();
     return [...terms].some(t=>t.length>=2&&hay.includes(t))}));
-  html=head+'<p class="meta">'+T('找到 ','Found ','وُجد ')+items.length+T(' 集',' episodes',' حلقة')+(items.length>60?T('，显示前 60 集',' — showing first 60',' — عرض أول 60'):'')+'</p>'+items.slice(0,60).map(e=>dlgRow(e,true)).join('');
+  if(typeof nvStats!=='undefined')if(kw.length>=2&&!items.length){clearTimeout(window._nvDlgMiss);window._nvDlgMiss=setTimeout(()=>{let e=document.getElementById('dlgsearch');if(e&&e.value.trim().toLowerCase()===kw&&typeof nvStats!=='undefined')nvStats.searchMiss(kw)},800)}html=head+'<p class="meta">'+T('找到 ','Found ','وُجد ')+items.length+T(' 集',' episodes',' حلقة')+(items.length>60?T('，显示前 60 集',' — showing first 60',' — عرض أول 60'):'')+'</p>'+items.slice(0,60).map(e=>dlgRow(e,true)).join('');
   el._groups=null}
  else{let pool=dlgSorted(EPS.filter(e=>dlgDom==='all'||e.domain===dlgDom));
   let groups=[];for(let e of pool){let g=groups[groups.length-1];if(!g||g.name!==dlgGroupName(e)||g.domain!==e.domain){g={name:dlgGroupName(e),domain:e.domain,eps:[]};groups.push(g)}g.eps.push(e)}
@@ -884,7 +884,7 @@ async function dlgRandom(){await loadEps();let pool=dlgPool();if(!pool.length)re
  let ep=pool[Math.floor(Math.random()*pool.length)];dlgRevealEp(ep);return openDlg(ep)}
 async function dlgList(){await loadEps();dlgRenderCatalog()}
 function openDlgById(id){let e=EPS&&EPS.find(x=>x.id===id);if(e)return openDlg(e)}
-async function openDlg(ep){closeScen();if(dlgEp&&dlgEp.id!==ep.id)closeDlg();
+async function openDlg(ep){if(typeof nvStats!=='undefined')nvStats.startTask('episode-practice');closeScen();if(dlgEp&&dlgEp.id!==ep.id)closeDlg();
  dlgEp=ep;dlgLastTurn=-1;dlgSentPausedFor=-1;
  let el=dlgSlot(ep.id);if(!el){dlgRevealEp(ep);el=dlgSlot(ep.id)}if(!el)return;
  let row=dlgRowEl(ep.id);if(row){row.classList.add('open');row.setAttribute('aria-expanded','true')}
@@ -975,7 +975,7 @@ function dlgRefreshCounts(){if(!EPS)return;let done=dlgDone();
  let list=document.getElementById('dlglist');
  if(list&&list._groups)list.querySelectorAll('.dlggroup').forEach(det=>{let g=list._groups[+det.dataset.dlggroup];if(!g)return;
   let dn=g.eps.filter(e=>done[e.id]).length;let sm=det.querySelector('summary .meta');if(sm)sm.textContent=dn+'/'+g.eps.length})}
-function dlgFinish(){if(!dlgEp)return;let d=dlgDone();
+function dlgFinish(){if(!dlgEp)return;if(typeof nvStats!=='undefined')nvStats.complete('episode-practice');let d=dlgDone();
  d[dlgEp.id]=Object.assign({},d[dlgEp.id],{date:today()});
  localStorage.setItem(DLG_KEY,JSON.stringify(d));dlgStat();dlgRefreshCounts();
  let row=dlgRowEl(dlgEp.id);if(row&&!row.querySelector('.done'))row.insertAdjacentHTML('afterbegin','<span class="done">✓</span> ');
@@ -993,7 +993,7 @@ function swedGrammarBankIdx(j){return swed.kind==='mock'?swed.drawGrammar[j-40]:
 function swedExpl(j){let it=swedItem(j);return uiLang==='en'?it.en:uiLang==='ar'?it.ar:it.zh}
 function swedBest(){let b=localStorage.getItem('tolkprov:swedBest'),e=document.getElementById('swedbest');if(e)e.textContent=b?T('历史最好成绩：','Best score: ','أفضل نتيجة: ')+b+'/60':''}
 function swedReset(m,kind){swed.mode=m;swed.kind=kind;swed.ans=Array(240).fill(-1);swed.left=3600;swed.done=false;swed.started=true;swed.panel=false;clearInterval(swed.timer);qNavOpen.swed=false}
-function swedStart(m){swedReset(m,'mock');swed.drawTexts=shuffle(Array.from({length:SWED.texts.length},(_,x)=>x)).slice(0,2);swed.drawGrammar=shuffle(Array.from({length:SWED.grammar.length},(_,x)=>x)).slice(0,20);swed.sel=0;swed.queue=Array.from({length:60},(_,j)=>j);swed.i=0;
+function swedStart(m){if(typeof nvStats!=='undefined')nvStats.startTask('swedish-mock');swedReset(m,'mock');swed.drawTexts=shuffle(Array.from({length:SWED.texts.length},(_,x)=>x)).slice(0,2);swed.drawGrammar=shuffle(Array.from({length:SWED.grammar.length},(_,x)=>x)).slice(0,20);swed.sel=0;swed.queue=Array.from({length:60},(_,j)=>j);swed.i=0;
  swed.timer=setInterval(()=>{swed.left--;let t=document.getElementById('swedtime');if(t)t.textContent=fmt(swed.left);if(swed.left<=0)swedFinish(true,true)},1000);
  swedRender();document.getElementById('swedapp').scrollIntoView({behavior:'smooth',block:'start'})}
 function clozeDone(){try{return JSON.parse(localStorage.getItem('tolkprov:clozeDone'))||{}}catch(e){return{}}}
@@ -1006,13 +1006,13 @@ function swedClozeList(){swed.kind='clozeList';swed.started=true;swed.done=false
   +(r?'✓ ':'')+(x+1)+'. <span lang="sv" dir="ltr">'+esc(t.title)+'</span> · '+esc(uiLang==='en'?t.topic_en:uiLang==='ar'?t.topic_ar:t.topic_zh)
   +' · '+(r?T('已练 · 最好 ','Practised · best ','تم التدرب · الأفضل ')+r.best+'/20':T('未练','Not practised','لم يُتدرب'))+'</button>'}).join('');
  el.className='';el.innerHTML=h;el.scrollIntoView({behavior:'smooth',block:'start'})}
-function swedStartCloze(ti){swedReset('practice','cloze');
+function swedStartCloze(ti){if(typeof nvStats!=='undefined')nvStats.startTask('swedish-practice-cloze');swedReset('practice','cloze');
  if(ti==null){let last=+localStorage.getItem('tolkprov:swedClozeLast');let pool=SWED.texts.map((t,x)=>x).filter(x=>x!==last);ti=pool[Math.floor(Math.random()*pool.length)]}
  swed.text=ti;localStorage.setItem('tolkprov:swedClozeLast',String(ti));swed.sel=0;swed.queue=Array.from({length:20},(_,x)=>x);swed.i=0;
  swedRender();document.getElementById('swedapp').scrollIntoView({behavior:'smooth',block:'start'})}
 function swedGrammarCount(){let v=localStorage.getItem('tolkprov:swedGrammarCount');return['20','40','60'].includes(v)?+v:20}
 function saveSwedGrammarCount(v){localStorage.setItem('tolkprov:swedGrammarCount',['20','40','60'].includes(v)?v:'20')}
-function swedStartGrammar(reviewQueue){swedReset(reviewQueue?'review':'practice','grammar');
+function swedStartGrammar(reviewQueue){if(typeof nvStats!=='undefined')nvStats.startTask('swedish-'+(reviewQueue?'review-grammar':'practice-grammar'));swedReset(reviewQueue?'review':'practice','grammar');
  swed.queue=reviewQueue?reviewQueue.slice():shuffle(Array.from({length:SWED.grammar.length},(_,x)=>40+x)).slice(0,swedGrammarCount());
  swed.i=0;swed.sel=swed.queue[0];
  swedRender();document.getElementById('swedapp').scrollIntoView({behavior:'smooth',block:'start'})}
@@ -1114,7 +1114,7 @@ function swedConfirm(){if(swed.done)return;restoreConfirmLabels();let scope=swed
   :swed.mode!=='review'?T('语法答错的题会进入语法错题本；未答语法题是否加入，按下方选择处理。','Wrong grammar answers enter the grammar review book; whether unanswered grammar questions are added follows the choice below.','تدخل إجابات القواعد الخاطئة دفتر مراجعة القواعد؛ وإضافة أسئلة القواعد غير المجابة وفق الاختيار أدناه.'):'');
  document.getElementById('confirmok').onclick=function(){let inc=confirmUnChecked();closeConfirm();swedFinish(false,inc)};
  document.getElementById('confirmbg').classList.add('open')}
-function swedFinish(auto,includeUn){if(swed.done)return;closeConfirm();swed.done=true;swed.panel=false;clearInterval(swed.timer);
+function swedFinish(auto,includeUn){if(swed.done)return;if(typeof nvStats!=='undefined'){nvStats.complete('swedish-'+swed.mode+'-'+swed.kind);let _c=0,_g=0;swedScope().forEach(j=>{if(swed.ans[j]>=0&&swed.ans[j]!==swedItem(j).answer){if(swed.kind==='grammar'||(swed.kind==='mock'&&j>=40))_g++;else _c++}});if(_c)nvStats.error('swedish-cloze',_c);if(_g)nvStats.error('swedish-grammar',_g)}closeConfirm();swed.done=true;swed.panel=false;clearInterval(swed.timer);
  if(swed.kind==='mock'||swed.kind==='grammar')recordSwedGrammar(includeUn!==false);
  let scope=swedScope(),score=scope.filter(j=>swed.ans[j]===swedItem(j).answer).length,total=scope.length;
  if(swed.mode==='mock'){let old=+localStorage.getItem('tolkprov:swedBest')||0;if(score>old)localStorage.setItem('tolkprov:swedBest',score);swedBest()}
@@ -1209,7 +1209,7 @@ function tmAlts(it){
  for(let g of SYN.concat(SYN2))if(g.some(w=>norm.has(hwNorm(w))))alts.push(...g);
  let extra=[];for(let a of alts){extra.push(a+'的',a.replace(/[的地了]$/,''),a.replace(/^to /i,''),'the '+a,a.replace(/^the /i,''))}
  return[...new Set(alts.concat(extra).filter(Boolean))]}
-async function termMockStart(){await loadTerms();termView='mock';cancelAutoNext();
+async function termMockStart(){if(typeof nvStats!=='undefined')nvStats.startTask('term-mock');await loadTerms();termView='mock';cancelAutoNext();
  let ctx=shuffle(CTX).slice(0,20).map(c=>({kind:'ctx',c,answer:'',auto:null,self:null}));
  let weights={social:12,medical:10,legal:8,migration:6,universal:4},terms=[];
  for(let d in weights)terms=terms.concat(shuffle(TERMS.filter(t=>t.dom===d)).slice(0,weights[d]));
@@ -1293,7 +1293,7 @@ function termMockReview(el){let autoN=tm.items.filter(it=>it.auto).length;
   h+='</div>'});
  el.innerHTML=h}
 function tmSelf(j,ok){tm.items[j].self=ok;termMockRender()}
-function termMockFinal(){if(!tm||tm.phase!=='review')return;
+function termMockFinal(){if(!tm||tm.phase!=='review')return;if(typeof nvStats!=='undefined')nvStats.complete('term-mock');
  if(tm.items.some(it=>!it.auto&&it.answer.trim()&&it.self===null))return;
  tm.phase='final';tm.finalScore=tm.items.filter(tmOk).length;
  let old=+localStorage.getItem('tolkprov:termMockBest')||0;
@@ -1345,7 +1345,7 @@ function scenOpen(j){if(scen&&scen.j===j){closeScen();return}
  let r=document.querySelector('[data-scenrow="'+j+'"]');
  if(r){r.classList.add('open');r.setAttribute('aria-expanded','true');r.scrollIntoView({behavior:'smooth',block:'start'})}}
 function scenMode(m){if(!scen||scen.state!=='pre')return;scen.mode=m;scenRender()}
-function scenStart(){if(!scen)return;scen.state='exam';scen.started=Date.now();scen.elapsed=0;scen.i=0;scen.played=false;scen.replays=0;
+function scenStart(){if(typeof nvStats!=='undefined')nvStats.startTask('oral-mock');if(!scen)return;scen.state='exam';scen.started=Date.now();scen.elapsed=0;scen.i=0;scen.played=false;scen.replays=0;
  clearInterval(scenTimer);scenTimer=setInterval(()=>{if(!scen||scen.done||scen.state!=='exam')return;scen.elapsed=Math.floor((Date.now()-scen.started)/1000);let e=document.getElementById('scentime');if(e)e.textContent=fmt(scen.elapsed)},1000);
  scenRender();if(scen.mode==='cont')scenContTurn()}
 function scenHead(){let s=scen.s;return '<h3>'+esc(scenTitle(s))+'</h3><p class="meta"><span dir="ltr" lang="sv">'+esc(s.title_sv)+'</span> · '+domName(s.dom)
@@ -1426,7 +1426,7 @@ function scenContStep(d){if(!scen||scen.done)return;let was=scen.cont.playing;sc
  scen.i=Math.max(0,Math.min(scen.s.turns.length-1,scen.i+d));
  if(was)scenContTurn();else scenRender()}
 function scenContSpeed(v){scen.cont.speed=+v;if(scenAudio)scenAudio.playbackRate=scen.cont.speed}
-function scenFinishView(){scenStopAudio();scen.done=true;scen.elapsed=Math.floor((Date.now()-scen.started)/1000);clearInterval(scenTimer);
+function scenFinishView(){scenStopAudio();if(typeof nvStats!=='undefined')if(!scen.done)nvStats.complete('oral-mock');scen.done=true;scen.elapsed=Math.floor((Date.now()-scen.started)/1000);clearInterval(scenTimer);
  scen.s.turns.forEach((t,k)=>scen.revealed[k]=true);scenRender();
  let el=scenSlot(scen.j),cards=el?el.querySelectorAll('.card'):[],c=cards[cards.length-1];
  if(c)c.scrollIntoView({behavior:'smooth',block:'start'})}
@@ -1441,4 +1441,36 @@ function scenSave(){let d=scenDone();
 
 async function share(){let d={title:'Tolkprov',text:T('我正在使用这个 Tolkprov 备考网站，有常识模拟考试和练习、错题复习、术语和口试对话练习，推荐给你：','I am using this Tolkprov preparation site — Realia mock exam and practice, review book, terminology and oral dialogue practice. Recommended: ','أستخدم موقع التحضير لامتحان Tolkprov هذا — محاكاة وتدريب المعرفة العامة، دفتر مراجعة، مصطلحات وتدريب على الحوار الشفهي. أوصي به: '),url:'https://nordverk.github.io/tolkprov/'+location.search+location.hash};
  if(navigator.share)try{await navigator.share(d)}catch(e){}else{await navigator.clipboard.writeText(d.text+d.url);alert(T('链接已复制','Link copied','تم نسخ الرابط'))}}
-</script><script>(function(){try{if(location.hash==='#nordverk-self'){var on=localStorage.getItem('nordverk-self')==='t';localStorage.setItem('nordverk-self',on?'':'t');alert(on?'Self stats OFF / 自己的访问不再单独统计':'Self stats ON / 自己的访问将单独统计');history.replaceState(null,'',location.pathname+location.search)}}catch(e){}var self=false;try{self=localStorage.getItem('nordverk-self')==='t'}catch(e){}window.NORDVERK_SELF=self;if(self){}var s=document.createElement('script');s.async=true;s.src='//gc.zgo.at/count.js';s.setAttribute('data-goatcounter',self?'https://nordverk-self.goatcounter.com/count':'https://tolkprov.goatcounter.com/count');s.setAttribute('data-goatcounter-settings','{"no_onload":true}');document.body.appendChild(s)})()</script></body></html>
+</script><script>(function(){try{if(location.hash==='#nordverk-self'){var on=localStorage.getItem('nordverk-self')==='t';localStorage.setItem('nordverk-self',on?'':'t');alert(on?'Self stats OFF / 自己的访问不再单独统计':'Self stats ON / 自己的访问将单独统计');history.replaceState(null,'',location.pathname+location.search)}}catch(e){}var self=false;try{self=localStorage.getItem('nordverk-self')==='t'}catch(e){}window.NORDVERK_SELF=self;if(self){}var s=document.createElement('script');s.async=true;s.src='//gc.zgo.at/count.js';s.setAttribute('data-goatcounter',self?'https://nordverk-self.goatcounter.com/count':'https://tolkprov.goatcounter.com/count');s.setAttribute('data-goatcounter-settings','{"no_onload":true}');document.body.appendChild(s)})()</script><script>window.NV_SITE='tolkprov';
+(function(){try{
+if(localStorage.getItem('nordverk-self')==='t')return;
+var SITE=window.NV_SITE||'unknown',start=Date.now(),visible=0,lastShow=document.hidden?0:Date.now(),interacted=false,sent=false;
+var events={},errors={},miss=[];
+function retention(){try{var today=new Date().toISOString().slice(0,10),first=localStorage.getItem('nv-first:'+SITE);
+ if(!first){localStorage.setItem('nv-first:'+SITE,today);return 'new'}
+ var age=Math.round((Date.parse(today)-Date.parse(first))/864e5);
+ return age===1?'d1':age===7?'d7':age===0?'new':'returning'}catch(e){return 'returning'}}
+var ret=retention();
+window.nvStats={
+ event:function(k,n){k=String(k).slice(0,80);events[k]=(events[k]||0)+(n||1);interacted=true},
+ error:function(k,n){k=String(k).slice(0,80);errors[k]=(errors[k]||0)+(n||1)},
+ searchMiss:function(t){if(t&&miss.length<10)miss.push(String(t).slice(0,40))},
+ complete:function(k){this.event('complete:'+k)},startTask:function(k){this.event('start:'+k)}
+};
+document.addEventListener('click',function(e){
+ var el=e.target.closest&&e.target.closest('button,a,[role=button]');if(!el)return;interacted=true;
+ var label=(el.getAttribute('aria-label')||el.textContent||'').replace(/\s+/g,' ').replace(/\d+/g,'#').trim().slice(0,60);
+ if(/分享|share|dela|مشاركة|اشتراک|wadaag/i.test(label))window.nvStats.event('share-click');
+ else if(label)window.nvStats.event('click:'+label);
+},true);
+document.addEventListener('visibilitychange',function(){
+ if(document.hidden){if(lastShow)visible+=Date.now()-lastShow;lastShow=0}
+ else lastShow=Date.now()});
+function flush(){if(sent)return;sent=true;
+ if(lastShow)visible+=Date.now()-lastShow;
+ var body=JSON.stringify({site:SITE,path:location.pathname,dwell:Math.round(visible/1000),interacted:interacted,events:events,errors:errors,searchMiss:miss,retention:ret,device:(Math.min(screen.width,screen.height)<600?'mobile':Math.min(screen.width,screen.height)<1024&&'ontouchstart'in window?'tablet':'desktop'),lang:(navigator.language||'').toLowerCase()});
+ try{if(navigator.sendBeacon&&navigator.sendBeacon('https://nordverk-stats.nordverk-app.workers.dev/collect',new Blob([body],{type:'application/json'})))return}catch(e){}
+ try{fetch('https://nordverk-stats.nordverk-app.workers.dev/collect',{method:'POST',body:body,keepalive:true,headers:{'Content-Type':'application/json'}})}catch(e){}}
+window.addEventListener('pagehide',flush);
+}catch(e){}})();
+</script></body></html>
