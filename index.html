@@ -45,6 +45,13 @@
 <input id="dlgsearch" placeholder="搜索对话标题/主题" style="font:inherit;padding:11px;border-radius:10px;border:1px solid #14532d;margin:4px 0" oninput="dlgList()">
 <div id="dlglist"><p class="meta">加载对话库…</p></div>
 <p id="dlgstat" class="meta"></p></div></section>
+<section class="card" id="backupcard"><h2 id="backuptitle" style="margin-top:0">备份 / 恢复学习进度</h2>
+<p class="meta" id="backupdesc">错题本、最佳成绩和练习设置保存在本机浏览器里。换手机或清缓存前先导出备份文件，在新设备导入即可恢复（不含报告记录和 AI 判分缓存）。</p>
+<div class="row" style="display:flex;gap:8px;flex-wrap:wrap">
+<button id="exportbtn" onclick="exportProgress()">⬇ 导出进度</button>
+<button class="alt" id="importbtn" onclick="document.getElementById('importfile').click()">⬆ 导入进度</button>
+<input type="file" id="importfile" accept=".json,application/json" hidden onchange="importProgressFile(this)">
+</div><p class="meta" id="backupmsg" role="status"></p></section>
 <footer id="footer">© 2026 nordverk. 原创练习，非 Kammarkollegiet 官方材料，不保证考试结果。最后更新 2027-01-02。</footer></main>
 <div id="confirmbg" class="modalbg" role="dialog" aria-modal="true" aria-labelledby="confirmtitle" onclick="if(event.target===this)closeConfirm()">
 <div class="modal"><h2 id="confirmtitle">确认交卷？</h2><p id="confirmtext"></p><label class="confirmun" id="confirmunrow" hidden><input type="checkbox" id="confirmun" checked><span id="confirmuntext"></span></label>
@@ -333,6 +340,10 @@ function applyLang(rerender){let t=I18N[uiLang],set=(id,v)=>{let e=document.getE
  set('termdirlabel',T('答题方向（选择题+填写翻译）','Direction (multiple choice + type the translation)','الاتجاه (أسئلة الاختيار + كتابة الترجمة)'));{let hd=document.getElementById('hwdir');if(hd){let cur=localStorage.getItem('tolkprov:termDir')||'mix';hd.innerHTML='<option value="sv2x">'+T('瑞典语 → 中文','Swedish → English','السويدية ← العربية')+'</option><option value="x2sv">'+T('中文 → 瑞典语','English → Swedish','العربية ← السويدية')+'</option><option value="mix">'+T('双向混合（各50%）','Mixed (50% each)','مختلط (50% لكل اتجاه)')+'</option>';hd.value=cur||'sv2x'}}set('termloading',T('加载术语库…','Loading term bank…','جارٍ تحميل بنك المصطلحات…'));
  let ds=document.getElementById('dlgsearch');if(ds)ds.placeholder=t.dlgsearch;
  let sb=document.getElementById('sharebtn');if(sb){sb.setAttribute('aria-label',t.share);sb.title=t.share}
+ set('backuptitle',T('备份 / 恢复学习进度','Back up / restore progress','النسخ الاحتياطي / استعادة التقدم'));
+ set('backupdesc',T('错题本、最佳成绩和练习设置保存在本机浏览器里。换手机或清缓存前先导出备份文件，在新设备导入即可恢复（不含报告记录和 AI 判分缓存）。','Review books, best scores and practice settings live in this browser. Export a backup before changing phone or clearing site data, then import it on the new device (report records and AI-judge cache are not included).','دفاتر المراجعة وأفضل النتائج وإعدادات التدريب محفوظة في هذا المتصفح. صدّر نسخة احتياطية قبل تغيير الهاتف أو مسح بيانات الموقع، ثم استوردها على الجهاز الجديد (لا تشمل سجلات البلاغات وذاكرة تصحيح الذكاء الاصطناعي).'));
+ set('exportbtn',T('⬇ 导出进度','⬇ Export progress','⬇ تصدير التقدم'));
+ set('importbtn',T('⬆ 导入进度','⬆ Import progress','⬆ استيراد التقدم'));
  let sel=document.getElementById('langsel');if(sel)sel.value=uiLang;document.documentElement.lang=uiLang;document.documentElement.dir=uiLang==='ar'?'rtl':'ltr';
  if(typeof srsStat==='function')srsStat();if(typeof best==='function')best();if(typeof renderCatUI==='function')renderCatUI();migrateReports();
  if(rerender){if(mode==='bank')showBank(false);else if(started&&!done)render();if(typeof swed!=='undefined'&&swed.kind==='grammarBank')swedGrammarBank(false);else if(typeof swed!=='undefined'&&swed.started&&!swed.done)swedRender();
@@ -351,6 +362,34 @@ addEventListener('popstate',()=>{let n=new URLSearchParams(location.search).get(
 function showTab(n){['realia','term','swedish','dialog'].forEach(k=>{document.getElementById('panel-'+k).classList.toggle('on',k===n);
  let b=document.getElementById('tab-'+k);b.classList.toggle('on',k===n);b.setAttribute('aria-selected',k===n)});
  let u=new URL(location.href);if(n==='realia')u.searchParams.delete('tab');else u.searchParams.set('tab',n);history.replaceState(null,'',u);countTab(n)}
+
+/* Progress export/import: all tolkprov:* localStorage keys except
+   report records (contain withdraw tokens) and AI-judge cache/endpoint. */
+const BACKUP_EXCLUDE=['tolkprov:reports','tolkprov:aiJudgeCache','tolkprov:aiJudgeEndpoint'];
+function backupKeys(){let ks=[];for(let i=0;i<localStorage.length;i++){let k=localStorage.key(i);
+ if(k&&k.indexOf('tolkprov:')===0&&BACKUP_EXCLUDE.indexOf(k)<0)ks.push(k)}return ks.sort()}
+function exportProgress(){let data={};backupKeys().forEach(k=>data[k]=localStorage.getItem(k));
+ let payload={app:'tolkprov',type:'progress-backup',version:1,exportedAt:new Date().toISOString(),data:data};
+ let blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});
+ let a=document.createElement('a');a.href=URL.createObjectURL(blob);
+ a.download='tolkprov-progress-'+new Date().toISOString().slice(0,10)+'.json';
+ document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+ backupMsg(T('已导出 '+Object.keys(data).length+' 项进度。','Exported '+Object.keys(data).length+' progress items.','تم تصدير '+Object.keys(data).length+' عنصرًا من التقدم.'))}
+function backupMsg(m){let e=document.getElementById('backupmsg');if(e)e.textContent=m}
+function importProgressFile(input){let f=input.files&&input.files[0];input.value='';if(!f)return;
+ f.text().then(txt=>{let p;try{p=JSON.parse(txt)}catch(e){p=null}
+  if(!p||p.app!=='tolkprov'||p.type!=='progress-backup'||!p.data||typeof p.data!=='object'){
+   backupMsg(T('导入失败：这不是 Tolkprov 进度备份文件。','Import failed: not a Tolkprov progress backup file.','فشل الاستيراد: هذا ليس ملف نسخة احتياطية لتقدم Tolkprov.'));return}
+  let entries=Object.entries(p.data).filter(([k,v])=>k.indexOf('tolkprov:')===0&&BACKUP_EXCLUDE.indexOf(k)<0&&typeof v==='string');
+  if(!entries.length){backupMsg(T('导入失败：备份里没有可恢复的进度。','Import failed: no restorable progress in the backup.','فشل الاستيراد: لا يوجد تقدم قابل للاستعادة في النسخة الاحتياطية.'));return}
+  let when=p.exportedAt?String(p.exportedAt).slice(0,10):'';
+  if(!confirm(T('导入 '+entries.length+' 项进度'+(when?'（备份于 '+when+'）':'')+'？将覆盖本机现有进度。',
+    'Import '+entries.length+' progress items'+(when?' (backed up '+when+')':'')+'? This overwrites progress on this device.',
+    'استيراد '+entries.length+' عنصرًا من التقدم؟ سيؤدي هذا إلى الكتابة فوق التقدم على هذا الجهاز.')))return;
+  entries.forEach(([k,v])=>localStorage.setItem(k,v));
+  backupMsg(T('导入成功，正在刷新…','Import succeeded, reloading…','نجح الاستيراد، جارٍ إعادة التحميل…'));
+  setTimeout(()=>location.reload(),600)}).catch(()=>{
+  backupMsg(T('导入失败：无法读取该文件。','Import failed: could not read the file.','فشل الاستيراد: تعذرت قراءة الملف.'))})}
 applyLang();migrateReports();
 let initTab=new URLSearchParams(location.search).get('tab');if(['term','swedish','dialog'].includes(initTab))showTab(initTab);else countTab('realia');
 let deferredInstall=null;
